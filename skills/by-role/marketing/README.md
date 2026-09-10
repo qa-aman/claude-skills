@@ -1,6 +1,6 @@
 # Marketing skills
 
-29 skills for marketing teams. Writing, planning, positioning, research and review.
+30 skills for marketing teams. Writing, planning, positioning, research and review.
 
 Every skill is grounded in a named book, and every skill is built to refuse to make things up.
 
@@ -27,7 +27,7 @@ The right skill fires on its own. "Write a LinkedIn post about our new batch." "
 
 Every skill saves a dated file under `output/<skill>/`, so work accumulates instead of scrolling away in chat.
 
-## The 29 skills
+## The 30 skills
 
 **Set-up and research**
 | Skill | What it produces |
@@ -41,6 +41,7 @@ Every skill saves a dated file under `output/<skill>/`, so work accumulates inst
 **Positioning and message**
 | Skill | What it produces |
 |---|---|
+| `brand-namer` | A ranked, scored name shortlist plus one recommended pick, before any brand context exists |
 | `positioning-doc` | Positioning statement via Dunford's five-step sequence |
 | `messaging-framework` | Brand script and message hierarchy (StoryBrand SB7) |
 
@@ -99,7 +100,7 @@ namespaced, so you invoke them as `/claude-skills:brand-context` rather than `/b
 This installs all 163 skills in the collection, not only marketing. There is currently no way to
 install one role through the plugin system.
 
-**Marketing only, via the script.** Use this if you want just these 29 and nothing else:
+**Marketing only, via the script.** Use this if you want just these 30 and nothing else:
 
 ```bash
 git clone https://github.com/qa-aman/claude-skills
@@ -107,7 +108,7 @@ cd claude-skills
 bash scripts/install.sh --role marketing
 ```
 
-That installs these 29 plus 7 shared skills (Confluence import and export, Jira tickets, email drafting, presentation builder, diagram generator, YouTube transcript) into `~/.claude/skills/`, available in every project on that machine. Add `--project` instead to scope them to one folder. Skill names are not namespaced this way, so `/brand-context` works directly. Updating means pulling the repo and re-running the script.
+That installs these 30 plus 7 shared skills (Confluence import and export, Jira tickets, email drafting, presentation builder, diagram generator, YouTube transcript) into `~/.claude/skills/`, available in every project on that machine. Add `--project` instead to scope them to one folder. Skill names are not namespaced this way, so `/brand-context` works directly. Updating means pulling the repo and re-running the script.
 
 ## Quality
 
@@ -117,7 +118,7 @@ that specify the behaviour it must produce, including the refusals. Run them wit
 ```bash
 python3 scripts/run_evals.py --role marketing --estimate   # count the calls first
 python3 scripts/run_evals.py --skill retro                 # one skill
-python3 scripts/run_evals.py --role marketing              # all 29
+python3 scripts/run_evals.py --role marketing              # all 30
 ```
 
 The judge never sees the skill, only the response and the required behaviour, and it must quote a

@@ -9,7 +9,7 @@
 
 A curated collection of [Claude Code](https://claude.ai/claude-code) skills organized by job role. Each skill is a packaged workflow grounded in a proven book or methodology - Claude invokes it automatically, or you trigger it with a `/skill-name` command.
 
-**163 skills across 19 roles.** PM, QA, Engineer, Designer, DevOps, Leadership, Program Delivery, Customer Success, Recruiter, Consultant, Sales, Marketing, Founder, Data Engineer, Data Scientist, Security, Researcher, Accountant, and Business Analyst, plus shared skills installed with every role.
+**164 skills across 19 roles.** PM, QA, Engineer, Designer, DevOps, Leadership, Program Delivery, Customer Success, Recruiter, Consultant, Sales, Marketing, Founder, Data Engineer, Data Scientist, Security, Researcher, Accountant, and Business Analyst, plus shared skills installed with every role.
 
 ## Install as a plugin
 
@@ -223,6 +223,7 @@ bash scripts/install.sh --role pm --project
 ### Marketing (`--role marketing`)
 | Skill | What it does | Grounded in |
 |-------|-------------|-------------|
+| `brand-namer` | Generate, score, and shortlist brand names through a guided interview | Hello, My Name Is Awesome - Watkins + The Brand Gap - Neumeier + Lexicon method |
 | `positioning-doc` | Write a positioning doc using competitive alternatives framework | Positioning - Ries & Trout |
 | `customer-persona` | Build a buyer persona anchored to buying context and JTBD | Obviously Awesome - Odden |
 | `messaging-framework` | Build brand messaging using customer-as-hero structure | Building a StoryBrand - Miller |

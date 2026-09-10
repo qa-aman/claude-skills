@@ -685,6 +685,15 @@
         "onboarding"
       ]
     },
+    "marketing/brand-namer": {
+      "role": "marketing",
+      "description": "Generate, score, and shortlist brand names through a guided interview",
+      "tags": [
+        "marketing",
+        "branding",
+        "naming"
+      ]
+    },
     "marketing/campaign-brief": {
       "role": "marketing",
       "description": "Write a marketing campaign brief with One Metric That Matters, audience definition, and channel plan using Lean Analytics",

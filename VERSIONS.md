@@ -95,6 +95,7 @@ separately when the published bundle changes.
 | ab-copy-writer | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/ab-copy-writer` |
 | ad-campaign-writer | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/ad-campaign-writer` |
 | brand-context | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/brand-context` |
+| brand-namer | marketing | 1.0.0 | 10-09-2026 | `skills/by-role/marketing/brand-namer` |
 | campaign-brief | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/campaign-brief` |
 | case-study-writer | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/case-study-writer` |
 | competitor-analyst | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/competitor-analyst` |
