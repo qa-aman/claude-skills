@@ -187,6 +187,7 @@ separately when the published bundle changes.
 | jira-ticket-creator | shared | 1.0.0 | 09-08-2026 | `skills/shared/jira-ticket-creator` |
 | md-to-confluence | shared | 1.0.0 | 09-08-2026 | `skills/shared/md-to-confluence` |
 | presentation-builder | shared | 1.0.0 | 09-08-2026 | `skills/shared/presentation-builder` |
+| teach-me | shared | 1.0.0 | 13-10-2026 | `skills/shared/teach-me` |
 | youtube-transcript | shared | 1.0.0 | 09-08-2026 | `skills/shared/youtube-transcript` |
 
-Total: 163 skills. 134 at 1.0.0, 29 at 2.0.0 (the marketing skills, rebuilt on 09-08-2026).
+Total: 165 skills. 136 at 1.0.0, 29 at 2.0.0 (the marketing skills, rebuilt on 09-08-2026).

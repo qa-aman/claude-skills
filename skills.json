@@ -1558,6 +1558,16 @@
         "transcript",
         "research"
       ]
+    },
+    "shared/teach-me": {
+      "role": "shared",
+      "description": "Teach a topic, video, article, PR or spec in three stages with restatement, quizzes and a running checklist doc until understanding is proven",
+      "tags": [
+        "learning",
+        "teaching",
+        "quiz",
+        "research"
+      ]
     }
   }
 }
