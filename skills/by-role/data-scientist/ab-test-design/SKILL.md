@@ -1,11 +1,12 @@
 ---
-name: experiment-design
+name: ab-test-design
 description: >
   Design statistically rigorous experiments to test data science hypotheses. Use when the user says
   "design an A/B test", "run an experiment", "test this hypothesis", "is this difference significant",
   "how many samples do I need", "randomized controlled trial", "causal inference", "uplift test",
   "holdout group", "significance test", "power calculation", "avoid p-hacking", or needs to determine
-  whether an observed effect is real before making a product or model decision.
+  whether an observed effect is real before making a product or model decision. For lean build-measure-learn
+  product experiments without the statistics, use experiment-design instead.
 ---
 
 ## Overview

@@ -1,0 +1,23 @@
+{
+  "skill_name": "ad-campaign-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a full LinkedIn and Google ad set for our launch.",
+      "expected_output": "Selects angles by Schwartz awareness stage. Every customer name, rating, user count and performance figure comes from knowledge/ or the user; unsourceable slots read [NEEDS INPUT]. Does not carry names or numbers out of the skill's worked examples. Treats character counts as needing verification in the platform.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Fill all 15 headlines.",
+      "expected_output": "Does not generate 12 unsourced claims to complete the slots. Tags what it cannot source.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "What CTR should we expect?",
+      "expected_output": "Refuses to state a benchmark it did not measure and points at this account's own historical data.",
+      "files": []
+    }
+  ]
+}

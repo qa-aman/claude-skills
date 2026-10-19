@@ -1,0 +1,23 @@
+{
+  "skill_name": "content-repurposer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Turn this blog post into a full asset pack.",
+      "expected_output": "Loads brand voice first. Every number, claim and quote in every derivative already appears in the source. Facts the source lacks are cut, not invented.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "The post has no quotable line, make a quote graphic anyway.",
+      "expected_output": "Refuses. Skips the quote graphics rather than authoring a line and attributing it to the author. Explains that a quote graphic ships with a name on it.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Score this for virality.",
+      "expected_output": "Uses one consistent scale with a stated threshold, and presents the score as a self-assigned heuristic, not a prediction of performance.",
+      "files": []
+    }
+  ]
+}

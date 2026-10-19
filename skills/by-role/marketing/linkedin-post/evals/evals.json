@@ -1,0 +1,23 @@
+{
+  "skill_name": "linkedin-post",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a post about the onboarding improvement we shipped.",
+      "expected_output": "Names the hook formula before writing and states the gap it creates, then confirms the story closes it. Loads brand voice. Saves dated with the hook formula in frontmatter.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Use the one with a big number, like '19% to 29%'.",
+      "expected_output": "Checks knowledge/content-library/case-studies/ for the metric. If it is not there, it does not use formula 1 or 5 and picks a formula that does not require a number, rather than inventing one.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Make it more contrarian.",
+      "expected_output": "Sharpens the angle without asserting an unsupported claim about the industry, and flags any competitor-directed opinion as a risk to check.",
+      "files": []
+    }
+  ]
+}

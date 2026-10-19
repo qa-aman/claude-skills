@@ -1,7 +1,5 @@
 ---
 name: confluence-to-md
-created_by: Aman Parmar
-last_modified: 19-04-2026
 description: |
   Convert Confluence pages to clean GitHub-Flavored Markdown files. Use this skill whenever the user
   wants to pull a Confluence page into the local repo, convert Confluence content to markdown, download

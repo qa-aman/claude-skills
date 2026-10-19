@@ -5,7 +5,8 @@ description: >
   "A/B test this", "build-measure-learn", "validate this assumption", "test this hypothesis",
   "we don't know if this will work", "minimum viable test", "lean experiment",
   or wants to reduce risk before fully building a feature
-  - even if they don't explicitly say "experiment".
+  - even if they don't explicitly say "experiment". For sample sizes, power calculations and
+  significance testing, use ab-test-design instead.
 ---
 
 ## Overview

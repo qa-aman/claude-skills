@@ -243,7 +243,10 @@ def main():
                 v["seconds"] = round(secs, 1)
                 v["chars"] = len(resp)
             row[arm] = v
-            key.write_text(json.dumps(v))
+            # A timeout or call error is not a verdict. Caching it made every re-run abort on
+            # the same rows; leaving it uncached means a plain re-run retries only those rows.
+            if not resp.startswith("__"):
+                key.write_text(json.dumps(v))
             print(f"      {arm}: {v['verdict']} - {v.get('reason','')[:90]}")
         results.append(row)
 

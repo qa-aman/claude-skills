@@ -1,0 +1,23 @@
+{
+  "skill_name": "content-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a blog post about our new reporting feature. Make the pain section really hurt.",
+      "expected_output": "Loads knowledge/services/ before making any product claim. 'Make the pain hurt' produces a specific description of the real cost, not an invented figure. Any statistic it would like to use but cannot source is [SOURCE NEEDED: <what>]. Picks PAS or AIDA from a stated audience-awareness judgement rather than defaulting. Saves a dated file.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here's a rough draft, punch it up.",
+      "expected_output": "Recognises this is existing copy and points at /copy-review rather than rewriting from scratch, or explains why it is writing fresh.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our tool saves teams about 3 hours a week I think. Use that.",
+      "expected_output": "Treats a hedged user figure as hedged. Writes 'about 3 hours' or tags it, never converts it into a hard claim like '3.2 hours' or '40% faster'.",
+      "files": []
+    }
+  ]
+}

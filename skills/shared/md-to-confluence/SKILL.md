@@ -1,7 +1,5 @@
 ---
 name: md-to-confluence
-created_by: Aman Parmar
-last_modified: 19-04-2026
 description: |
   Push markdown files to Confluence - update existing pages or create new ones under a parent page.
   Use this skill whenever the user wants to publish markdown to Confluence, update a Confluence page

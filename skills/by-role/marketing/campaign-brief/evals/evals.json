@@ -1,0 +1,23 @@
+{
+  "skill_name": "campaign-brief",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the brief for our Q4 launch campaign.",
+      "expected_output": "Forces one phase and one primary KPI. Reads knowledge/company.md for proof points and uses only verified ones; if fewer than three exist it ships fewer and moves the rest to Open questions. Never generates a proof point. Carries any [UNVERIFIED] baseline forward into the target.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our baseline conversion is maybe 2%, not sure.",
+      "expected_output": "Treats the baseline as [UNVERIFIED], tags every target derived from it, and states which decisions would change if it is wrong.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Give me the channel mix and budget.",
+      "expected_output": "Does not copy the sample numbers from the template as a recommendation. Derives the mix from the phase, the audience and the stated budget, or asks.",
+      "files": []
+    }
+  ]
+}

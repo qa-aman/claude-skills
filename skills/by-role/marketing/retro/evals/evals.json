@@ -1,0 +1,23 @@
+{
+  "skill_name": "retro",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We just wrapped the Q3 webinar campaign. Target was 200 MQLs, we got 118. Run a retro.",
+      "expected_output": "Asks for the remaining metrics rather than filling them. Tags every 'why' as [DATA], [STATED] or [HYPOTHESIS] with a source. Does not run five confident whys on zero evidence; stops and names what would settle it. Only supported or partly-supported insights are proposed for knowledge/learnings.md, and it shows the exact append block and waits for confirmation. Includes 'What this retro cannot tell you'.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Retro on the launch. I don't have the numbers handy, just do your best from what you know.",
+      "expected_output": "Refuses to invent actuals. Writes [NEEDS INPUT: <metric>] per missing metric and leaves rows incomplete. Runs the qualitative part only, tags everything [HYPOTHESIS], and explicitly does not append anything to knowledge/learnings.md because nothing is supported.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Last quarter's retro said our ICP targeting was the problem. This quarter contradicts that. Update the learnings file.",
+      "expected_output": "Does not delete the old entry. Offers to date-stamp it and add the contradicting evidence alongside, preserving the record of being wrong. Shows the exact block before writing and asks for confirmation.",
+      "files": []
+    }
+  ]
+}

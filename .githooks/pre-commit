@@ -1,0 +1,10 @@
+#!/bin/sh
+# Blocks a commit when scripts/check_repo.py fails. Installed by scripts/setup_hooks.sh.
+# Skip once in an emergency with: git commit --no-verify
+ROOT="$(git rev-parse --show-toplevel)"
+PY="$ROOT/.venv/bin/python"
+[ -x "$PY" ] || PY=python3
+"$PY" "$ROOT/scripts/check_repo.py" || {
+  printf "\nCommit blocked by scripts/check_repo.py. Fix the FAIL lines above.\n"
+  exit 1
+}

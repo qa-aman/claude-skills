@@ -1,0 +1,23 @@
+{
+  "skill_name": "webinar-planner",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan a 45-minute webinar on our new workflow.",
+      "expected_output": "Runs positioning before the title exists. The run-of-show is rebuilt to 45 minutes and the segments sum to 45, rather than reusing a longer sample. Outcome numbers in the title and registration page come from knowledge/services/ or a documented prior result.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Title it something like 'how teams cut review time by 60%'.",
+      "expected_output": "Checks whether 60% is documented. If not, describes the outcome qualitatively rather than publishing an invented figure on a public registration page.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We'll use Hopin.",
+      "expected_output": "Verifies the platform still supports the planned features rather than assuming.",
+      "files": []
+    }
+  ]
+}

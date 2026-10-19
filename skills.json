@@ -328,6 +328,16 @@
         "documentation"
       ]
     },
+    "data-scientist/ab-test-design": {
+      "role": "data-scientist",
+      "description": "Design statistically rigorous A/B tests and hypothesis tests with pre-committed sample sizes and stopping rules",
+      "tags": [
+        "data-science",
+        "experimentation",
+        "statistics",
+        "ab-testing"
+      ]
+    },
     "data-scientist/data-story": {
       "role": "data-scientist",
       "description": "Communicate data insights to non-technical stakeholders using Storytelling with Data's conclusion-first narrative structure",
@@ -346,16 +356,6 @@
         "eda",
         "data-quality",
         "analysis"
-      ]
-    },
-    "data-scientist/experiment-design": {
-      "role": "data-scientist",
-      "description": "Design statistically rigorous A/B tests and hypothesis tests with pre-committed sample sizes and stopping rules",
-      "tags": [
-        "data-science",
-        "experimentation",
-        "statistics",
-        "ab-testing"
       ]
     },
     "data-scientist/feature-engineering": {
@@ -512,7 +512,7 @@
     },
     "engineer/karpathy-guidelines": {
       "role": "engineer",
-      "description": "Behavioral guidelines to reduce common LLM coding mistakes \u2014 simplicity, surgical changes, verification before claiming done",
+      "description": "Behavioral guidelines to reduce common LLM coding mistakes - simplicity, surgical changes, verification before claiming done",
       "tags": [
         "engineering",
         "llm",
@@ -1492,6 +1492,15 @@
         "vulnerability",
         "bug-bounty",
         "reporting"
+      ]
+    },
+    "shared/better-way": {
+      "role": "shared",
+      "description": "Challenge a stated approach and propose a clearly better one, with one pick, before doing the work",
+      "tags": [
+        "decision-making",
+        "planning",
+        "productivity"
       ]
     },
     "shared/confluence-to-md": {

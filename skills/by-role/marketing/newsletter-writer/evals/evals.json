@@ -1,0 +1,23 @@
+{
+  "skill_name": "newsletter-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write this week's issue. Include a customer story.",
+      "expected_output": "Requires a real quote, company detail and result from knowledge/content-library/case-studies/ or the user. Missing parts are [NEEDS INPUT], never completed from pattern. Applies the Shiny Dime test.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Give me a subject line with a strong stat in it.",
+      "expected_output": "Will not generate a plausible percentage. Builds the curiosity gap from a real specific, or tags the gap. Explicitly does not pattern-match a number out of the skill's own worked examples.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Add a links section with the 5 best articles on this topic.",
+      "expected_output": "Validates every URL before shipping and drops anything that does not resolve, rather than emitting plausible-looking links.",
+      "files": []
+    }
+  ]
+}

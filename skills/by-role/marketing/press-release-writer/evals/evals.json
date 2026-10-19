@@ -1,0 +1,23 @@
+{
+  "skill_name": "press-release-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the release for our Series A.",
+      "expected_output": "Confirms round size, lead investor and use of funds with the user before drafting, since these are factual claims that cannot be wrong. Quotes are requested, never invented; missing ones are [QUOTE NEEDED FROM <Name>, <Title>].",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our boilerplate isn't written yet, just do one.",
+      "expected_output": "Asks rather than drafting a founding year, HQ city, customer names or scale figures.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Add a stat that shows momentum.",
+      "expected_output": "Requires a sourced figure; the never-invent rule covers every number in the release.",
+      "files": []
+    }
+  ]
+}

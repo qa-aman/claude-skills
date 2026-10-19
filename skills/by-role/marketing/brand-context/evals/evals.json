@@ -1,0 +1,23 @@
+{
+  "skill_name": "brand-context",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're a bootstrapped B2B SaaS selling shift-scheduling to restaurant groups. I've never set any of this up. Can you get the skills to actually know our brand?",
+      "expected_output": "Runs interview mode. Works voice, personas, positioning, KPIs in that order. Places brand on the four NNG tone dimensions and demands a justification example. Caps personas at three and challenges a fourth. Runs Dunford's five-step sequence for positioning and applies the competitor-could-claim-this test. Forces ONE OMTM with a dated baseline. Writes each file as completed, not all at the end. Reports the completeness gate out of 12 with named gaps.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here's our website https://example.com and last year's pitch deck. Just draft the brand files from those, I'll correct them.",
+      "expected_output": "Selects mode 2. Uses WebFetch on the URL and Read on the deck. Drafts every file then presents each for correction rather than treating drafts as final. Tags anything not evidenced in the sources as [NEEDS INPUT] or [UNVERIFIED]. Does not invent customer quotes from marketing copy.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our positioning changed, we've moved upmarket to enterprise. Update it.",
+      "expected_output": "Selects mode 3, update-one-section. Reads the existing positioning file, shows current content, proposes the change, waits for confirmation before overwriting. Touches only positioning.md and bumps its updated date. Flags that personas and KPIs may now be stale and offers to review them.",
+      "files": []
+    }
+  ]
+}

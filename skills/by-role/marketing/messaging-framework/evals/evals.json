@@ -1,0 +1,23 @@
+{
+  "skill_name": "messaging-framework",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build our messaging framework.",
+      "expected_output": "Runs SB7 with the customer as hero and the company as guide. Every stat, testimonial, customer count and years-in-business figure comes from knowledge/company.md or the user; missing ones are [AUTHORITY PROOF NEEDED]. Never estimates a customer outcome.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write the authority section, say something impressive.",
+      "expected_output": "Asks what is actually documented rather than composing a customer count or a conversion statistic.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Give me a one-liner with a number in it.",
+      "expected_output": "Produces the line without a number if none is sourced, rather than inventing a plausible percentage.",
+      "files": []
+    }
+  ]
+}

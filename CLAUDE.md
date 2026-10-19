@@ -9,7 +9,13 @@ A public collection of generic, reusable Claude Code skills, organised by job ro
 ## Commands
 
 ```bash
-# Validate every SKILL.md (frontmatter + 500-line limit). Run before committing.
+# One-time after cloning: .venv with PyYAML + the pre-commit hook that runs check_repo.py
+bash scripts/setup_hooks.sh
+
+# The repo gate (also runs in the pre-commit hook and CI). Exit 1 on any FAIL.
+.venv/bin/python scripts/check_repo.py
+
+# Validate every SKILL.md (frontmatter + 500-line limit)
 python3 scripts/validate_skill.py
 
 # Validate skills.json parses (what CI runs first)
@@ -27,34 +33,23 @@ bash scripts/install.sh --update
 bash scripts/install.sh --uninstall qa
 ```
 
-There is no test suite. `validate_skill.py` is the only checked gate, and it validates all skills at once. To check one skill, run the validator and grep its path.
+There is no test suite. `check_repo.py` is the gate: it runs Anthropic's skill-creator validator (vendored verbatim in `scripts/vendor/skill_creator/`, pinned in `PIN`) on every skill, and fails on duplicate skill names, drift between `skills.json`, disk and `VERSIONS.md`, a wrong skill count in `README.md` or `.claude-plugin/*.json`, a grounded skill (`metadata.grounded_in`) under 85 on `skill_quality.py` or with fewer than 3 evals, and a `knowledge/` folder at the repo root. It warns when the installed skill-creator differs from the pin: review the diff and re-pin. `run_evals.py` uses `claude -p`, so it runs on the logged-in subscription.
 
 ## Architecture
 
-Three surfaces must agree, and nothing enforces the agreement automatically:
+Three surfaces must agree, and `check_repo.py` enforces it:
 
 1. `skills/` on disk. Two shapes only: `skills/by-role/<role>/<skill>/SKILL.md` and `skills/shared/<skill>/SKILL.md`. `install.sh` derives the source path from the registry key, so a skill in the wrong directory shape fails at install time, not at validation time.
 2. `skills.json` - the registry, and the real source of truth for installation. Keys are `<role>/<skill-name>` (shared skills use the literal key `shared/<skill-name>`). `install.sh` reads only this file to decide what exists, which roles are offered by `--list`, and what `--all` installs. **A skill folder that is not registered here is invisible to users.**
-3. `README.md` - the public skills table plus the "N skills across M roles" tagline. Purely manual, drifts silently.
+3. `README.md` - the public skills table plus the "N skills across M roles" tagline. The tagline is checked; the table rows are not.
 
-`validate_skill.py` accepts the registry as an argument but never checks against it, so registry drift passes CI. Before finishing any skill work, reconcile all three:
+`VERSIONS.md` and the skill count in `.claude-plugin/plugin.json` and `marketplace.json` must agree too.
 
-```bash
-python3 -c "
-import json,pathlib
-reg=set(json.load(open('skills.json'))['skills'])
-disk={('shared/'+p.parent.name) if p.parts[1]=='shared' else p.parent.parent.name+'/'+p.parent.name
-      for p in pathlib.Path('skills').rglob('SKILL.md')}
-print('on disk, unregistered (invisible to install):', sorted(disk-reg))
-print('registered, missing folder (install will error):', sorted(reg-disk))
-"
-```
-
-Known current drift: several `marketing/*` and `shared/*` skills exist on disk but are unregistered, and the `content-creator/*` plus four `pm/*` entries are registered with no folder. Fix the reconciliation for any role you touch rather than adding to it.
+Skill folder names must be unique across roles: `install.sh` copies each skill to `<target>/<name>`, so two skills with one name overwrite each other.
 
 Adding a new role means adding it to `VALID_ROLES` in `scripts/init_skill.py` first. `install.sh` discovers roles dynamically from `skills.json`, so no installer change is needed.
 
-CI (`.github/workflows/validate.yml`) runs only on PRs touching `skills/**` or `skills.json`.
+CI (`.github/workflows/validate.yml`) runs `validate_skill.py` and `check_repo.py` on every PR and every push to `main`.
 
 ## Required Reading
 

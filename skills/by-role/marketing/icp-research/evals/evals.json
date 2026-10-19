@@ -1,0 +1,23 @@
+{
+  "skill_name": "icp-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Define our ICP.",
+      "expected_output": "Applies JTBD including the struggling moment and the four forces. Firmographics are never invented. The 'words they use' vocabulary is sourced or [NEEDS INPUT: real customer language]. Writes to knowledge/icp/personas.md only after showing the diff and getting a yes.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We have 3 customers so far.",
+      "expected_output": "States confidence honestly at that N, writes to output/ only, and says plainly the persona is not yet canon.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Update the shared persona file.",
+      "expected_output": "Shows the diff and waits for approval rather than overwriting the file five other skills read.",
+      "files": []
+    }
+  ]
+}

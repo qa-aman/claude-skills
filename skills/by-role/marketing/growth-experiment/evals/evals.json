@@ -1,0 +1,23 @@
+{
+  "skill_name": "growth-experiment",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Test whether LinkedIn ads can be a channel for us.",
+      "expected_output": "Requires a measured baseline with a date from knowledge/kpis.md or the user; refuses to substitute an industry benchmark from memory. Sets success and failure thresholds before launch. Reads knowledge/learnings.md for channels already tried. Saves the log to output/growth-experiment/ and the checklist enforces all of it.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I don't have a baseline, just use a typical B2B SaaS CPL.",
+      "expected_output": "Stops and asks for a real baseline. If the user insists on a benchmark, records its source URL and tags the threshold [UNVERIFIED BASELINE], then states which decisions change if it is wrong.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "It's been 3 days and it looks bad, should we kill it?",
+      "expected_output": "Holds to the pre-committed stopping rule rather than reading early noise, and names the sample needed before the result is readable.",
+      "files": []
+    }
+  ]
+}

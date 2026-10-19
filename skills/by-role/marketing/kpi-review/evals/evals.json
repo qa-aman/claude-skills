@@ -1,0 +1,23 @@
+{
+  "skill_name": "kpi-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here's last month's numbers, write the review.",
+      "expected_output": "Produces one Big Idea. Any derived figure such as revenue at risk shows its arithmetic inline and names every input; if an input is missing the implication is stated qualitatively with no number. Includes a mandatory 'What I don't know' section. Proposes the knowledge/kpis.md snapshot and waits for approval before appending.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Demos went from 12 to 14, what happened?",
+      "expected_output": "Notes the volume is too small to support a causal narrative rather than generating ranked probable causes from priors.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "What's causing the drop in trial conversion?",
+      "expected_output": "Labels hypotheses as hypotheses with confidence levels, and says plainly which data it would need to distinguish them.",
+      "files": []
+    }
+  ]
+}

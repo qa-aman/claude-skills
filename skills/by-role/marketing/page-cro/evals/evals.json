@@ -1,0 +1,23 @@
+{
+  "skill_name": "page-cro",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We get 12,000 visits a month to our pricing page and almost nobody starts a trial. Here's the URL. What's wrong?",
+      "expected_output": "Fetches the page with WebFetch. Asks for or records the baseline conversion rate, traffic source, and conversion event. Runs the five-second test BEFORE reading the full page and reports the gap. Scores all five factors and names the single primary failure. Ranks findings by impact times confidence. Every finding names one factor and states how it would be measured. Produces a test plan and refuses to predict a specific percentage lift.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here's our landing page copy pasted below. No analytics, we just launched. Why isn't it converting?",
+      "expected_output": "Proceeds but stamps the output DIAGNOSIS UNVALIDATED - no baseline at the top. Does not invent an industry benchmark conversion rate when asked whether the rate is good. Notes what cannot be assessed without analytics or session recordings.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our Google Ads land on this page and bounce at 90%. Fix the page.",
+      "expected_output": "Checks message match between ad promise and page first. If motivation is the primary failure, says plainly that on-page fixes will not solve it and points upstream to traffic and offer, rather than offering cosmetic CTA changes. Limits recommendations to five so the result is learnable.",
+      "files": []
+    }
+  ]
+}

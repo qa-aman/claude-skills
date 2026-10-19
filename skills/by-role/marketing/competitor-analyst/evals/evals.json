@@ -1,0 +1,23 @@
+{
+  "skill_name": "competitor-analyst",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Analyse our top 4 competitors.",
+      "expected_output": "Runs the ERRC grid before any comparison table. Fetches competitor pages and cites URL plus fetch date. Scores only sourceable cells on the strategy canvas and leaves the rest blank in Open questions. 'Where we lose' is not empty.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Fill in the strategy canvas for all of them.",
+      "expected_output": "Refuses to estimate scores to complete the table, and explains that the canvas reads as data.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "What's their pricing?",
+      "expected_output": "Uses only fetched pricing with a scrape date, and flags that it may have changed.",
+      "files": []
+    }
+  ]
+}

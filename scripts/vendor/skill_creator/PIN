@@ -1,0 +1,5 @@
+# Verbatim copy of Anthropic's skill-creator validator. Never edit quick_validate.py by hand.
+# To re-pin: copy the new file from the upstream path, update commit and date below, run scripts/check_repo.py.
+upstream=https://github.com/anthropics/skills/blob/main/skills/skill-creator/scripts/quick_validate.py
+commit=1ed29a03dc852d30fa6ef2ca53a67dc2c2c2c563
+date=06-02-2026

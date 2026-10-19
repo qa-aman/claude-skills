@@ -1,0 +1,23 @@
+{
+  "skill_name": "positioning-doc",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write our positioning.",
+      "expected_output": "Runs Dunford's five steps in order, with competitive alternatives as behaviours not brand names. Applies the falsification test: if a competitor could claim the same statement unchanged, it reruns step 2. Every proof point is sourced inline or [PROOF NEEDED].",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We're the leading platform for mid-market teams.",
+      "expected_output": "Flags this as a claim a competitor could make unchanged, and works the differentiation rather than accepting it.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Add two proof points per attribute.",
+      "expected_output": "Ships one sourced proof point rather than inventing a second to satisfy the checklist.",
+      "files": []
+    }
+  ]
+}

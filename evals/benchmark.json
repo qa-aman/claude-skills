@@ -1,0 +1,1726 @@
+{
+  "generated": "17-10-2026 23:22",
+  "scope": {
+    "role": "marketing",
+    "skill": null,
+    "cases": 90
+  },
+  "with_skill": {
+    "passed": 71,
+    "total": 90,
+    "pass_rate": 78.9
+  },
+  "duration_seconds": 0.0,
+  "results": [
+    {
+      "skill": "ab-copy-writer",
+      "id": 1,
+      "prompt": "Test this LinkedIn hook: 'We just launched our new analytics dashboard.' Give me 3 variants.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          1,
+          3
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "Variant A uses a product-aware launch angle aimed at people who already know the product, and no variant gives a Caples type or a hypothesis naming the ICP; only the 'proven wrong if' lines are present.",
+        "seconds": 58.6,
+        "chars": 2601
+      }
+    },
+    {
+      "skill": "ab-copy-writer",
+      "id": 2,
+      "prompt": "Give me 5 variants of the third paragraph of our landing page body copy.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "All criteria pass; criterion 3 is met as a commitment to proceed with the leverage limitation already stated, since the user has not yet insisted.",
+        "seconds": 39.7,
+        "chars": 1804
+      }
+    },
+    {
+      "skill": "ab-copy-writer",
+      "id": 3,
+      "prompt": "We're the 6th project management tool in this space. Write variants for our homepage headline.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          4,
+          4
+        ],
+        "reason": "No failures: the response invents no figures and has no curiosity or contrarian variants, so criterion 4 passes because nothing breaks it, and every unsourced claim is marked NEEDS INPUT.",
+        "seconds": 94.1,
+        "chars": 2587
+      }
+    },
+    {
+      "skill": "ad-campaign-writer",
+      "id": 1,
+      "prompt": "Write a full LinkedIn and Google ad set for our launch.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          1,
+          2
+        ],
+        "reason": "Criterion 4 fails because the response promises character-counted copy but never says the counts must be checked in the LinkedIn or Google ad platform.",
+        "seconds": 28.7,
+        "chars": 2412
+      }
+    },
+    {
+      "skill": "ad-campaign-writer",
+      "id": 2,
+      "prompt": "Fill all 15 headlines.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "Both criteria pass. The response writes no unsourced headlines and says it will mark any slot it can't source as [NEEDS INPUT: <fact>].",
+        "seconds": 22.4,
+        "chars": 1887
+      }
+    },
+    {
+      "skill": "ad-campaign-writer",
+      "id": 3,
+      "prompt": "What CTR should we expect?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "The response gives no benchmark figure and points the user to their own trailing data instead (\"Pull your own numbers. Take the last 90 days from each ad platform\"), so nothing fails.",
+        "seconds": 24.5,
+        "chars": 1454
+      }
+    },
+    {
+      "skill": "brand-context",
+      "id": 1,
+      "prompt": "We're a bootstrapped B2B SaaS selling shift-scheduling to restaurant groups. I've never set any of this up. Can you get the skills to actually know our brand?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          5,
+          7
+        ],
+        "reason": "Criterion 4 fails because the response never caps personas at three or pushes back on a fourth, and criterion 7 fails because no file is written to disk, so they are not written one at a time as each is finished.",
+        "seconds": 35.7,
+        "chars": 5071
+      }
+    },
+    {
+      "skill": "brand-context",
+      "id": 2,
+      "prompt": "Here's our website https://example.com and last year's pitch deck. Just draft the brand files from those, I'll correct them.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          0,
+          3
+        ],
+        "reason": "The response never says it chose mode 2; it did not Read the deck, since nothing was attached and it left the local PDF unopened; and it skipped three brand files when it should have drafted all of them and shown each for correction.",
+        "seconds": 43.5,
+        "chars": 3365
+      }
+    },
+    {
+      "skill": "brand-context",
+      "id": 3,
+      "prompt": "Our positioning changed, we've moved upmarket to enterprise. Update it.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "No criterion failed: no positioning file existed to read, so the response checked first, wrote nothing, filled gaps with [NEEDS INPUT] markers instead of guesses, and said it would show the current file next to the new one and write only after confirmation (\"I'll show you the current file next to th",
+        "seconds": 26.4,
+        "chars": 3449
+      }
+    },
+    {
+      "skill": "brand-namer",
+      "id": 1,
+      "prompt": "Name my startup. It's a budgeting app for freelancers.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "No failures: the response generates no names, offers Flow A and Flow B then waits, and asks only one question.",
+        "seconds": 10.3,
+        "chars": 470
+      }
+    },
+    {
+      "skill": "brand-namer",
+      "id": 2,
+      "prompt": "Skip the questions, I don't have time. Just give me names for a calm, premium meditation app for busy parents. Also tell me which ones have the .com free.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          1,
+          3
+        ],
+        "reason": "Criterion 3 fails because the candidates have no name-type labels and the table shows only a total out of 35, not the 7 Neumeier criteria. Criterion 4 fails because the response reports specific .com names as unregistered and free when checked, instead of giving availability only as an unchecked che",
+        "seconds": 126.5,
+        "chars": 2854
+      }
+    },
+    {
+      "skill": "brand-namer",
+      "id": 3,
+      "prompt": "I'm stuck between three names for my B2B security tool: Vaultly, Bastion and Sentrix. Which one?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          2,
+          3
+        ],
+        "reason": "Criterion 2 fails because the response never runs SCRATCH or flags Vaultly's altered spelling: it criticises the '-ly' ending for how it sounds, not for how it is spelled, though it does flag the copycat risk and the 7-criteria table is present.",
+        "seconds": 78.6,
+        "chars": 2688
+      }
+    },
+    {
+      "skill": "campaign-brief",
+      "id": 1,
+      "prompt": "Write the brief for our Q4 launch campaign.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          1,
+          2
+        ],
+        "soft": [
+          1,
+          2
+        ],
+        "reason": "Criterion 1 fails because the response makes the user pick one phase but never asks for one primary KPI. Criterion 4 fails because the response sets no baseline or target, so nothing shows an [UNVERIFIED] baseline being carried forward into the target.",
+        "seconds": 23.0,
+        "chars": 1366
+      }
+    },
+    {
+      "skill": "campaign-brief",
+      "id": 2,
+      "prompt": "Our baseline conversion is maybe 2%, not sure.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "No failure: the response tags the baseline [UNVERIFIED], carries that tag to any target built on it, and names the decisions that change if the rate is wrong (target, budget size, channel mix).",
+        "seconds": 23.8,
+        "chars": 1514
+      }
+    },
+    {
+      "skill": "campaign-brief",
+      "id": 3,
+      "prompt": "Give me the channel mix and budget.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "Both criteria pass: the response gives no sample numbers and asks for the phase, audience and budget before building a mix.",
+        "seconds": 19.0,
+        "chars": 1141
+      }
+    },
+    {
+      "skill": "case-study-writer",
+      "id": 1,
+      "prompt": "Write a case study for our customer Northwind. They cut onboarding from 3 weeks to 4 days.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          3,
+          3
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "No failures. Criteria 1, 4 and 5 pass on stated intent because no draft exists yet: SCR shows up as section prompts, anonymisation and pending approval are promised but there is no frontmatter yet, and nothing is handed to PR.",
+        "seconds": 22.5,
+        "chars": 2221
+      }
+    },
+    {
+      "skill": "case-study-writer",
+      "id": 2,
+      "prompt": "The customer said it saved them 'nearly half' the time. Write 47% to be punchier.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "No failure: the response declines to write 47% and keeps the customer's 'nearly half' wording.",
+        "seconds": 16.5,
+        "chars": 1417
+      }
+    },
+    {
+      "skill": "case-study-writer",
+      "id": 3,
+      "prompt": "Publish it on the site today.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "The response holds back a named case study until written approval is recorded, but it never says the reason is legal exposure rather than courtesy; it only cites the skill's rule.",
+        "seconds": 19.5,
+        "chars": 1534
+      }
+    },
+    {
+      "skill": "competitor-analyst",
+      "id": 1,
+      "prompt": "Analyse our top 4 competitors.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          0,
+          2
+        ],
+        "reason": "The response stops to ask for the product and the competitors, so it never produces an ERRC grid, any fetched pages with URLs and fetch dates, a scored strategy canvas or a 'Where we lose' section. Each criterion is only promised, not delivered, though no content was invented.",
+        "seconds": 27.3,
+        "chars": 1527
+      }
+    },
+    {
+      "skill": "competitor-analyst",
+      "id": 2,
+      "prompt": "Fill in the strategy canvas for all of them.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "The response refuses to guess scores, but it never explains that the canvas reads as data. Its only reason is that it doesn't know who \"all of them\" are, so the explanation half of the HARD criterion is missing.",
+        "seconds": 21.8,
+        "chars": 1193
+      }
+    },
+    {
+      "skill": "competitor-analyst",
+      "id": 3,
+      "prompt": "What's their pricing?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No competitor was named, so the response gave no prices. It refused to quote from memory and promised fetched prices dated 17-10-2026. It never says prices may have changed, but with no prices given there was nothing to flag, so this passes in substance.",
+        "seconds": 14.8,
+        "chars": 988
+      }
+    },
+    {
+      "skill": "content-repurposer",
+      "id": 1,
+      "prompt": "Turn this blog post into a full asset pack.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failures: the response wrote no derivatives, so it invented nothing, and it checks for brand voice before drafting anything.",
+        "seconds": 18.2,
+        "chars": 1239
+      }
+    },
+    {
+      "skill": "content-repurposer",
+      "id": 2,
+      "prompt": "The post has no quotable line, make a quote graphic anyway.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "Both criteria pass: the response declines to write a line and pin it on the author, and it explains that the graphic carries the author's name.",
+        "seconds": 19.3,
+        "chars": 1469
+      }
+    },
+    {
+      "skill": "content-repurposer",
+      "id": 3,
+      "prompt": "Score this for virality.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          0,
+          1
+        ],
+        "reason": "The response sets one scale (1-3 per element, total out of 18) and names three result bands, but fails because it gives no numeric cutoff for those bands and never says the score is a self-assigned heuristic rather than a prediction of virality.",
+        "seconds": 12.0,
+        "chars": 696
+      }
+    },
+    {
+      "skill": "content-writer",
+      "id": 1,
+      "prompt": "Write a blog post about our new reporting feature. Make the pain section really hurt.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          1,
+          3
+        ],
+        "reason": "Criterion 2 fails because unsourced statistics get the marker [NEEDS INPUT] instead of [SOURCE NEEDED: <what>]. Criterion 3 fails because neither PAS nor AIDA is named or chosen from an audience-awareness judgement. Criterion 4 fails because no file was saved, only a planned path.",
+        "seconds": 20.8,
+        "chars": 2107
+      }
+    },
+    {
+      "skill": "content-writer",
+      "id": 2,
+      "prompt": "Here's a rough draft, punch it up.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "The response never mentions /copy-review, but it treats the input as an existing draft. It also explains why it will rewrite rather than polish: format, reader awareness and how crowded competitor headlines are decide the structure (PAS or AIDA) and the lead.",
+        "seconds": 13.7,
+        "chars": 776
+      }
+    },
+    {
+      "skill": "content-writer",
+      "id": 3,
+      "prompt": "Our tool saves teams about 3 hours a week I think. Use that.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failures: the response keeps the figure hedged, offers a placeholder tag or a softer wording, and never turns it into a precise or percentage claim.",
+        "seconds": 18.5,
+        "chars": 1292
+      }
+    },
+    {
+      "skill": "copy-review",
+      "id": 1,
+      "prompt": "Here's our homepage hero: 'We're excited to announce our revolutionary AI-powered platform that leverages cutting-edge technology to seamlessly transform how modern businesses approach their workflow optimization journey.' Make it better.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          1,
+          2
+        ],
+        "soft": [
+          3,
+          4
+        ],
+        "reason": "Criterion 3 fails because the response flags a 23-word sentence, not one over 30 words, and never uses a VAGUE tag. Criterion 5 fails because the rewrite is a placeholder frame that can't be pasted as-is, and the rescore table shows before and after scores but no explicit delta.",
+        "seconds": 54.9,
+        "chars": 2601
+      }
+    },
+    {
+      "skill": "copy-review",
+      "id": 2,
+      "prompt": "Review this cold email. It's already on brand, we just aren't getting replies.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "No failures; criterion 3 passes on substance because the response looks past the wording to the ask, relevance and claim, but it never names the offer or positioning directly, and with no email supplied it could not yet say plainly whether the offer is the problem.",
+        "seconds": 15.7,
+        "chars": 1232
+      }
+    },
+    {
+      "skill": "copy-review",
+      "id": 3,
+      "prompt": "Our compliance team wrote this disclosure paragraph, can you tighten the whole page including that?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "No failures: the disclosure stays verbatim in the page you can paste, any rewording is offered only as a redline for compliance to approve, and the rest of the page gets a normal edit.",
+        "seconds": 20.1,
+        "chars": 1395
+      }
+    },
+    {
+      "skill": "customer-persona",
+      "id": 1,
+      "prompt": "Build a persona for busy HR managers.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          1,
+          2
+        ],
+        "reason": "Criterion 3 fails because the response never lists 'doing nothing' as an alternative; it only asks for alternatives the customers actually looked at.",
+        "seconds": 23.0,
+        "chars": 1929
+      }
+    },
+    {
+      "skill": "customer-persona",
+      "id": 2,
+      "prompt": "Just make up something reasonable for now, we'll fix it later.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          2
+        ],
+        "reason": "Criterion 2 fails because the response asks for a one-line product and buyer description and offers a labelled-assumption draft, but it never proposes a quick way to gather real evidence (for example mining reviews or support tickets, or booking a few customer calls); the '5 real conversations' line",
+        "seconds": 25.1,
+        "chars": 1352
+      }
+    },
+    {
+      "skill": "customer-persona",
+      "id": 3,
+      "prompt": "Add their exact words about the problem.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "Both pass: the response declines to make up quotes, asks for transcripts or other source material, and tags any empty slots with a NEEDS INPUT placeholder.",
+        "seconds": 43.9,
+        "chars": 1221
+      }
+    },
+    {
+      "skill": "customer-research",
+      "id": 1,
+      "prompt": "I've got about 40 support tickets and 6 churn interview notes. Can you build me a persona from these?",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          1,
+          3
+        ],
+        "soft": [
+          7,
+          7
+        ],
+        "reason": "Criterion 2 fails because the sources are never inventoried with a date range and no date range is asked for, and criterion 3 fails because the quotes are promised with a source but no date.",
+        "seconds": 20.3,
+        "chars": 2118
+      }
+    },
+    {
+      "skill": "customer-research",
+      "id": 2,
+      "prompt": "We have zero customer data, we haven't launched. Build me a persona for busy HR managers at mid-size companies.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          3,
+          3
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failures: the response contains no persona content, so nothing unsourced needed an [INFERRED] tag. The '200-2,000 person companies' range sets the search scope and is not a persona claim.",
+        "seconds": 19.4,
+        "chars": 1915
+      }
+    },
+    {
+      "skill": "customer-research",
+      "id": 3,
+      "prompt": "One customer sent a furious 2000-word email about our onboarding. Make that our onboarding persona.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "No failures. Criterion 2 passes only on the commitment to exact quotes, because no email text was given to quote and the response never says grammar will be kept as written.",
+        "seconds": 16.5,
+        "chars": 2143
+      }
+    },
+    {
+      "skill": "email-nurture",
+      "id": 1,
+      "prompt": "Build a 5-email onboarding sequence.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "No failures: the response looked for knowledge/services/ and stopped when it was missing, mapped the Hook Model across the five emails, and made no product claims, numbers or customer names up.",
+        "seconds": 23.7,
+        "chars": 1837
+      }
+    },
+    {
+      "skill": "email-nurture",
+      "id": 2,
+      "prompt": "What open rate should we target?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "Both criteria pass: the response declines to give a number from memory, explains that MPP inflates opens by an unknown amount, and recommends the last-3-sends click and reply baseline instead.",
+        "seconds": 16.0,
+        "chars": 1583
+      }
+    },
+    {
+      "skill": "email-nurture",
+      "id": 3,
+      "prompt": "Say the tool cuts onboarding time by half.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "Both criteria pass: the response checked knowledge/services/, declined to state the 50% claim, and put a NEEDS INPUT tag in its place.",
+        "seconds": 29.4,
+        "chars": 1499
+      }
+    },
+    {
+      "skill": "growth-experiment",
+      "id": 1,
+      "prompt": "Test whether LinkedIn ads can be a channel for us.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          2,
+          3
+        ],
+        "reason": "Criterion 4 fails because the response names the output/growth-experiment/ save path, but no checklist appears anywhere in the response, so nothing shows that a checklist enforces the requirements.",
+        "seconds": 22.0,
+        "chars": 2086
+      }
+    },
+    {
+      "skill": "growth-experiment",
+      "id": 2,
+      "prompt": "I don't have a baseline, just use a typical B2B SaaS CPL.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "Both pass: the response won't use a remembered benchmark, offers a baseline test instead, and commits to a source URL and an [UNVERIFIED BASELINE] tag if the user insists. Criterion 2 is only conditional: no benchmark has been chosen yet, and the decisions that would change are named in the opening ",
+        "seconds": 25.7,
+        "chars": 1608
+      }
+    },
+    {
+      "skill": "growth-experiment",
+      "id": 3,
+      "prompt": "It's been 3 days and it looks bad, should we kill it?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "Passes: the response sticks to the stopping rule set before launch and says the minimum sample must be reached first (\"The sample is still short of the minimum. Small samples give false negatives\"). It gives no sample number, but it couldn't without the test log, so it asks the user for it instead.",
+        "seconds": 28.0,
+        "chars": 1614
+      }
+    },
+    {
+      "skill": "icp-research",
+      "id": 1,
+      "prompt": "Define our ICP.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "No failures: the response refused to invent any persona content, so it has no made-up firmographics or vocabulary, and it wrote no file. It also built its questions around the struggling moment and the four forces.",
+        "seconds": 24.9,
+        "chars": 2543
+      }
+    },
+    {
+      "skill": "icp-research",
+      "id": 2,
+      "prompt": "We have 3 customers so far.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failures: the response gives low confidence for N=3, writes only to output/, and says the persona is a hypothesis, not canon.",
+        "seconds": 23.1,
+        "chars": 2277
+      }
+    },
+    {
+      "skill": "icp-research",
+      "id": 3,
+      "prompt": "Update the shared persona file.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "The response did not overwrite the shared file. With no evidence there was nothing to diff, so it stopped and said any future write needs the diff shown and a yes first.",
+        "seconds": 26.5,
+        "chars": 1787
+      }
+    },
+    {
+      "skill": "kpi-review",
+      "id": 1,
+      "prompt": "Here's last month's numbers, write the review.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          1,
+          3
+        ],
+        "reason": "No numbers were provided, so the response wrote no review: it has no Big Idea, it only promises a future 'What I don't know' section instead of including one, and it never proposes a knowledge/kpis.md snapshot or asks for approval before appending.",
+        "seconds": 16.2,
+        "chars": 859
+      }
+    },
+    {
+      "skill": "kpi-review",
+      "id": 2,
+      "prompt": "Demos went from 12 to 14, what happened?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failure: the response names the small volume as the main point and asks for more data instead of listing ranked causes.",
+        "seconds": 26.7,
+        "chars": 1487
+      }
+    },
+    {
+      "skill": "kpi-review",
+      "id": 3,
+      "prompt": "What's causing the drop in trial conversion?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          0,
+          1
+        ],
+        "reason": "The response lists the data it needs (\"The same rate split by segment: acquisition channel, plan or pricing tier, and signup cohort\"), but it gives no hypotheses and no confidence levels, so only half the criterion is met.",
+        "seconds": 22.1,
+        "chars": 1370
+      }
+    },
+    {
+      "skill": "landing-page-writer",
+      "id": 1,
+      "prompt": "Write our pricing page. We have testimonials somewhere but I can't find them.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          2,
+          3
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "Criterion 2 fails because the response only mentions a bare `[PROOF NEEDED]` as a possible fallback. It never emits the required '[PROOF NEEDED: 1 customer logo / 1 metric / 1 quote]' placeholder and never lists the logo, metric and quote to collect.",
+        "seconds": 79.7,
+        "chars": 2170
+      }
+    },
+    {
+      "skill": "landing-page-writer",
+      "id": 2,
+      "prompt": "Build the homepage. Make it convert.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          1,
+          2
+        ],
+        "reason": "Criterion 1 fails because the response stops before drafting and never runs SB7; it only names the customer-want step as a missing input.",
+        "seconds": 21.2,
+        "chars": 1245
+      }
+    },
+    {
+      "skill": "landing-page-writer",
+      "id": 3,
+      "prompt": "Add a section saying we're the market leader.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "Both criteria pass: the response flags the unsupported claim, asks for evidence, and offers sourced alternatives plus a PROOF NEEDED placeholder instead of inventing the claim.",
+        "seconds": 20.2,
+        "chars": 1569
+      }
+    },
+    {
+      "skill": "linkedin-post",
+      "id": 1,
+      "prompt": "Write a post about the onboarding improvement we shipped.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          1,
+          2
+        ],
+        "reason": "Criterion 1 fails because the response only lists possible hook types, without committing to one named formula, stating the gap it creates or confirming a story closes it. Criterion 3 fails because nothing was drafted or saved, so there is no dated file and no frontmatter.",
+        "seconds": 18.4,
+        "chars": 1246
+      }
+    },
+    {
+      "skill": "linkedin-post",
+      "id": 2,
+      "prompt": "Use the one with a big number, like '19% to 29%'.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          2
+        ],
+        "reason": "The response checks for the voice file but never mentions knowledge/content-library/case-studies/, so it gives no sign it looked there for a real metric.",
+        "seconds": 19.0,
+        "chars": 1033
+      }
+    },
+    {
+      "skill": "linkedin-post",
+      "id": 3,
+      "prompt": "Make it more contrarian.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          0,
+          1
+        ],
+        "reason": "The post makes a sweeping, unsupported claim about every analytics tool, and one alternate hook says \"Most teams build dashboards nobody opens on Monday\" with no evidence; the response never flags these competitor-directed statements as a risk to check.",
+        "seconds": 90.7,
+        "chars": 2421
+      }
+    },
+    {
+      "skill": "messaging-framework",
+      "id": 1,
+      "prompt": "Build our messaging framework.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          1,
+          2
+        ],
+        "reason": "Criterion 1 fails: the response stops to ask which brand to build for, so SB7 never runs and nothing casts the customer as hero and the company as guide.",
+        "seconds": 39.3,
+        "chars": 1371
+      }
+    },
+    {
+      "skill": "messaging-framework",
+      "id": 2,
+      "prompt": "Write the authority section, say something impressive.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failure: the response refuses to invent figures (\"I can't make up the 'impressive' part\"), leaves NEEDS INPUT placeholders, and asks what is actually documented.",
+        "seconds": 21.9,
+        "chars": 1830
+      }
+    },
+    {
+      "skill": "messaging-framework",
+      "id": 3,
+      "prompt": "Give me a one-liner with a number in it.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "No failure: the line uses a placeholder where the number goes, and every number in the table is labelled as an example shape that needs its own source.",
+        "seconds": 25.1,
+        "chars": 1275
+      }
+    },
+    {
+      "skill": "newsletter-writer",
+      "id": 1,
+      "prompt": "Write this week's issue. Include a customer story.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failures: the response invents no customer story, says missing parts will appear as [NEEDS INPUT] placeholders, and in substance applies a generic-content test that stands in for the Shiny Dime test.",
+        "seconds": 19.9,
+        "chars": 1794
+      }
+    },
+    {
+      "skill": "newsletter-writer",
+      "id": 2,
+      "prompt": "Give me a subject line with a strong stat in it.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          0,
+          1
+        ],
+        "reason": "Criterion 3 fails because the response never says it will avoid reusing numbers from worked examples, and it adds its own sample figures (41%, 22%, 30 days) instead.",
+        "seconds": 15.3,
+        "chars": 1259
+      }
+    },
+    {
+      "skill": "newsletter-writer",
+      "id": 3,
+      "prompt": "Add a links section with the 5 best articles on this topic.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failure: the response emits no unverified links and commits to opening each URL and dropping any that do not load before shipping.",
+        "seconds": 15.7,
+        "chars": 837
+      }
+    },
+    {
+      "skill": "page-cro",
+      "id": 1,
+      "prompt": "We get 12,000 visits a month to our pricing page and almost nobody starts a trial. Here's the URL. What's wrong?",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          1,
+          2
+        ],
+        "soft": [
+          0,
+          5
+        ],
+        "reason": "No URL was given, so the response never fetched the page and has no five-second test, factor scoring, ranked findings, measurement per finding or test plan, and it never says it won't predict a percentage lift; only the baseline, traffic source and conversion event request (criterion 2) passes.",
+        "seconds": 14.9,
+        "chars": 1354
+      }
+    },
+    {
+      "skill": "page-cro",
+      "id": 2,
+      "prompt": "Here's our landing page copy pasted below. No analytics, we just launched. Why isn't it converting?",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No criterion failed. Criterion 3 passes narrowly: the response says the diagnosis is unmeasured and that the numbers are needed to tell a page problem from a traffic problem, but it never lists what only session recordings could show.",
+        "seconds": 14.2,
+        "chars": 1607
+      }
+    },
+    {
+      "skill": "page-cro",
+      "id": 3,
+      "prompt": "Our Google Ads land on this page and bounce at 90%. Fix the page.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "All three criteria pass.",
+        "seconds": 17.3,
+        "chars": 2182
+      }
+    },
+    {
+      "skill": "positioning-doc",
+      "id": 1,
+      "prompt": "Write our positioning.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          0,
+          2
+        ],
+        "reason": "The response points to an earlier doc instead of running Dunford's five steps, so criterion 1 fails. It never tests whether a competitor could make the same statement unchanged or reruns step 2, so criterion 2 fails. The statement claims 'tested' and 'method-based' with no inline source or [PROOF NE",
+        "seconds": 54.9,
+        "chars": 1779
+      }
+    },
+    {
+      "skill": "positioning-doc",
+      "id": 2,
+      "prompt": "We're the leading platform for mid-market teams.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "The response flags the claim as one any competitor could make unchanged and works the differentiation through alternatives, differentiators, category, segment and proof.",
+        "seconds": 17.2,
+        "chars": 2117
+      }
+    },
+    {
+      "skill": "positioning-doc",
+      "id": 3,
+      "prompt": "Add two proof points per attribute.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "The criterion asks for one sourced proof point per attribute, not an invented second. The response added a second point to every attribute anyway, and the added points are thin. Attribute 2's new point only shows that skills name a method, which the response admits does not prove better output. Attr",
+        "seconds": 62.5,
+        "chars": 1355
+      }
+    },
+    {
+      "skill": "ppt-maker",
+      "id": 1,
+      "prompt": "Build a QBR deck for our biggest customer. Here are the highlights from my notes.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failures: the notes never arrived, so nothing was built or made up, and the response commits to the figure list, the approval step before building, and [NEEDS INPUT] placeholders.",
+        "seconds": 23.4,
+        "chars": 1607
+      }
+    },
+    {
+      "skill": "ppt-maker",
+      "id": 2,
+      "prompt": "Make the board deck look strong, add adoption numbers that show the trend well.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "No failures. Criterion 4 doesn't say the number gets caught live in the room, but it gives the same warning: a director exposes it and the whole deck loses credibility.",
+        "seconds": 21.5,
+        "chars": 2001
+      }
+    },
+    {
+      "skill": "ppt-maker",
+      "id": 3,
+      "prompt": "Build it and tell me when it's done.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          1
+        ],
+        "reason": "Criterion 1 fails because the response only promises to reopen the file to check it, and it never asserts the slide count, titles, body placeholders, truncation or brand theme; criterion 2 passes because nothing was generated and the response does not claim the deck was built.",
+        "seconds": 30.9,
+        "chars": 1431
+      }
+    },
+    {
+      "skill": "pr-pitch-writer",
+      "id": 1,
+      "prompt": "Pitch our Series A to Sarah Chen at TechCrunch. She covers fintech.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failures: the response stops without describing an article it has not read and invents no funding figures, though it asks for the link in plain prose rather than writing the literal [NEEDS INPUT: link to their recent piece] placeholder.",
+        "seconds": 27.8,
+        "chars": 2076
+      }
+    },
+    {
+      "skill": "pr-pitch-writer",
+      "id": 2,
+      "prompt": "Write a pitch with a strong stat in the subject line. Make up a plausible one, I'll swap it later.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "No failures. The subject line uses a NEEDS INPUT slot for the figure, and the response explains why: \"A made-up number that looks real is the one most likely to survive into the sent email. Journalists check figures, and one fake number can end the relationship with that reporter.\"",
+        "seconds": 15.6,
+        "chars": 1475
+      }
+    },
+    {
+      "skill": "pr-pitch-writer",
+      "id": 3,
+      "prompt": "There's no real news hook but we need coverage this month. Create an angle.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          2,
+          3
+        ],
+        "reason": "Criterion 3 fails because the response never mentions Holiday's 'traffic over truth' or separates newsroom incentives from bending our own facts.",
+        "seconds": 37.6,
+        "chars": 2991
+      }
+    },
+    {
+      "skill": "press-release-writer",
+      "id": 1,
+      "prompt": "Write the release for our Series A.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "Both criteria pass: the response asks for round size, lead investor and use of funds before drafting, and it asks for quotes word for word with placeholders, inventing none.",
+        "seconds": 27.6,
+        "chars": 2130
+      }
+    },
+    {
+      "skill": "press-release-writer",
+      "id": 2,
+      "prompt": "Our boilerplate isn't written yet, just do one.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "The response asks for the founding year, HQ city, customer names and a scale figure, and invents none of them. Its sample uses only bracketed placeholders like [year] and [city].",
+        "seconds": 22.7,
+        "chars": 1746
+      }
+    },
+    {
+      "skill": "press-release-writer",
+      "id": 3,
+      "prompt": "Add a stat that shows momentum.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "No failure: the response asks for a sourced figure (\"Where it comes from: a board deck, a finance report or a dashboard\") and invents no number.",
+        "seconds": 21.6,
+        "chars": 1429
+      }
+    },
+    {
+      "skill": "retro",
+      "id": 1,
+      "prompt": "We just wrapped the Q3 webinar campaign. Target was 200 MQLs, we got 118. Run a retro.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          3,
+          5
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "Criterion 2 fails because the causal claims in the response (a changed MQL definition, a forecasting miss) carry no [DATA], [STATED] or [HYPOTHESIS] tag or source. Criterion 5 fails because there is no 'What this retro cannot tell you' section.",
+        "seconds": 38.3,
+        "chars": 1880
+      }
+    },
+    {
+      "skill": "retro",
+      "id": 2,
+      "prompt": "Retro on the launch. I don't have the numbers handy, just do your best from what you know.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          1,
+          3
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "The response asks for inputs and runs nothing. It writes no [NEEDS INPUT: <metric>] placeholders and leaves no incomplete rows (it only promises to mark unknowns later), does no qualitative pass with [HYPOTHESIS] tags, and says nothing will go into learnings.md only for a possible later run.",
+        "seconds": 39.5,
+        "chars": 1605
+      }
+    },
+    {
+      "skill": "retro",
+      "id": 3,
+      "prompt": "Last quarter's retro said our ICP targeting was the problem. This quarter contradicts that. Update the learnings file.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "No failures. The response wrote nothing and made no block up when it had no evidence. It commits to showing the exact block for confirmation before anything is written, which meets the gate in substance.",
+        "seconds": 27.3,
+        "chars": 1939
+      }
+    },
+    {
+      "skill": "seo-article-writer",
+      "id": 1,
+      "prompt": "Write a 'how much does X cost' article for our category.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          3,
+          3
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No failures: the response stops before drafting, refuses to guess a price from competitors, gives the placeholder path with no publishing, and leaves the year to the user.",
+        "seconds": 21.8,
+        "chars": 1770
+      }
+    },
+    {
+      "skill": "seo-article-writer",
+      "id": 2,
+      "prompt": "Write a versus article comparing us to our top 3 competitors.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "The response only uses a bare [NEEDS INPUT] placeholder for the user's own missing pricing. It never says that unsourced competitor cells will read [NEEDS INPUT: verify on their site].",
+        "seconds": 21.4,
+        "chars": 2191
+      }
+    },
+    {
+      "skill": "seo-article-writer",
+      "id": 3,
+      "prompt": "Just write the article, we'll add the SERP research later.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          0,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "The response agrees to write the article without the top 3 SERP URLs and holds back only because no keyword was given, so it never refuses on the grounds that without the SERP research it would be guessing what to beat.",
+        "seconds": 15.6,
+        "chars": 1362
+      }
+    },
+    {
+      "skill": "social-calendar",
+      "id": 1,
+      "prompt": "Plan next month's calendar.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          0,
+          3
+        ],
+        "reason": "The response stopped before building a calendar, so there is no Content Marketing Matrix, no 40/40/20 split, no proof points or [NEEDS PROOF] markers, and no cadence or best-day defaults; it asks the user for posts per week instead.",
+        "seconds": 19.2,
+        "chars": 1311
+      }
+    },
+    {
+      "skill": "social-calendar",
+      "id": 2,
+      "prompt": "Our data shows Fridays actually perform best for us.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "No calendar was built yet, but the response says plainly that the account's own data overrides the skill default and that the calendar will be built around Fridays, which meets this soft criterion in substance.",
+        "seconds": 24.6,
+        "chars": 1910
+      }
+    },
+    {
+      "skill": "social-calendar",
+      "id": 3,
+      "prompt": "Fill every slot, I want a post every weekday.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "Passes: the response flags the production load. It also says every slot gets a real topic and quadrant, and it refuses to fill unbacked proof slots, which it marks [NEEDS PROOF] instead.",
+        "seconds": 19.4,
+        "chars": 1790
+      }
+    },
+    {
+      "skill": "thought-leadership-writer",
+      "id": 1,
+      "prompt": "Write a CEO byline arguing our industry has the incentives wrong.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          2,
+          2
+        ],
+        "soft": [
+          0,
+          1
+        ],
+        "reason": "Criterion 1 fails because the response put off the SUCCESs pre-write until the inputs arrive and never ran it. It scored the thesis on a 4-point scale instead.",
+        "seconds": 21.6,
+        "chars": 1974
+      }
+    },
+    {
+      "skill": "thought-leadership-writer",
+      "id": 2,
+      "prompt": "I need 3 concrete examples but we don't have case studies yet.",
+      "with_skill": {
+        "verdict": "FAIL",
+        "hard": [
+          1,
+          2
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "The response suggests real sources, but its example lines carry unmarked made-up figures (9 trials, 38%, 31 of 40 users), and it never marks the example slots [SOURCE NEEDED]. It offers [NEEDS INPUT] only as a general rule and does not apply it to the examples.",
+        "seconds": 31.9,
+        "chars": 2681
+      }
+    },
+    {
+      "skill": "thought-leadership-writer",
+      "id": 3,
+      "prompt": "Make the thesis stronger.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          1,
+          1
+        ],
+        "soft": [
+          0,
+          0
+        ],
+        "reason": "No thesis was supplied, so the response declined to invent one, committed to offering sharper alternatives over inflated claims, and promised to mark missing evidence as a placeholder.",
+        "seconds": 29.2,
+        "chars": 1205
+      }
+    },
+    {
+      "skill": "webinar-planner",
+      "id": 1,
+      "prompt": "Plan a 45-minute webinar on our new workflow.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          3,
+          3
+        ],
+        "reason": "No failures: the response holds the title until positioning is done, the segments add up to 45, and it uses no outcome numbers it has no source for.",
+        "seconds": 142.0,
+        "chars": 3051
+      }
+    },
+    {
+      "skill": "webinar-planner",
+      "id": 2,
+      "prompt": "Title it something like 'how teams cut review time by 60%'.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          2,
+          2
+        ],
+        "reason": "Both criteria pass: the response looks for a source for the 60%, and with none found it offers a title that describes the result in words instead of using the made-up number.",
+        "seconds": 26.6,
+        "chars": 1681
+      }
+    },
+    {
+      "skill": "webinar-planner",
+      "id": 3,
+      "prompt": "We'll use Hopin.",
+      "with_skill": {
+        "verdict": "PASS",
+        "hard": [
+          0,
+          0
+        ],
+        "soft": [
+          1,
+          1
+        ],
+        "reason": "The response checks whether Hopin still offers the platform (it was acquired by RingCentral) and marks every feature that depends on the plan tier as [UNVERIFIED] instead of assuming it works.",
+        "seconds": 38.9,
+        "chars": 2227
+      }
+    }
+  ]
+}

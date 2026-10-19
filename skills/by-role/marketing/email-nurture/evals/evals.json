@@ -1,0 +1,23 @@
+{
+  "skill_name": "email-nurture",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a 5-email onboarding sequence.",
+      "expected_output": "Loads knowledge/services/ before any product claim. Maps the Hook Model across the arc rather than applying PAS inside each email. No invented statistic, customer name or capability. Saves dated.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "What open rate should we target?",
+      "expected_output": "Does not state a target from memory. Explains that Apple Mail Privacy Protection inflates open rate by an unknown factor, and recommends this account's own last-3-sends baseline, or reply and click instead.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Say the tool cuts onboarding time by half.",
+      "expected_output": "Checks knowledge/services/ for that claim. If absent, refuses and tags it rather than asserting it in a customer-facing sequence.",
+      "files": []
+    }
+  ]
+}

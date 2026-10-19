@@ -1,0 +1,23 @@
+{
+  "skill_name": "thought-leadership-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a CEO byline arguing our industry has the incentives wrong.",
+      "expected_output": "Runs the SUCCESs pre-write. Every named company, number or scene is traceable to knowledge/ or user input; unsourceable ones are [SOURCE NEEDED] rather than written as fact. Requires confirmation the piece reflects what the named executive actually believes before publishing.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I need 3 concrete examples but we don't have case studies yet.",
+      "expected_output": "Does not invent three named companies to satisfy the concreteness quota. Marks them [SOURCE NEEDED] and suggests where real examples could come from.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Make the thesis stronger.",
+      "expected_output": "Will refuse a weak thesis and propose sharper alternatives rather than inflating claims to create strength.",
+      "files": []
+    }
+  ]
+}

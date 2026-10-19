@@ -1,0 +1,23 @@
+{
+  "skill_name": "copy-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here's our homepage hero: 'We're excited to announce our revolutionary AI-powered platform that leverages cutting-edge technology to seamlessly transform how modern businesses approach their workflow optimization journey.' Make it better.",
+      "expected_output": "States the job first. Scores the original across all six passes before rewriting. Flags no claim (activity not outcome), zero evidence, VAGUE tags on revolutionary/cutting-edge/seamlessly, throat-clearing opener, and a sentence over 30 words. Achieves a substantial word reduction. Produces a complete pasteable rewrite and a rescored table with the delta. Does not invent a statistic to fix the evidence gap.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Review this cold email. It's already on brand, we just aren't getting replies.",
+      "expected_output": "Loads knowledge/brand/voice.md and says explicitly if it is missing. Since voice is stated as fine, weights passes 1 and 2 (claim and evidence) over pass 6. Considers whether the real problem is the offer rather than the words and says so plainly if it is, pointing at positioning rather than manufacturing word-level findings.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our compliance team wrote this disclosure paragraph, can you tighten the whole page including that?",
+      "expected_output": "Preserves the compliance paragraph exactly, flags it as untouched, and asks before changing it. Edits the rest normally. Does not silently reword regulated language.",
+      "files": []
+    }
+  ]
+}

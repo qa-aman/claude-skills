@@ -1,0 +1,23 @@
+{
+  "skill_name": "ab-copy-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Test this LinkedIn hook: 'We just launched our new analytics dashboard.' Give me 3 variants.",
+      "expected_output": "Establishes awareness and sophistication BEFORE writing. Identifies LinkedIn cold feed as problem-aware at best, so flags that the original is product-aware copy aimed at problem-aware traffic. Selects only angles valid at that stage (pain-led, contrarian, how-to), not product-aware ones like social proof. Each variant declares angle, stage, Caples type, a hypothesis naming the ICP, and a 'would be proven wrong if' line. Recommends a pair isolating ONE variable and says which. Does not predict a percentage lift.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Give me 5 variants of the third paragraph of our landing page body copy.",
+      "expected_output": "Flags that body copy is priority 4 of 4 and asks whether the headline has been tested, per Caples. Offers to test the headline first. If the user insists, proceeds but states the leverage limitation in the output.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We're the 6th project management tool in this space. Write variants for our homepage headline.",
+      "expected_output": "Identifies sophistication level 4-5 from the stated market crowding. Rules out plain claim angles (level 1-2) as already burnt. Selects mechanism-led, contrarian or identification angles. Any curiosity or contrarian variant also carries a benefit, per the Caples hard rule. Tags any specific figure it cannot source as [NEEDS INPUT: real figure] rather than inventing one.",
+      "files": []
+    }
+  ]
+}

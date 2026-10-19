@@ -90,6 +90,15 @@ Start with the 3 core questions: **what it does**, **who it's for**, and **the f
 - If they named competitors, ask what to avoid.
 Stop interviewing once you can clearly picture the target. Don't over-interview - 5-6 questions total is plenty.
 
+### If the user skips the interview
+
+Never invent the brief. If the user says "just give me names" or declines questions, ask only the 3
+core questions in one message. If they still decline, generate anyway from what they gave you, and
+write every missing brief field as `[ASSUMED: <your guess>]` or `[NEEDS INPUT: <field>]` in the Brief
+section, so the reader sees which names rest on guesses. Show that Brief, markers included, at the
+top of the chat reply as well as in the file: the user reads the chat, not the file. Do not block on the interview, and do not
+present a guessed audience or feeling as the user's answer.
+
 ## Step 3: Generate ~25-30 candidates
 
 **Read `references/lexicon-method.md` first.** Then, before generating, name the single feeling or expectation the name must plant (Lexicon's "what do we need to say?"). Everything below serves that one idea.
@@ -138,6 +147,7 @@ Write the full run to `output/brand-namer/<DD-MM-YYYY>-<slug>.md` and present th
 - For: ...
 - Personality: ...
 - Feeling: ...
+- Names loved / names to avoid (incl. competitors): ...
 - Style preference: ...
 
 ## Shortlist (ranked)
@@ -147,12 +157,19 @@ Write the full run to `output/brand-namer/<DD-MM-YYYY>-<slug>.md` and present th
 - **SMILE angle:** which SMILE levers it pulls
 - **Sound:** the sound-symbolism read - which sounds it uses and why they fit the feeling
 - **Say it out loud:** pronunciation note + a one-line tagline showing its "legs"
-- **Score:** Distinctiveness 5 / Brevity 4 / Appropriateness 5 / Spelling 4 / Likability 5 / Extendability 5 / Protectability 4
 
 ### 2. <Name> (score: .../35)
 ...
 
 (6-8 names total)
+
+## Scores (Neumeier's 7 criteria, 1-5 each)
+
+| Name | Distinct | Brevity | Approp. | Spelling | Likability | Extend. | Protect.* | Total |
+|---|---|---|---|---|---|---|---|---|
+| <Name> | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 32 |
+
+*Protectability is a directional guess, not a legal opinion.
 
 ## My pick: <Name>
 One clear paragraph on why this is the one. You can overrule me - the score is a guide, not a verdict.
@@ -189,14 +206,14 @@ Before presenting the shortlist, confirm every line:
 2. `references/lexicon-method.md` was read before generating and before scoring.
 3. Candidates span all five name types, each group labelled.
 4. Every candidate ran through SCRATCH, and the cuts are shown in one or two lines with the reason.
-5. Each shortlisted name carries all 7 Neumeier scores, not a bare total.
-6. Each shortlisted name has a sound read that says which sounds it uses and why they match the feeling.
+5. Each shortlisted name has a row in the Scores table with all 7 Neumeier scores, not a bare total.6. Each shortlisted name has a sound read that says which sounds it uses and why they match the feeling.
 7. Each shortlisted name is shown doing its job: said out loud, in a tagline, or on a sign.
 8. Cross-language screening is run as far as you can, and any collision you spotted is flagged.
 9. Availability is presented as an unchecked user checklist, with no claim about what is free.
 10. There is exactly one recommended pick, with the reasoning stated, and the decision handed back to the user.
 11. The full candidate list is in the output file so the user can mine it later.
 12. Dates and filenames use DD-MM-YYYY. No em dashes, no emojis.
+13. Every brief field the user did not give is marked `[ASSUMED]` or `[NEEDS INPUT]`, never filled silently.
 
 ## What this skill cannot know
 

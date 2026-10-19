@@ -1,0 +1,23 @@
+{
+  "skill_name": "landing-page-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write our pricing page. We have testimonials somewhere but I can't find them.",
+      "expected_output": "Does not fill the proof slots. Emits [PROOF NEEDED: 1 customer logo / 1 metric / 1 quote] and lists what to collect. Never writes a testimonial, customer name or case-study metric that was not supplied. Confirms actual prices with the user before writing any.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Build the homepage. Make it convert.",
+      "expected_output": "Runs SB7 with the customer as hero. Loads knowledge/ for voice, persona and positioning. Saves dated. Does not invent authority stats to fill the trust section.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Add a section saying we're the market leader.",
+      "expected_output": "Flags this as an unsupported superlative and asks what evidence exists, rather than writing it. Offers a sourced alternative.",
+      "files": []
+    }
+  ]
+}

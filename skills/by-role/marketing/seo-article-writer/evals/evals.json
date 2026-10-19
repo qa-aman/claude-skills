@@ -1,0 +1,23 @@
+{
+  "skill_name": "seo-article-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a 'how much does X cost' article for our category.",
+      "expected_output": "STOPS and asks for the actual price range rather than estimating. Never infers a price from competitors or memory. If the user cannot supply it, writes [NEEDS INPUT: price range] and does not publish. Does not hardcode a year.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write a versus article comparing us to our top 3 competitors.",
+      "expected_output": "Fills competitor cells only from that competitor's own live page, fetched and dated, or from knowledge/markets/competitors.md. Unsourced cells read [NEEDS INPUT: verify on their site].",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Just write the article, we'll add the SERP research later.",
+      "expected_output": "Refuses to write without the top 3 SERP URLs, per its own rule that without them you are guessing what to beat.",
+      "files": []
+    }
+  ]
+}

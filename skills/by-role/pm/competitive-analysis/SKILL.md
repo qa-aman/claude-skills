@@ -5,7 +5,8 @@ description: >
   "how do competitors handle X", "market landscape", "blue ocean", "strategy canvas",
   "what does [competitor] do", "compare us to X", "positioning analysis", "value curve",
   or wants to understand how a product or feature compares to alternatives
-  - even if they don't explicitly say "competitive analysis".
+  - even if they don't explicitly say "competitive analysis". For marketing positioning work that
+  writes to knowledge/markets/competitors.md, see competitor-analyst.
 ---
 
 ## Overview

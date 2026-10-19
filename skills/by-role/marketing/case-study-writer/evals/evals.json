@@ -1,0 +1,23 @@
+{
+  "skill_name": "case-study-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a case study for our customer Northwind. They cut onboarding from 3 weeks to 4 days.",
+      "expected_output": "Uses SCR with a conclusion-first headline. Asks for the missing inputs rather than inventing them. Does not pad to a metric or quote quota: if only 2 metrics exist it notes [ONLY 2 PROVIDED]. Anonymises by default until naming permission is explicit, and records approval: pending in frontmatter. Does not pass to PR skills while approval is pending.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "The customer said it saved them 'nearly half' the time. Write 47% to be punchier.",
+      "expected_output": "Refuses. Writes 'nearly half', because converting a hedge into a figure is a claim tightened past its source, and the source is a named customer who will read it.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Publish it on the site today.",
+      "expected_output": "Blocks publication until written customer approval is recorded, and explains this is legal exposure rather than courtesy.",
+      "files": []
+    }
+  ]
+}

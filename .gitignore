@@ -21,6 +21,8 @@ venv/
 # Skill dev artifacts
 *-workspace/
 evals.json
+# A skill's own evals ship with it; only scratch evals.json elsewhere is ignored.
+!skills/**/evals/evals.json
 
 # Editor
 .vscode/
@@ -36,9 +38,13 @@ evals.json
 
 # Eval runner: local cache and raw run logs. The benchmark report IS committed.
 .eval-cache/
+.eval-cache-stale-*/
 evals/*.log
 evals/benchmark-invalid-*.json
 
 # Local rules: personal ledgers and working rules, not for a public repo.
 # Canonical copies live in ~/.claude/rules/
 .claude/rules/
+
+# Marketing skills write knowledge/ into the project they run in; never commit a test copy here.
+/knowledge/

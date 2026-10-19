@@ -1,7 +1,5 @@
 ---
 name: pm-weekly-update
-created_by: Aman Parmar
-last_modified: 20-04-2026
 description: |
   Generate weekly or monthly status updates from local PM data. Use this skill when:
   - It's end of week and you need a status update for leadership or stakeholders

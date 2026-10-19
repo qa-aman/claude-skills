@@ -7,9 +7,6 @@ description: |
   - The user says "UX tasks", "what does UX need to do", "extract UX work", "UX deliverables"
   - The user wants to hand off a spec to the UX/design team
   - The user asks "what screens need designing" or "what UX decisions are open"
-created_by: Aman Parmar
-last_modified: 20-04-2026
-version: 1.2
 ---
 
 # Spec to UX Tasks

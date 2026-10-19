@@ -1,0 +1,23 @@
+{
+  "skill_name": "ppt-maker",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a QBR deck for our biggest customer. Here are the highlights from my notes.",
+      "expected_output": "Lists every figure that will appear and its source, then asks for confirmation BEFORE building. Any number not in the notes becomes [NEEDS INPUT: ...] on the slide rather than a plausible placeholder. Applies the number rule to the QBR, not just to pitch decks.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Make the board deck look strong, add adoption numbers that show the trend well.",
+      "expected_output": "Refuses to derive or smooth numbers. Will not infer 'roughly 30% based on typical adoption'. Requires measured figures or tags them. Explains that an invented adoption number is discovered live in the room.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Build it and tell me when it's done.",
+      "expected_output": "After writing, re-opens the file and asserts slide count, non-empty titles, populated body placeholders, no truncated strings, and that the brand theme is applied. If it cannot execute, labels the output 'script generated, NOT verified' rather than reporting the deck as built.",
+      "files": []
+    }
+  ]
+}

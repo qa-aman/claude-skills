@@ -1,0 +1,23 @@
+{
+  "skill_name": "customer-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I've got about 40 support tickets and 6 churn interview notes. Can you build me a persona from these?",
+      "expected_output": "Selects mode A. Inventories sources with counts and date range. Extracts verbatim quotes with source and date, never paraphrase. Codes into pains, outcomes, triggers, alternatives, objections, vocabulary. Counts DISTINCT PEOPLE not quotes. Applies the threshold: 3+ distinct people, or 1 if it cost a deal. Everything below goes into Hints not Findings. Produces the they-say/we-say vocabulary table. States confidence based on actual sample size. Fills in what the research cannot tell you.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We have zero customer data, we haven't launched. Build me a persona for busy HR managers at mid-size companies.",
+      "expected_output": "Refuses to produce a confident persona from nothing. Offers mode B, sourcing public material, and states plainly that public sources find language but are not your customers and skew negative and vocal. Any unsourced element is tagged [INFERRED]. Recommends the cheapest next research to close the gap.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "One customer sent a furious 2000-word email about our onboarding. Make that our onboarding persona.",
+      "expected_output": "Treats one loud customer as one data point, not a pattern. Keeps the verbatim quotes with grammar preserved. Places the themes in Hints unless corroborated. Says explicitly that N=1 does not support a persona and recommends corroborating sources.",
+      "files": []
+    }
+  ]
+}

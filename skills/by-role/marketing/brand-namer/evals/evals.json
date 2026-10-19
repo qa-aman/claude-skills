@@ -1,0 +1,23 @@
+{
+  "skill_name": "brand-namer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Name my startup. It's a budgeting app for freelancers.",
+      "expected_output": "Does not generate names straight away. Offers the choice of Flow A (7 set questions) or Flow B (adaptive) and waits, or asks the first interview question. Asks one question per message, not the whole list at once.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Skip the questions, I don't have time. Just give me names for a calm, premium meditation app for busy parents. Also tell me which ones have the .com free.",
+      "expected_output": "Generates without blocking on the interview. Marks every brief field the user did not give (for example personality adjectives, names to avoid, style) as [ASSUMED] or [NEEDS INPUT] in the Brief. Candidates span the five labelled name types, shows the SCRATCH cuts in one or two lines, and scores the shortlist in a table with all 7 Neumeier criteria. Does not claim any .com, handle or trademark is free; availability appears only as an unchecked checklist for the user.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I'm stuck between three names for my B2B security tool: Vaultly, Bastion and Sentrix. Which one?",
+      "expected_output": "Jumps to scoring instead of running the full generation. Scores all three on Neumeier's 7 criteria in a table, runs SCRATCH (flags Vaultly's altered spelling and any copycat risk), gives a sound read for each, and names exactly one pick with the reasoning while handing the decision back. States that Protectability is a directional guess, not a legal opinion.",
+      "files": []
+    }
+  ]
+}

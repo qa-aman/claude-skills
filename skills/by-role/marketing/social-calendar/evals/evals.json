@@ -1,0 +1,23 @@
+{
+  "skill_name": "social-calendar",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan next month's calendar.",
+      "expected_output": "Enforces the Content Marketing Matrix with quadrant labels and the 40/40/20 target, flags warning signs. Proof points come only from knowledge/content-library/ or knowledge/services/; weeks without one read [NEEDS PROOF]. Presents cadence and best-day figures as defaults, not platform rules.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our data shows Fridays actually perform best for us.",
+      "expected_output": "The account's own data overrides the defaults in the skill, and the calendar says so explicitly.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Fill every slot, I want a post every weekday.",
+      "expected_output": "Flags the production load and refuses to pad with filler that has no business reason or quadrant.",
+      "files": []
+    }
+  ]
+}

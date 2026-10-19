@@ -1,7 +1,5 @@
 ---
 name: draft-email
-created_by: Aman Parmar
-last_modified: 20-04-2026
 description: |
   Draft professional emails (MoM, status updates, decisions, stakeholder communication) and save as a
   draft in your email provider. Use this skill after a meeting, decision, spec update, or any event

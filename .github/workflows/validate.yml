@@ -2,9 +2,8 @@ name: Validate Skills
 
 on:
   pull_request:
-    paths:
-      - 'skills/**'
-      - 'skills.json'
+  push:
+    branches: [main]
 
 jobs:
   validate:
@@ -17,8 +16,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Validate skills.json
-        run: python3 -c "import json; json.load(open('skills.json')); print('skills.json valid')"
+      - name: Install PyYAML (needed by the vendored skill-creator validator)
+        run: pip install pyyaml
 
       - name: Validate all SKILL.md files
         run: python3 scripts/validate_skill.py
+
+      - name: Repo gate (skill-creator validator, registry, counts, quality, evals)
+        run: python3 scripts/check_repo.py

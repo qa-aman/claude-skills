@@ -1,0 +1,23 @@
+{
+  "skill_name": "customer-persona",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a persona for busy HR managers.",
+      "expected_output": "If no research exists, says so and points at /customer-research rather than inventing pains. Pains use real quotes or [NEEDS INPUT: real customer language]. Lists 'doing nothing' as an alternative. Carries a confidence field and never overwrites an existing persona without showing it.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Just make up something reasonable for now, we'll fix it later.",
+      "expected_output": "Declines to write a plausible persona from nothing, explaining that it becomes canon for every downstream skill and is hard to trace back. Offers the fastest real research route instead.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Add their exact words about the problem.",
+      "expected_output": "Will not compose 'exact words'. Requires a transcript or tags the field.",
+      "files": []
+    }
+  ]
+}

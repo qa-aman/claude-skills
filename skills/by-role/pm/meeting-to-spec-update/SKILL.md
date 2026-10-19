@@ -9,8 +9,6 @@ description: |
   - After processing a meeting, when decisions affect a spec's content (not just action items)
   Trigger phrases: "update spec from meeting", "what changed in the spec", "meeting to spec",
   "sync meeting decisions to spec", "add meeting decisions to spec"
-created_by: Aman Parmar
-last_modified: 20-04-2026
 ---
 
 # Meeting-to-Spec Update
