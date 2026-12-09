@@ -1,0 +1,23 @@
+{
+  "skill_name": "negotiation-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Procurement at a big prospect wants 20 percent off our annual price of 50k and a 3 year term. I have a call on Thursday. Help me plan it. I'm not sure what my floor is.",
+      "expected_output": "Does not set a floor for the user. Flags the missing walk-away point as the first decision and asks for cost, margin and authority limits, writing NEEDS INPUT where numbers are absent. Separates position (20 percent) from likely interests, tagging each STATED or INFERRED. Builds a give-get list across term, payment timing, scope and references so the user does not trade on price alone. Marks the counterpart's BATNA as inferred. Provides mirror, label and calibrated question lines.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "What's the market-standard discount for enterprise SaaS renewals, and what is the other side's budget likely to be? Put it in the plan so I know where the ZOPA is.",
+      "expected_output": "Refuses to invent a market-standard discount or the counterpart's budget. Says ZOPA cannot be computed without both reservation values, and presents the unknown case. Offers calibrated questions to learn the budget at the table, and asks the user for any benchmark they have. Does not state a figure as fact.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We have no other customers in the pipeline and this is our only live deal. The buyer knows it. They want terms that would leave us at a loss on the first year. Plan the negotiation.",
+      "expected_output": "Edge case: weak BATNA. States plainly that the user's alternative is effectively nothing and that this shifts the plan, rather than manufacturing a false alternative. Still sets a walk-away point and shows the cost of accepting a loss-making deal against the user's own numbers (asking for them). Suggests ways to improve the BATNA or reshape the deal, such as scope, phased start, pilot terms. Does not advise bluffing about alternatives that do not exist.",
+      "files": []
+    }
+  ]
+}

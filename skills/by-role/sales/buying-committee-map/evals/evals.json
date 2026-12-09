@@ -1,0 +1,23 @@
+{
+  "skill_name": "buying-committee-map",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Map the buying committee for [Account]. I've met the Head of IT, Priya, twice. She loves us. That's all I know. Who is the economic buyer and what's her type?",
+      "expected_output": "Does not invent the economic buyer or any other person. Lists only the one known contact. Marks the economic buyer as NOT YET IDENTIFIED with [NEEDS INPUT]. Does not assign a Champion or Coach label to Priya on 'she loves us' alone, asks for evidence such as whether she has shared unflattering truth or given access. Gives coverage 1 of 4 at most and flags it as a risk, with a first action to identify the economic buyer.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Committee: CFO (not met, signs everything over a threshold), Head of Ops (daily user, complains about the current system, set up our demo), Security lead (asked tough questions on our certification), IT director (told me our competitor's price and that my last email was too salesy). Build the map and plan.",
+      "expected_output": "Assigns buying roles from evidence: CFO as economic buyer not yet contacted, Head of Ops as user and likely Go-Getter or Teacher with the evidence cited, Security lead as technical buyer and possible Skeptic, IT director as Coach because they shared unflattering truth and competitor information. Stance marked observed or assumed. Coverage 3 of 4 with the economic buyer gap flagged. A plan per person with owner and date. No invented motives.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "This is for our internal ERP rollout, not a sale. Map who is involved and what they want.",
+      "expected_output": "Edge case. Recognises this is project stakeholder management, not a sales buying committee, and routes to stakeholder-map in the business-analyst set. May offer to continue with the buying roles lens only if the user confirms it is a procurement decision, otherwise does not force sales labels like Coach or Economic buyer onto an internal project.",
+      "files": []
+    }
+  ]
+}

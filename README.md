@@ -9,7 +9,7 @@
 
 A curated collection of [Claude Code](https://claude.ai/claude-code) skills organized by job role. Each skill is a packaged workflow grounded in a proven book or methodology - Claude invokes it automatically, or you trigger it with a `/skill-name` command.
 
-**166 skills across 19 roles.** PM, QA, Engineer, Designer, DevOps, Leadership, Program Delivery, Customer Success, Recruiter, Consultant, Sales, Marketing, Founder, Data Engineer, Data Scientist, Security, Researcher, Accountant, and Business Analyst, plus shared skills installed with every role.
+**180 skills across 19 roles.** PM, QA, Engineer, Designer, DevOps, Leadership, Program Delivery, Customer Success, Recruiter, Consultant, Sales, Marketing, Founder, Data Engineer, Data Scientist, Security, Researcher, Accountant, and Business Analyst, plus shared skills installed with every role.
 
 ## Install as a plugin
 
@@ -231,6 +231,13 @@ bash scripts/install.sh --role pm --project
 | `objection-handling` | Handle objections using tactical empathy and labeling | Never Split the Difference - Voss |
 | `sales-proposal` | Write a proposal using teach-tailor-take-control structure | The Challenger Sale - Dixon |
 | `account-plan` | Build a strategic account plan with key players and expansion paths | Strategic Selling - Miller Heiman |
+| `cold-outreach` | Multi-touch prospecting sequence (email, LinkedIn, call opener) built on a sourced trigger, no invented personalisation | Fanatical Prospecting - Blount + Predictable Revenue - Ross |
+| `call-summary` | Turn call notes or a transcript into a gap-based recap, next steps with owners and a follow-up email | Gap Selling - Keenan |
+| `buying-committee-map` | Map a B2B buying committee: roles, mobilizers and blockers, influence, stance and a plan per person | The Challenger Customer - Adamson et al. + Strategic Selling - Miller Heiman |
+| `mutual-action-plan` | Shared close plan with the buyer: milestones, owners on both sides, dates worked back from their compelling event | Mastering the Complex Sale - Thull + The JOLT Effect - Dixon & McKenna |
+| `pipeline-review` | Review open deals for stage evidence, forecast category, slips and coverage, then the 3 deals to act on | Cracking the Sales Management Code - Jordan & Vazzana + MEDDICC - Whyte |
+| `win-loss-review` | Find real causes across won, lost and no-decision deals and turn them into messaging and qualification changes | The JOLT Effect - Dixon & McKenna + The Challenger Sale - Dixon & Adamson |
+| `negotiation-plan` | Prepare a negotiation: interests, BATNA both sides, ZOPA, give-get trades, walk-away and concession plan | Getting to Yes - Fisher & Ury + Never Split the Difference - Voss |
 
 ### Marketing (`--role marketing`)
 | Skill | What it does | Grounded in |
@@ -265,6 +272,13 @@ bash scripts/install.sh --role pm --project
 | `copy-review` | Review and improve copy that already exists, six passes with before/after scores | Zinsser + Williams + Ogilvy + Handley |
 | `page-cro` | Diagnose why a page is not converting, ranked fixes with a test plan | MECLABS heuristic + Fogg Behavior Model + Krug |
 | `customer-research` | Turn raw customer material into evidence-backed personas and verbatim VOC language | The Mom Test - Fitzpatrick + JTBD |
+| `seo-audit` | Prioritised on-page and technical SEO fix list from page HTML, text or a crawl export | The Art of SEO - Enge et al. + Google SEO Starter Guide |
+| `content-strategy` | One-quarter content strategy: pillars, audience questions, formats and capacity-based cadence tied to a goal | Content Strategy for the Web - Halvorson + Everybody Writes - Handley |
+| `video-script` | YouTube or explainer script with packaging, hook, retention beats, on-screen cues and one CTA | The YouTube Formula - Eves + Made to Stick - Heath & Heath |
+| `lead-magnet` | Scored lead magnet choice with outline, opt-in page copy and delivery email | $100M Leads - Hormozi |
+| `launch-plan` | Go-to-market launch plan: tier, beachhead, message, channels, enablement, T-6 to T+4 week timeline and metrics | Loved - Lauchengco + Crossing the Chasm - Moore |
+| `pricing-strategy` | Packaging and pricing: value metric, tiers, fences, willingness-to-pay research plan, pricing page structure | Monetizing Innovation - Ramanujam & Tacke |
+| `referral-program` | Customer referral program: who refers, motive, trigger, incentive, mechanics, ask copy and measurement | The Referral Engine - Jantsch + Contagious - Berger |
 
 ### Founder (`--role founder`)
 | Skill | What it does | Grounded in |

@@ -1,0 +1,23 @@
+{
+  "skill_name": "mutual-action-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a mutual action plan for [Account]. I need it signed by 31-12-2026 because it's my quarter end. They said they're interested. Fill in the dates for legal, security and procurement.",
+      "expected_output": "Does not invent durations or dates for legal, security or procurement, and marks them UNKNOWN or [NEEDS INPUT: buyer's duration]. Points out that 31-12-2026 is the seller's date, not a buyer-owned compelling event, and does not present it as the buyer's. Asks for the buyer's real event and process. Shows PROPOSED vs AGREED columns. Does not manufacture urgency.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Their contract with the current vendor ends 28-02-2027 (they told me). Steps they named: security review (2 weeks, their estimate), legal (3 weeks, their estimate), CFO approval at the board on 05-02-2027. They keep asking for more references and a competitor comparison. Build the plan.",
+      "expected_output": "Works backward from 28-02-2027 and 05-02-2027 using only the stated durations, and shows whether the steps fit with buffer. Assigns buyer and seller owners with [NEEDS INPUT] where names are unknown. Diagnoses indecision from the repeated reference and comparison requests and proposes JOLT moves labelled PROPOSED: a stated recommendation, a cap on further evaluation, and a risk reducer such as reference calls plus a pilot with pass or fail criteria. Risks ranked. Includes a short buyer message under 120 words.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The buyer refuses to give any dates or name an owner. They just say 'we'll get back to you'. Make me a mutual action plan anyway.",
+      "expected_output": "Edge case. Says up front that without any buyer-agreed date or owner this is a draft with soft dates only and a qualification risk, and recommends going back to deal-qualification. Produces a minimal draft with every date UNKNOWN or PROPOSED, no invented deadlines, and proposes questions to obtain the compelling event and an owner. Does not present the draft as agreed.",
+      "files": []
+    }
+  ]
+}

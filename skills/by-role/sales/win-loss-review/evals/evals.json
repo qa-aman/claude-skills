@@ -1,0 +1,23 @@
+{
+  "skill_name": "win-loss-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We lost two deals last month and both said they went with a cheaper competitor. Our CRM says 'price' for both. Can you write up why we are losing and what we should change in our pricing and messaging?",
+      "expected_output": "States n=2 first and treats the result as anecdotes, not a finding. Declines to generalise a pricing rule from two deals and says what sample would make it a signal. Tests whether 'price' is supported by buyer evidence rather than accepting the CRM label. Asks for interview notes or buyer statements. Does not invent competitor prices or buyer quotes. Offers what can be checked now, such as whether value was taught.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here are 14 closed deals from Q3 with CRM reasons and rep notes: 5 won, 4 lost to a competitor, 5 'no decision'. Notes on the no-decision ones say things like 'they wanted to look at other options' and 'went quiet after the demo'. Do a win-loss review.",
+      "expected_output": "Reports the sample split (5/4/5) at the top. Analyses the no-decision deals separately from the competitor losses and diagnoses the indecision type per deal from the notes, writing NEEDS INPUT where the notes do not say. Applies the JOLT lens (judge, offer recommendation, limit exploration, take risk off) and the Challenger lens (teach, tailor, take control) with counts, not vague words. Labels any pattern with its n and confidence. Each change is tagged messaging, qualification or enablement with a check.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Only have a CRM export with a loss reason column, no interviews. 40 lost deals. Top reason is 'budget'. Do the analysis and tell me what the buyers were really thinking.",
+      "expected_output": "Edge case: large n but thin evidence. Says a CRM reason column cannot show what buyers were thinking, flags the self-reported bias, and refuses to claim buyer intent. Reports the distribution of reasons with counts. Notes that budget is often a surface reason, recommends 5 to 10 buyer interviews and gives the questions to ask. Does not fabricate buyer motives.",
+      "files": []
+    }
+  ]
+}

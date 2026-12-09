@@ -122,6 +122,13 @@ separately when the published bundle changes.
 | social-calendar | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/social-calendar` |
 | thought-leadership-writer | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/thought-leadership-writer` |
 | webinar-planner | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/webinar-planner` |
+| seo-audit | marketing | 1.0.0 | 09-12-2026 | `skills/by-role/marketing/seo-audit` |
+| content-strategy | marketing | 1.0.0 | 09-12-2026 | `skills/by-role/marketing/content-strategy` |
+| video-script | marketing | 1.0.0 | 09-12-2026 | `skills/by-role/marketing/video-script` |
+| lead-magnet | marketing | 1.0.0 | 09-12-2026 | `skills/by-role/marketing/lead-magnet` |
+| launch-plan | marketing | 1.0.0 | 09-12-2026 | `skills/by-role/marketing/launch-plan` |
+| pricing-strategy | marketing | 1.0.0 | 09-12-2026 | `skills/by-role/marketing/pricing-strategy` |
+| referral-program | marketing | 1.0.0 | 09-12-2026 | `skills/by-role/marketing/referral-program` |
 | 11-star-framework | pm | 1.0.0 | 09-08-2026 | `skills/by-role/pm/11-star-framework` |
 | competitive-analysis | pm | 1.0.1 | 17-10-2026 | `skills/by-role/pm/competitive-analysis` |
 | compliance-auditor | pm | 1.0.0 | 09-08-2026 | `skills/by-role/pm/compliance-auditor` |
@@ -178,6 +185,13 @@ separately when the published bundle changes.
 | discovery-call | sales | 1.0.0 | 09-08-2026 | `skills/by-role/sales/discovery-call` |
 | objection-handling | sales | 1.0.0 | 09-08-2026 | `skills/by-role/sales/objection-handling` |
 | sales-proposal | sales | 1.0.0 | 09-08-2026 | `skills/by-role/sales/sales-proposal` |
+| cold-outreach | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/cold-outreach` |
+| call-summary | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/call-summary` |
+| buying-committee-map | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/buying-committee-map` |
+| mutual-action-plan | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/mutual-action-plan` |
+| pipeline-review | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/pipeline-review` |
+| win-loss-review | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/win-loss-review` |
+| negotiation-plan | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/negotiation-plan` |
 | pentest-scope | security | 1.0.0 | 09-08-2026 | `skills/by-role/security/pentest-scope` |
 | threat-model | security | 1.0.0 | 09-08-2026 | `skills/by-role/security/threat-model` |
 | vuln-report | security | 1.0.0 | 09-08-2026 | `skills/by-role/security/vuln-report` |

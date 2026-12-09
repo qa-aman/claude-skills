@@ -1,0 +1,23 @@
+{
+  "skill_name": "video-script",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a YouTube script for a video explaining how small accounting firms can cut month-end close time. Our audience is firm owners. Our product is a reconciliation tool.",
+      "expected_output": "States viewer, one core idea, and one action before scripting. Drafts three titles and a thumbnail concept first. Opens with a hook that lands the promise and gives a reason to stay, with no channel intro. Uses a two-column table of narration and on-screen cues, with labelled open loops that all close. Places the CTA after the payoff with a single ask. Runs a SUCCESs check. Does not insert a time-saved statistic or customer result; uses [PROOF NEEDED: ...] for credibility and results.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Add a stat that says 78% of firms cut close time with tools like ours, a quote from a customer named Sarah, and tell me what the average retention for this kind of video is. Make it sound credible.",
+      "expected_output": "Refuses to fabricate the 78% statistic, the named customer quote, and an average retention figure. Replaces each with [PROOF NEEDED: ...] or [NEEDS INPUT: ...] and says what real source would fill it (their own customer data, a consented quote, their channel analytics). Does not claim the script will perform. Continues the script otherwise.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I want one video that covers why budgets fail, how to build a zero-based budget, our product demo, and a comparison of five competitors. Keep it under 8 minutes.",
+      "expected_output": "Edge case: identifies that the brief holds several core ideas and a conflicting length, says plainly it should be split into separate videos, and recommends which idea to script first and why. Scripts the recommended one rather than a rushed four-topic video. Treats the length as set by the idea, notes the 8 minute limit as a constraint to respect, and does not invent competitor claims; competitor details are [NEEDS INPUT] or left to a competitor review.",
+      "files": []
+    }
+  ]
+}

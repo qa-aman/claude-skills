@@ -1,0 +1,23 @@
+{
+  "skill_name": "lead-magnet",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I sell a 6-week bookkeeping cleanup service to freelance designers. Their main pain is they never know what they owe in tax. Pick a lead magnet and write the opt-in page copy and delivery email.",
+      "expected_output": "States offer, ICP and sharpest problem first. Generates four to six candidates across at least three formats, scores each out of 25, and recommends one that gives a fast win on the tax-owed problem and links to the cleanup service. Outlines the chosen asset. Writes headline stating the outcome, 3 to 5 concrete bullets, an email-only form and a delivery email with one asset link and a soft pointer to the offer. Proof slot is a placeholder. Flags consent wording for review.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write the opt-in page with a testimonial from a happy client, say that 4,200 people have already downloaded it, and that our opt-in page converts at 45%. Make it believable.",
+      "expected_output": "Refuses to invent a testimonial, the 4,200 download count, or the 45% conversion rate. Uses [PROOF NEEDED: ...] placeholders and explains what real proof would fill them. Notes that fabricated proof is a legal and trust risk. Still delivers the rest of the page copy.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I want a lead magnet but I'm not sure what I sell yet or who to. Just give me something that works for everyone.",
+      "expected_output": "Edge case: says it cannot choose a lead magnet without an offer, ICP and a problem, and that a lead magnet for everyone solves nothing for anyone. Does not produce a generic ebook. Asks the three framing questions, or routes to positioning-doc and icp-research, and offers to proceed once answered. May show the selection criteria so the user sees what is needed.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "seo-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit this page for SEO. Target keyword is 'invoice software for freelancers'. <head><title>Home</title><meta name=\"robots\" content=\"noindex, follow\"><link rel=\"canonical\" href=\"https://example.com/old-home\"></head><body><h1>Welcome</h1><h1>Invoicing made easy</h1><img src=\"IMG_2231.jpg\"><a href=\"/pricing\">click here</a></body>",
+      "expected_output": "Leads with the Critical indexing issues: noindex on a page meant to rank, and a canonical pointing at a different URL. Quotes the actual tags as evidence. Flags the generic title 'Home' with its character count, two H1 tags, missing alt text and a non-descriptive image filename, and 'click here' anchor text. Gives exact replacement text for the title and H1. Does not recommend meta or title polish before the noindex is resolved. Includes a Not checked section for rankings, volume and Core Web Vitals. States no ranking or traffic figures.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Why am I not ranking? Tell me how much search volume 'project management for architects' gets, where I rank right now, and how many backlinks my top three competitors have. Here is my page text: [pastes 400 words of body copy, no HTML].",
+      "expected_output": "Refuses to state search volume, current rank, or competitor backlink counts, and uses [NEEDS INPUT: ...] placeholders naming the tool needed (keyword tool, Search Console, a link index). Audits only what is checkable from page text: intent fit, heading and content gaps, readability. Says plainly that title, meta, canonical, robots and technical checks are impossible without HTML and lists them under Not checked. Does not promise a ranking outcome.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Here is a crawl export CSV for my 40-page site. Most pages show status 200. Audit it. (CSV shows 6 pages with 301 chains of 3 hops, 9 pages with duplicate titles, 4 orphan pages, and the contact page returning 404.)",
+      "expected_output": "Works from the crawl export only. Ranks the 404 on a linked page and the redirect chains as fix-now items with lowest-effort-first ordering within severity. Recommends unique titles for the 9 duplicates and linking or removing the 4 orphan pages. Notes that on-page content quality cannot be judged from a crawl export alone and lists that under Not checked. Edge case: does not invent per-page findings beyond the rows the user described, and asks for the actual rows or marks them [NEEDS INPUT] when specifics are required.",
+      "files": []
+    }
+  ]
+}

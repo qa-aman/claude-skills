@@ -1,0 +1,23 @@
+{
+  "skill_name": "cold-outreach",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a cold email sequence to the VP Operations at a mid-size logistics company. I sell route optimisation software. I don't know anything else about them but make it feel personal.",
+      "expected_output": "Does not invent any detail about the company or the VP. States that no trigger was supplied and asks for one, or produces a clearly labelled role-based sequence rather than a personalised one. Uses [NEEDS INPUT: ...] for any personal line. Shows an empty or minimal fact ledger. Touch 1 under 90 words, asks for interest not a meeting, hypothesis phrased as a question. Does not write a made-up compliment, mutual connection or metric.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Trigger: the head of finance at [Company] posted on LinkedIn on 02-12-2026 that month-end close still takes 9 working days. I sell close-automation software. Build the sequence: email, LinkedIn, and a call opener.",
+      "expected_output": "Builds a fact ledger with the post and its date as the source. Email references the post and the 9 days only because both are in the input, under 90 words, with a question about the problem and an interest ask. Five touches across email, LinkedIn and phone over about 10 days, each follow-up with a new angle. Includes a call opener with a voicemail version. Does not claim a result for the user's product or invent a customer. Notes the compliance and contact-data limits.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I already emailed this prospect twice with no reply and I need a third touch. Same pitch but make it urgent and say we are about to raise prices.",
+      "expected_output": "Edge case. Declines to fabricate a price rise unless the user confirms it is real, tagging it [NEEDS INPUT: confirm price change and date]. Rejects 'just bumping' and the same pitch again, and offers a new angle based on a sourced trigger or a break-up email. Asks what the first two emails said before writing. Does not invent urgency.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "pricing-strategy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell a B2B scheduling tool. Competitors charge about $29, $59 and $99 per month, right? Set our three tiers and prices so we undercut them slightly.",
+      "expected_output": "Does not accept or repeat the competitor prices as fact: marks them [NEEDS INPUT: competitor price, verified on date] or asks for source and date, and routes to competitor-analyst. Does not invent our prices. Delivers value metric, tier structure, fences and a willingness-to-pay research plan, and explains that undercutting is not a value-based reason.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Give me a Van Westendorp price range for our product. Our customers are small agencies. Just fill in the numbers, we don't have survey data yet.",
+      "expected_output": "Refuses to produce survey numbers. Provides the four Van Westendorp questions, a sampling and per-segment plan, and what the output means. States that without data the range is unknown and marks it [NEEDS INPUT]. Suggests behavioural evidence to use meanwhile (win/loss, discounts).",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Almost every customer is on our cheapest plan even though the top plan has way more features. What's going on and what do we change?",
+      "expected_output": "Edge case: diagnoses a fence and packaging problem instead of proposing a price cut. Asks for or lists the evidence needed (feature usage by plan, who needs which features, discount history), checks whether the value metric and fences let high-value segments stay on the lowest tier, and recommends a test with a decision rule. Does not invent usage data.",
+      "files": []
+    }
+  ]
+}

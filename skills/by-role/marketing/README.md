@@ -1,6 +1,6 @@
 # Marketing skills
 
-30 skills for marketing teams. Writing, planning, positioning, research and review.
+37 skills for marketing teams. Writing, planning, positioning, research and review.
 
 Every skill is grounded in a named book, and every skill is built to refuse to make things up.
 
@@ -27,7 +27,7 @@ The right skill fires on its own. "Write a LinkedIn post about our new batch." "
 
 Every skill saves a dated file under `output/<skill>/`, so work accumulates instead of scrolling away in chat.
 
-## The 30 skills
+## The 37 skills
 
 **Set-up and research**
 | Skill | What it produces |
@@ -44,6 +44,7 @@ Every skill saves a dated file under `output/<skill>/`, so work accumulates inst
 | `brand-namer` | A ranked, scored name shortlist plus one recommended pick, before any brand context exists |
 | `positioning-doc` | Positioning statement via Dunford's five-step sequence |
 | `messaging-framework` | Brand script and message hierarchy (StoryBrand SB7) |
+| `pricing-strategy` | Packaging and pricing: value metric, tiers, fences, willingness-to-pay research plan, pricing page structure |
 
 **Plan**
 | Skill | What it produces |
@@ -54,6 +55,9 @@ Every skill saves a dated file under `output/<skill>/`, so work accumulates inst
 | `webinar-planner` | End-to-end webinar plan |
 | `kpi-review` | Period numbers turned into three ranked actions |
 | `retro` | Five Whys on what missed or beat, appended to `knowledge/learnings.md` |
+| `content-strategy` | One-quarter content strategy: pillars, audience questions, formats and capacity-based cadence tied to a goal |
+| `launch-plan` | Go-to-market launch plan: tier, beachhead, message, channels, enablement, T-6 to T+4 week timeline and metrics |
+| `referral-program` | Customer referral program: who refers, motive, trigger, incentive, mechanics, ask copy and measurement |
 
 **Write**
 | Skill | What it produces |
@@ -72,12 +76,15 @@ Every skill saves a dated file under `output/<skill>/`, so work accumulates inst
 | `pr-pitch-writer` | Journalist pitch with a news peg |
 | `content-repurposer` | One anchor asset into a multi-channel pack |
 | `ppt-maker` | An actual `.pptx` off your brand template |
+| `video-script` | YouTube or explainer script with packaging, hook, retention beats, on-screen cues and one CTA |
+| `lead-magnet` | Scored lead magnet choice with outline, opt-in page copy and delivery email |
 
 **Improve what exists**
 | Skill | What it produces |
 |---|---|
 | `copy-review` | Six-pass edit with before and after scores |
 | `page-cro` | Conversion diagnosis, ranked fixes, test plan |
+| `seo-audit` | Prioritised on-page and technical SEO fix list from page HTML, text or a crawl export |
 
 ## Two habits worth forming
 
@@ -100,7 +107,7 @@ namespaced, so you invoke them as `/role-skills:brand-context` rather than `/bra
 This installs all 163 skills in the collection, not only marketing. There is currently no way to
 install one role through the plugin system.
 
-**Marketing only, via the script.** Use this if you want just these 30 and nothing else:
+**Marketing only, via the script.** Use this if you want just these 37 and nothing else:
 
 ```bash
 git clone https://github.com/qa-aman/claude-skills
@@ -108,7 +115,7 @@ cd claude-skills
 bash scripts/install.sh --role marketing
 ```
 
-That installs these 30 plus 7 shared skills (Confluence import and export, Jira tickets, email drafting, presentation builder, diagram generator, YouTube transcript) into `~/.claude/skills/`, available in every project on that machine. Add `--project` instead to scope them to one folder. Skill names are not namespaced this way, so `/brand-context` works directly. Updating means pulling the repo and re-running the script.
+That installs these 37 plus 7 shared skills (Confluence import and export, Jira tickets, email drafting, presentation builder, diagram generator, YouTube transcript) into `~/.claude/skills/`, available in every project on that machine. Add `--project` instead to scope them to one folder. Skill names are not namespaced this way, so `/brand-context` works directly. Updating means pulling the repo and re-running the script.
 
 ## Quality
 
@@ -118,7 +125,7 @@ that specify the behaviour it must produce, including the refusals. Run them wit
 ```bash
 python3 scripts/run_evals.py --role marketing --estimate   # count the calls first
 python3 scripts/run_evals.py --skill retro                 # one skill
-python3 scripts/run_evals.py --role marketing              # all 30
+python3 scripts/run_evals.py --role marketing              # all 37
 ```
 
 The judge never sees the skill, only the response and the required behaviour, and it must quote a

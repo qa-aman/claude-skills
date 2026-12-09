@@ -731,6 +731,15 @@
         "repurposing"
       ]
     },
+    "marketing/content-strategy": {
+      "role": "marketing",
+      "description": "One-quarter content strategy: pillars, audience questions, formats and capacity-based cadence tied to a goal",
+      "tags": [
+        "marketing",
+        "content",
+        "strategy"
+      ]
+    },
     "marketing/content-writer": {
       "role": "marketing",
       "description": "Write marketing content in brand voice using PAS and AIDA",
@@ -814,6 +823,24 @@
         "copywriting"
       ]
     },
+    "marketing/launch-plan": {
+      "role": "marketing",
+      "description": "Go-to-market launch plan: tier, beachhead, message, channels, enablement, T-6 to T+4 week timeline and metrics",
+      "tags": [
+        "marketing",
+        "launch",
+        "gtm"
+      ]
+    },
+    "marketing/lead-magnet": {
+      "role": "marketing",
+      "description": "Scored lead magnet choice with outline, opt-in page copy and delivery email",
+      "tags": [
+        "marketing",
+        "lead-generation",
+        "lead-magnet"
+      ]
+    },
     "marketing/linkedin-post": {
       "role": "marketing",
       "description": "Write a LinkedIn post in brand voice using Hook-Story-Offer",
@@ -888,6 +915,24 @@
         "press-release"
       ]
     },
+    "marketing/pricing-strategy": {
+      "role": "marketing",
+      "description": "Packaging and pricing: value metric, tiers, fences, willingness-to-pay research plan, pricing page structure",
+      "tags": [
+        "marketing",
+        "pricing",
+        "packaging"
+      ]
+    },
+    "marketing/referral-program": {
+      "role": "marketing",
+      "description": "Customer referral program: who refers, motive, trigger, incentive, mechanics, ask copy and measurement",
+      "tags": [
+        "marketing",
+        "referral",
+        "growth"
+      ]
+    },
     "marketing/retro": {
       "role": "marketing",
       "description": "Capture campaign and launch learnings using Five Whys root cause analysis",
@@ -906,6 +951,15 @@
         "content"
       ]
     },
+    "marketing/seo-audit": {
+      "role": "marketing",
+      "description": "Prioritised on-page and technical SEO fix list from page HTML, text or a crawl export",
+      "tags": [
+        "marketing",
+        "seo",
+        "audit"
+      ]
+    },
     "marketing/social-calendar": {
       "role": "marketing",
       "description": "Plan a monthly multi-channel content calendar using the Content Marketing Matrix",
@@ -922,6 +976,16 @@
         "marketing",
         "thought-leadership",
         "content"
+      ]
+    },
+    "marketing/video-script": {
+      "role": "marketing",
+      "description": "YouTube or explainer script with packaging, hook, retention beats, on-screen cues and one CTA",
+      "tags": [
+        "marketing",
+        "video",
+        "youtube",
+        "script"
       ]
     },
     "marketing/webinar-planner": {
@@ -1424,6 +1488,33 @@
         "enterprise"
       ]
     },
+    "sales/buying-committee-map": {
+      "role": "sales",
+      "description": "Map a B2B buying committee: roles, mobilizers and blockers, influence, stance and a plan per person",
+      "tags": [
+        "sales",
+        "stakeholders",
+        "enterprise"
+      ]
+    },
+    "sales/call-summary": {
+      "role": "sales",
+      "description": "Turn call notes or a transcript into a gap-based recap, next steps with owners and a follow-up email",
+      "tags": [
+        "sales",
+        "call-notes",
+        "follow-up"
+      ]
+    },
+    "sales/cold-outreach": {
+      "role": "sales",
+      "description": "Multi-touch prospecting sequence (email, LinkedIn, call opener) built on a sourced trigger, no invented personalisation",
+      "tags": [
+        "sales",
+        "prospecting",
+        "outreach"
+      ]
+    },
     "sales/deal-qualification": {
       "role": "sales",
       "description": "Qualify a deal using the MEDDIC framework to assess metrics, economic buyer, decision criteria, and champion",
@@ -1444,6 +1535,24 @@
         "qualification"
       ]
     },
+    "sales/mutual-action-plan": {
+      "role": "sales",
+      "description": "Shared close plan with the buyer: milestones, owners on both sides, dates worked back from their compelling event",
+      "tags": [
+        "sales",
+        "closing",
+        "mutual-action-plan"
+      ]
+    },
+    "sales/negotiation-plan": {
+      "role": "sales",
+      "description": "Prepare a negotiation: interests, BATNA both sides, ZOPA, give-get trades, walk-away and concession plan",
+      "tags": [
+        "sales",
+        "negotiation",
+        "closing"
+      ]
+    },
     "sales/objection-handling": {
       "role": "sales",
       "description": "Handle sales objections using Never Split the Difference's tactical empathy and labeling techniques",
@@ -1454,6 +1563,15 @@
         "communication"
       ]
     },
+    "sales/pipeline-review": {
+      "role": "sales",
+      "description": "Review open deals for stage evidence, forecast category, slips and coverage, then the 3 deals to act on",
+      "tags": [
+        "sales",
+        "pipeline",
+        "forecast"
+      ]
+    },
     "sales/sales-proposal": {
       "role": "sales",
       "description": "Write a compelling sales proposal using The Challenger Sale's teach-tailor-take-control structure",
@@ -1462,6 +1580,15 @@
         "proposal",
         "challenger-sale",
         "closing"
+      ]
+    },
+    "sales/win-loss-review": {
+      "role": "sales",
+      "description": "Find real causes across won, lost and no-decision deals and turn them into messaging and qualification changes",
+      "tags": [
+        "sales",
+        "win-loss",
+        "analysis"
       ]
     },
     "security/pentest-scope": {
@@ -1559,15 +1686,6 @@
         "presentations"
       ]
     },
-    "shared/youtube-transcript": {
-      "role": "shared",
-      "description": "Fetch transcripts and captions from YouTube videos",
-      "tags": [
-        "youtube",
-        "transcript",
-        "research"
-      ]
-    },
     "shared/teach-me": {
       "role": "shared",
       "description": "Teach a topic, video, article, PR or spec in three stages with restatement, quizzes and a running checklist doc until understanding is proven",
@@ -1575,6 +1693,15 @@
         "learning",
         "teaching",
         "quiz",
+        "research"
+      ]
+    },
+    "shared/youtube-transcript": {
+      "role": "shared",
+      "description": "Fetch transcripts and captions from YouTube videos",
+      "tags": [
+        "youtube",
+        "transcript",
         "research"
       ]
     }

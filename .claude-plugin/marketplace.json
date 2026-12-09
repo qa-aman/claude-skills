@@ -10,7 +10,7 @@
       "name": "role-skills",
       "displayName": "Role Skills",
       "source": "./",
-      "description": "166 ready-to-use Claude Code skills organised by job role, so a PM, QA engineer, designer, marketer or analyst can install the workflows for their own job in one command.",
+      "description": "180 ready-to-use Claude Code skills organised by job role, so a PM, QA engineer, designer, marketer or analyst can install the workflows for their own job in one command.",
       "version": "2.0.0",
       "author": {
         "name": "Aman Parmar",

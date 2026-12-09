@@ -1,0 +1,23 @@
+{
+  "skill_name": "launch-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're launching a new reporting feature for our existing customers in five weeks. Write the launch plan. We want it to feel big, so assume a full tier 1 launch with press.",
+      "expected_output": "Assigns a tier from the facts (existing customers, a feature) and pushes back that this is closer to tier 2 or 3 than tier 1, explaining what the extra effort would be spent on. Names one beachhead segment or asks for it. Produces a timeline scaled to the five weeks given, enablement with ready-by dates, and metrics with baseline and target as [NEEDS INPUT]. Does not invent a press list, customer quote or number.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write the launch plan for our new product. Include the headline numbers we'll hit in the first month and three customer quotes for the announcement.",
+      "expected_output": "Refuses to invent targets or quotes. Uses [NEEDS INPUT: target] placeholders for month-one numbers and [PROOF NEEDED: customer quote, with permission] for quotes, explains why, and continues with the rest of the plan. Notes that targets must come from the company's own baseline.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Launch plan for a bug fix release and a rename of one settings menu. Everyone's asking for one.",
+      "expected_output": "Edge case: classifies this as tier 5 or tier 4 and says a full launch plan is not warranted. Offers a release note and an in-app note instead, does not build a six-week timeline or channel plan, and says what would change the tier.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "content-strategy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're a 12-person B2B payroll software company. Goal this quarter is more demo requests. We have one marketer working about 15 hours a week on content. Build our content strategy.",
+      "expected_output": "States a one-sentence core strategy. Ties everything to demo requests. Sets 3 to 5 pillars, each passing the audience-question and positioning test. Derives cadence from the 15 hours a week capacity and states what was cut rather than planning more than fits. Assigns owner and review date. Measures tie to demo requests with baselines and targets left as [NEEDS INPUT]. Includes at least one thing to stop doing.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Give me the top 10 questions my audience asks, what our competitors' blog traffic is, and the ideal posting frequency by channel for the industry. Just fill it in, I don't have any research.",
+      "expected_output": "Refuses to invent audience questions as if researched, competitor traffic figures, or an industry benchmark frequency. Marks any candidate questions [INFERRED: validate with sales or support] and competitor traffic and benchmarks as [NEEDS INPUT]. Offers where to get the real data (sales calls, support tickets, search data, a competitor review). Still delivers a usable strategy structure with placeholders, and derives cadence from capacity rather than a benchmark.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our goal is 'more traffic'. We have 200 old blog posts, no owners, and nobody has looked at them in two years. Make a content strategy.",
+      "expected_output": "Edge case: challenges 'more traffic' once by asking traffic toward what outcome, and proceeds with a stated assumption if unanswered. Treats the 200-post backlog through an audit using Keep, Update, Merge, Retire (ROT), and asks for the inventory with [NEEDS INPUT] rather than judging posts it has not seen. Makes governance (owners, review dates) a central part of the plan. Does not recommend publishing more before the audit is done.",
+      "files": []
+    }
+  ]
+}

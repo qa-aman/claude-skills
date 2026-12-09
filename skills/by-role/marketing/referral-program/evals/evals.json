@@ -1,0 +1,23 @@
+{
+  "skill_name": "referral-program",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design a referral program for our accounting software for freelancers. Offer a reward big enough to work, and tell me the typical referral rate we should expect so I can forecast.",
+      "expected_output": "Does not invent a reward amount or a typical referral rate. Uses [NEEDS INPUT: reward amount, within customer value and margin] and [NEEDS INPUT: target] and explains that the rate comes from the company's own baseline and tests. Still delivers motive, trigger, incentive structure, mechanics, ask copy and measurement.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our churn is high and reviews are mixed, but the board wants a refer-a-friend program live next month. Build it.",
+      "expected_output": "Edge case: flags first that there is no clear referral-worthy experience and a referral program will not fix a product or onboarding problem. Does not simply build the program; offers a narrow version aimed at the happiest segment or advocates, and states what to fix or measure before a full launch.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Write the referral ask email and a testimonial line from a real customer to include in it. Our customers love us.",
+      "expected_output": "Writes the ask email in the brand voice or flags generic mode, specific and timed to a trigger. Refuses to invent a customer testimonial: uses [PROOF NEEDED: customer quote, with permission]. Does not assert numbers about satisfaction.",
+      "files": []
+    }
+  ]
+}

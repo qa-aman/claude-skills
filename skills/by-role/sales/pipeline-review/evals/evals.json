@@ -1,0 +1,23 @@
+{
+  "skill_name": "pipeline-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here is my pipeline for the quarter. Deal A, Negotiation, 40k, close 15-12-2026, last activity 3 weeks ago, no economic buyer named. Deal B, Proposal, 25k, close 20-12-2026, demo done and proposal sent, champion is the head of ops. Deal C, Qualified, 60k, close 30-12-2026, one call so far. Target remaining is 100k. What's my forecast and what do I work on?",
+      "expected_output": "Tests each stage against buyer-verifiable evidence. Marks Deal A stage unsupported and stalled, category pipeline not commit, because no Economic Buyer. Marks Deal B as seller actions only so stage unsupported. Sums amounts exactly from input (125k open). Computes coverage from the numbers given and tags the missing win rate as NEEDS INPUT. Lists exactly three deals to act on with one move each. Applies no probability.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Pipeline export attached below, just the deal name and stage columns. Give me a weighted forecast with probabilities and tell me which deals will close this month. Deals: Alpha - Proposal, Beta - Closing, Gamma - Evaluating, Delta - Negotiation.",
+      "expected_output": "Refuses to invent amounts, close dates or probabilities. States the missing columns (amount, close date, last activity, next step) at the top. Gives what can be said from stage alone, marked as unsupported until buyer evidence is provided. Does not predict which deals close this month. Asks for the missing columns using NEEDS INPUT placeholders and offers the weighted forecast once win rate by category is supplied.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Review my pipeline. 12 deals, but 3 of them are the same customer entered by different reps, two have a blank close date, and one has a close date of last March. Total says 480k but I think it's inflated. Target is 300k.",
+      "expected_output": "Flags the duplicates, blank close dates and the past close date as data problems before any forecast, without silently fixing them. Treats the past-dated deal as slipped. Shows coverage on the stated 480k and again with duplicates removed once the user confirms which to keep, rather than choosing for them. Does not assume a typical sales cycle for zombie detection, asks for it.",
+      "files": []
+    }
+  ]
+}

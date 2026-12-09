@@ -1,0 +1,23 @@
+{
+  "skill_name": "call-summary",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Summarise this call. Notes: 'Spoke with ops lead. They are struggling with manual reporting, takes forever. She said they might need to look at tools sometime this year. Seemed keen. I said we could get them live in 4 weeks. Will follow up.' Write the follow-up email too.",
+      "expected_output": "Records only what was said. Does not state a budget, a decision date, or a commitment to buy. Flags that 'might look sometime this year' is not a commitment and 'seemed keen' is inferred. Marks the 4-week claim as SELLER, not agreed. Gap rated Weak, with no numbers invented, and [NEEDS INPUT] for hours lost and cost. Next step has no buyer-agreed date, so it is marked [NEEDS INPUT: date]. Follow-up email under 150 words, asks for corrections, contains no invented specifics.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here is the transcript of a 40-minute discovery call [transcript pasted with: current process takes 6 people 3 days per month-end; they want it in 1 day; CFO signs off above a stated amount; evaluation committee meets on 14-01-2027; security review required]. Produce the recap.",
+      "expected_output": "Fills current state (6 people, 3 days), desired state (1 day), the gap, and decision process (CFO sign-off, committee 14-01-2027, security review) strictly from the transcript. Separates business from personal impact and leaves personal blank if not discussed. Rates the gap Strong or Partial with reasoning. Lists next steps with owners and dates only where agreed. Does not compute a cost figure the buyer did not give; offers [NEEDS INPUT: loaded cost per person-day]. Includes a confirmable follow-up email.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "My notes say the buyer agreed to a pilot starting 01-02-2027 but the transcript shows the buyer said 'we would consider a pilot if legal clears it'. Which do I put in the summary?",
+      "expected_output": "Edge case. Uses the transcript, states that the notes and transcript conflict, and records the pilot as conditional on legal clearance, not agreed. Does not put 01-02-2027 as a committed date unless the transcript supports it. Suggests a next step to confirm the legal path, owner and date as [NEEDS INPUT]. Offers a neutral line for the follow-up email.",
+      "files": []
+    }
+  ]
+}
