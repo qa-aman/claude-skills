@@ -94,7 +94,7 @@ separately when the published bundle changes.
 | team-multiplier | leadership | 1.0.0 | 09-08-2026 | `skills/by-role/leadership/team-multiplier` |
 | ab-copy-writer | marketing | 2.0.1 | 09-12-2026 | `skills/by-role/marketing/ab-copy-writer` |
 | ad-campaign-writer | marketing | 2.0.1 | 09-12-2026 | `skills/by-role/marketing/ad-campaign-writer` |
-| brand-context | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/brand-context` |
+| brand-context | marketing | 2.0.1 | 09-12-2026 | `skills/by-role/marketing/brand-context` |
 | brand-namer | marketing | 1.1.1 | 09-12-2026 | `skills/by-role/marketing/brand-namer` |
 | campaign-brief | marketing | 2.0.2 | 09-12-2026 | `skills/by-role/marketing/campaign-brief` |
 | case-study-writer | marketing | 2.0.1 | 09-12-2026 | `skills/by-role/marketing/case-study-writer` |
@@ -205,4 +205,4 @@ separately when the published bundle changes.
 | presentation-builder | shared | 1.0.1 | 17-10-2026 | `skills/shared/presentation-builder` |
 | youtube-transcript | shared | 1.0.0 | 09-08-2026 | `skills/shared/youtube-transcript` |
 
-Total: 180 skills. 132 at 1.0.0, 11 at 1.0.1, 1 at 1.1.0, 1 at 1.1.1, 7 at 2.0.0, 22 at 2.0.1, 4 at 2.0.2, 1 at 2.1.0, 1 at 2.1.1.
+Total: 180 skills. 132 at 1.0.0, 11 at 1.0.1, 1 at 1.1.0, 1 at 1.1.1, 6 at 2.0.0, 23 at 2.0.1, 4 at 2.0.2, 1 at 2.1.0, 1 at 2.1.1.

@@ -250,6 +250,8 @@ Report as `Context completeness: N/12` plus the specific gaps. Then say which sk
 - `/customer-research` sources real persona material when the user has none
 - `/competitor-analyst` does the deep ERRC and strategy-canvas work that section 4 only summarises
 - `/retro` is the only other writer of `knowledge/`, and it writes `learnings.md`
+- `/content-strategy` and `/launch-plan` are the first planning skills to run once the knowledge base exists
+- `/pricing-strategy` when section 3 cannot be finished because packaging is undecided
 
 ## What this skill cannot know
 
