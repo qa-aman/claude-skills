@@ -335,6 +335,8 @@ Ranked worst first. The first four block publication.
 - `/linkedin-post` for the distribution post once the article is live
 - `/kpi-review` to check afterwards whether the cluster is producing qualified traffic
 - `/brand-context` first, whenever `knowledge/brand/voice.md` does not exist yet
+- `/seo-audit` to audit an existing page or site before writing more
+- `/content-strategy` to decide which keyword clusters belong in the quarter
 
 ## What this skill cannot know
 

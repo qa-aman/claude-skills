@@ -279,4 +279,6 @@ These are limitations of the skill, not of the customer's story. Anything below 
 - `/linkedin-post` for the headline-metric post, keeping the number and its window intact
 - `/messaging-framework` when three case studies in a row surface the same complication, which is a positioning signal rather than a content one
 - `/ad-campaign-writer` for paid use of the proof, noting that ad consent is a separate permission from case-study consent
+- `/win-loss-review` (sales) to find which won deals make the strongest stories
+- `/video-script` to turn the finished case study into a customer story video
 

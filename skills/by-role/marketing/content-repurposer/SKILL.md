@@ -324,3 +324,4 @@ These are limitations of the skill. Anything below that reaches the output must 
 - `/content-writer` for the email teaser and any one-off asset outside the standard pack
 - `/copy-review` for a pass over the finished pack before it is scheduled
 - `/retro` after the pack has run, to record which derivative actually travelled
+- `/video-script` when one of the outputs should be a full YouTube or explainer script

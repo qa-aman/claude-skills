@@ -207,3 +207,5 @@ The write gate, which is not optional:
 - `/messaging-framework` for turning the finished statement into the customer-facing words, run after this skill, never before
 - `/landing-page-writer` for putting the positioning on a page once the statement passes the falsification test
 - `/copy-review` for checking whether live copy still carries this position after a repositioning
+- `/pricing-strategy` to price and package against the positioning
+- `/launch-plan` to take the positioning to market

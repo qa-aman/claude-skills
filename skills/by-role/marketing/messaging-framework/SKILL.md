@@ -230,3 +230,5 @@ The write gate, which is not optional:
 - `/content-writer` for applying the same hierarchy to blog and long-form work
 - `/copy-review` for checking whether live copy still matches the hierarchy after it changes
 - `/ab-copy-writer` for testing two headlines when SB7 leaves a genuine tie
+- `/launch-plan` to carry the messaging into a dated launch plan
+- `/pricing-strategy` when the value story has to match the tier structure

@@ -238,3 +238,4 @@ Write these into the output as open items rather than letting the reader assume 
 - `/brand-context` for writing the chosen name and its story into the shared `knowledge/` files every other marketing skill reads
 - `/competitor-analyst` for the competitor set to steer clear of in Step 2, question 6
 - `/press-release-writer` for announcing the name once it is chosen and cleared
+- `/launch-plan` once the name is chosen and the launch needs a plan

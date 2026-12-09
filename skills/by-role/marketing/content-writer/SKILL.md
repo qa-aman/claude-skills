@@ -300,6 +300,9 @@ Ranked worst first. The first two are ship-blockers, the rest are rewrite prompt
 - `/brand-context` first, whenever `knowledge/brand/voice.md` does not exist yet
 - `/messaging-framework` when the same words need to hold across every asset, not just this one
 - `/content-repurposer` after this piece ships, to turn it into other formats
+- `/content-strategy` when it is not clear what to write or why, before drafting
+- `/video-script` when the piece is a video, not text
+- `/lead-magnet` when the piece is a gated asset meant to collect emails
 
 ## What this skill cannot know
 

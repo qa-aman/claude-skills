@@ -304,3 +304,5 @@ The write gate, which is not optional:
 - `/thought-leadership-writer` for a point of view that stakes out the blue ocean territory before a competitor names it
 - `/ab-copy-writer` for testing the new angle against the current one rather than assuming the analysis was right
 - `/customer-research` for when "where we lose" is empty, because losses live in lost-deal interviews, not on competitor websites
+- `/pricing-strategy` when the comparison feeds a packaging or pricing decision
+- `/win-loss-review` (sales) for what buyers actually said about competitors in lost deals

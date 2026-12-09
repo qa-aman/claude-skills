@@ -246,6 +246,7 @@ Ranked worst first. The first three block publication.
 - `/ab-copy-writer` when two hooks are both credible and the choice should be tested
 - `/brand-context` first, whenever `knowledge/brand/voice.md` does not exist yet
 - `/kpi-review` to check afterwards whether this format is actually working for the account
+- `/content-strategy` to decide which pillar a post belongs to before writing a series
 
 ## What this skill cannot know
 

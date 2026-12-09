@@ -212,4 +212,5 @@ open it before sending". Never report a deck as built on the basis of a script y
 - `/case-study-writer` for a customer-story slide with real structure
 - `/thought-leadership-writer` for the narrative spine of a conference talk
 - `/copy-review` to tighten slide copy before it is built
+- `/launch-plan` when the deck is a launch plan and the plan itself is not written yet
 

@@ -346,6 +346,8 @@ Ranked worst first. The top three are ship-blockers.
 - `/case-study-writer` when the proof section needs a real customer story built first
 - `/ab-copy-writer` when the hero has two credible versions and the choice should be tested
 - `/brand-context` first, whenever `knowledge/brand/voice.md` does not exist yet
+- `/lead-magnet` when the page is an opt-in page for a free asset
+- `/pricing-strategy` when the page is a pricing page and the tiers are not decided
 
 ## What this skill cannot know
 

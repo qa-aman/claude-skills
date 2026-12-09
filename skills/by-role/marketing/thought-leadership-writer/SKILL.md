@@ -343,6 +343,7 @@ Ranked worst first. The first four block handover.
 - `/pr-pitch-writer` when the goal is placement in a trade publication rather than owned publishing
 - `/content-repurposer` after publishing, to turn the piece into posts, a talk and a thread
 - `/brand-context` first, whenever `knowledge/brand/voice.md` does not exist yet
+- `/content-strategy` to place the piece in a pillar rather than a one-off
 
 ## What this skill cannot know
 

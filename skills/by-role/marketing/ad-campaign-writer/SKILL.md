@@ -348,4 +348,6 @@ These are limitations of the skill, not of the campaign. Anything in this list t
 - `/linkedin-post` and `/social-calendar` for organic posting, which is a different job from paid creative
 - `/copy-review` for a second pass on finished variants before they go into the ad account
 - `/kpi-review` for the account's own trailing CTR, CPL and conversion rates, which override every default here
+- `/launch-plan` when the ads are one channel of a launch that needs a full plan
+- `/lead-magnet` when the ad needs an offer to drive opt-ins, not a demo request
 

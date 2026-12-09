@@ -154,6 +154,8 @@ After the experiment concludes, run `/retro` so the result is appended to `knowl
 - `/page-cro` produces page-level hypotheses worth testing
 - `/ab-copy-writer` generates the variants
 - `/retro` records the outcome so it compounds
+- `/referral-program` when the experiment is a referral loop
+- `/pricing-strategy` when the experiment changes price or packaging
 
 ## Handling [UNVERIFIED] and [NEEDS INPUT] tags
 

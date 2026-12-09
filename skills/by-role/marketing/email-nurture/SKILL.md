@@ -313,4 +313,7 @@ These are limitations of the skill. Anything below that reaches the output must 
 - `/kpi-review` for this account's own trailing open, click, reply and unsubscribe rates, which override every default here
 - `/webinar-planner` when the sequence is promoting an event, so the invite and reminder emails stay inside one plan
 - `/retro` after the sequence has run, to record what actually happened in `knowledge/learnings.md`
+- `/lead-magnet` for the opt-in asset that starts the sequence
+- `/referral-program` to add a referral ask at the right point in the sequence
+- `/cold-outreach` (sales) for first-touch emails to people who never opted in
 

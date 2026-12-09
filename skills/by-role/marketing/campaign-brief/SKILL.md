@@ -262,6 +262,8 @@ it produces channel plans nobody can execute. Pick the phase, then choose channe
 - `/kpi-review` reads the results against the target set here
 - `/retro` runs after the campaign and writes reusable learnings back
 - `/growth-experiment` when a channel in the plan is unproven for this audience
+- `/launch-plan` when the campaign is a product or feature launch with a T-minus timeline
+- `/content-strategy` when the brief needs quarter-level pillars behind it
 
 ## What this skill cannot know
 

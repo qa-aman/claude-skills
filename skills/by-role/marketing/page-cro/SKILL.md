@@ -164,6 +164,8 @@ Motivation is mostly bought upstream, in the channel and the audience. If motiva
 - `/ab-copy-writer` to generate variants for the top finding
 - `/growth-experiment` to set sample size and stopping rules before running the test
 - `/brand-context` if `knowledge/icp/personas.md` is missing, since the anxiety pass depends on real objections
+- `/pricing-strategy` when the page that does not convert is the pricing page
+- `/seo-audit` when the page gets too little traffic to test, not too few conversions
 
 ## What this skill cannot know
 

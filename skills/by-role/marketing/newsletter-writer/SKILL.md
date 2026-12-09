@@ -350,6 +350,9 @@ Record what you find in `knowledge/learnings.md` so the next issue starts from i
 - `/case-study-writer` when the customer segment needs a real documented story behind it
 - `/kpi-review` for the periodic read on open rate, click rate and list growth
 - `/brand-context` first, whenever `knowledge/brand/voice.md` does not exist yet
+- `/content-strategy` for the quarter's pillars the issues should follow
+- `/lead-magnet` to grow the list with an opt-in asset
+- `/referral-program` for a subscriber referral loop
 
 ## What this skill cannot know
 

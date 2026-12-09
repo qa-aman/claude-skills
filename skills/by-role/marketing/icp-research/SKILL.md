@@ -362,6 +362,7 @@ These are the limitations that bite in practice. Where one applies to the artifa
 - `/brand-context` for creating the knowledge base when `knowledge/icp/personas.md` does not exist yet
 - `/content-writer` for consuming the voice notes, which is why unsourced vocabulary is forbidden above
 - `/campaign-brief` for targeting a campaign at the struggling moment rather than at the job title
+- `/buying-committee-map` (sales) to map the roles inside one target account
 
 ## Quick Reference: JTBD Framework
 

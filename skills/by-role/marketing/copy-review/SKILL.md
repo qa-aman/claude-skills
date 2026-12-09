@@ -153,3 +153,4 @@ Order findings worst-first, not pass-order. The reader should hit the biggest pr
 - `/content-writer` and `/landing-page-writer` to write new copy rather than fix existing
 - `/brand-context` if `knowledge/brand/voice.md` does not exist yet
 - `/ab-copy-writer` to turn the top finding into testable variants
+- `/seo-audit` when the problem is ranking and technical SEO, not the copy itself

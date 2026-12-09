@@ -58,6 +58,8 @@ Always tell the user what Mode B cannot do: it finds language, not your customer
 
 ## Process
 
+0. **Load what already exists.** Read `knowledge/icp/personas.md` (which personas exist, which are `confidence: provisional`, which pains carry `[NEEDS INPUT]`) and `knowledge/markets/competitors.md` (names to listen for in the sources). If either file is missing, say so and carry on: the research then starts from zero, and the output must not claim to update a persona that does not exist.
+
 1. **Define the question.** What decision does this research inform? A persona for a new segment, the objections for a sales page, the language for an ad. Research without a decision produces a document nobody uses.
 
 2. **Inventory sources.** List what exists, how many of each, and the date range. State the sample size in the output. Twelve tickets is not a pattern, it is a hint, and the output should say which one it is.
@@ -71,6 +73,19 @@ Always tell the user what Mode B cannot do: it finds language, not your customer
 6. **Separate signal from noise.** A theme is worth acting on if three or more distinct people raised it, or if one person raised it and it cost a deal. Everything else is listed as a hint, not a finding.
 
 7. **Write the findings** and, if the user approves, merge into `knowledge/icp/personas.md`.
+
+## JTBD coding: the four forces
+
+Switch moments are where JTBD earns its place. For every trigger or switch quote, also code which of the four forces of progress it shows (Bob Moesta and Chris Spiek, the Switch interview):
+
+| Force | Question it answers | Example code |
+|---|---|---|
+| Push | What about the current situation became unbearable? | "spreadsheet broke at 40 clients" |
+| Pull | What did the new way promise? | "saw a peer's dashboard" |
+| Anxiety | What almost stopped them switching? | "worried about migrating data" |
+| Habit | What kept them on the old way? | "team already knew the old tool" |
+
+A finding set with only push and pull quotes is half a picture: anxiety and habit are what copy must answer. If a force has no quote at all, list it under "What this research cannot tell you" rather than filling it in.
 
 ## The vocabulary table
 
@@ -142,6 +157,19 @@ Only on explicit approval. When merging into `knowledge/icp/personas.md`:
 - Mode B output states plainly that public sources are not your customers
 - Themes below threshold are in Hints, not promoted into Findings
 
+## Warning signs in your own output
+
+Stop and fix before saving if any of these is true:
+
+| Sign | What it usually means |
+|---|---|
+| More than 30% of quotes come from one person | One loud voice is being read as a pattern |
+| A Finding has fewer than 3 distinct people and no lost deal behind it | It belongs in Hints |
+| Every quote is positive | The sources were leading questions or testimonials, not research |
+| Confidence says "high" with N under 15 | The label is wrong, lower it |
+| Quotes read smoothly, with no filler or typos | They were paraphrased, go back to the source |
+| No anxiety or habit quotes at all | The switch story is incomplete, say so |
+
 ## Rules
 
 - **Never write a quote that was not said.** This is the whole value of the skill. An invented quote is worse than no research, because it launders a guess into evidence that every downstream skill then trusts.
@@ -158,3 +186,5 @@ Only on explicit approval. When merging into `knowledge/icp/personas.md`:
 - `/icp-research` for segment and firmographic definition, which is a different question from voice
 - `/competitor-analyst` when the research surfaces competitor comparisons worth pursuing
 - `/copy-review` to check whether existing copy uses the vocabulary this research found
+- `/pricing-strategy` when the research should include willingness-to-pay questions
+- `/win-loss-review` (sales) to mine won and lost deals as a research source

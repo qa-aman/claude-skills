@@ -195,6 +195,7 @@ Verify current platform limits before shipping paid copy. These change.
 - `/page-cro` when the page underperforms for reasons beyond its words
 - `/retro` records which angle won, so `knowledge/learnings.md` improves the next set
 - `/brand-context` creates the voice, persona and competitor files this reads
+- `/pricing-strategy` when the test is really about price or tier structure, not copy
 
 ## What this skill cannot know
 

@@ -331,4 +331,7 @@ These are limitations of the skill, not of the event. Anything below that reache
 - `/case-study-writer` when a customer speaker's story is the real asset and outlives the event
 - `/seo-article-writer` or `/content-repurposer` for the recap article and the clips cut from the recording
 - `/retro` afterwards, to write registration, attendance and conversion into `knowledge/learnings.md` so the next webinar has a real threshold instead of a guess
+- `/lead-magnet` to turn the recording into an opt-in asset
+- `/video-script` to script the session's talk track
+- `/launch-plan` when the webinar is a launch moment
 

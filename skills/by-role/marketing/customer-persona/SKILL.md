@@ -228,3 +228,4 @@ The write gate is the same gate `/icp-research` applies to this file, and neithe
 - `/positioning-doc` for when the persona work reveals the product is positioned for a different buyer than the one who actually pays
 - `/copy-review` for checking whether existing copy answers this persona's real objections
 - `/case-study-writer` for turning one of this persona's real switching stories into a published proof point
+- `/buying-committee-map` (sales) when a B2B deal involves several roles, not one persona

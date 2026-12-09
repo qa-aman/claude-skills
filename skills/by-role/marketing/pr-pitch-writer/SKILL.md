@@ -255,3 +255,4 @@ State these in the output every time:
 - `/copy-review` to tighten the pitch before it goes out
 - `/brand-context` creates the positioning and voice files this reads
 - Keep the pitch tracker current. Tracking response rate is how this gets better over time.
+- `/launch-plan` when the pitch is one part of a launch timeline

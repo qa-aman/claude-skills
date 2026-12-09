@@ -254,6 +254,7 @@ Close every retro with this section, filled in:
 - `/campaign-brief` reads `knowledge/learnings.md`, so anything written here shapes the next plan
 - `/brand-context` owns the rest of `knowledge/`, and creates `learnings.md` in the first place
 - `/growth-experiment` is where an `unverified` hypothesis from this retro should go to be tested
+- `/launch-plan` to compare the result against the launch plan's metrics
 
    Order: newest entries at the top. Every skill that reads `learnings.md` will see this.
 

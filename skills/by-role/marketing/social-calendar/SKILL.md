@@ -298,3 +298,5 @@ These are limitations of the skill, not of the plan. Anything below that reaches
 - `/social-calendar` is not the place to decide the message. Run `/messaging-framework` first if the pillars keep drifting month to month
 - `/kpi-review` for the account's own performance data, which overrides every default cadence here
 - `/retro` at the end of the month, to write what happened back into `knowledge/learnings.md` so the next calendar is built on data
+- `/content-strategy` for the pillars and goals the calendar should follow
+- `/video-script` for the scripts behind video slots

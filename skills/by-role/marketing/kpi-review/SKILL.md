@@ -226,6 +226,8 @@ claim you are making, and if none of these fits, the claim is not clear enough y
 - `/brand-context` owns `knowledge/kpis.md`, including the baselines this review compares against
 - `/growth-experiment` when a cause is a hypothesis worth testing rather than acting on
 - `/page-cro` when the metric that moved is a page conversion rate
+- `/seo-audit` when organic traffic is the number that dropped
+- `/launch-plan` to compare a launch against the success metrics it set
 
 ## What this skill cannot know
 

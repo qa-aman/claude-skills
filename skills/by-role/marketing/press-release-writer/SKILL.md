@@ -254,3 +254,4 @@ These are the limitations that bite in practice. Where one applies to the artifa
 - `/linkedin-post` for the founder or executive announcement post that runs alongside the release
 - `/social-calendar` for scheduling the announcement day across channels once the embargo time is fixed
 - `/thought-leadership-writer` for when the check above found an internal milestone rather than news, and the story is better told as a point of view
+- `/launch-plan` when the release is one part of a launch timeline
