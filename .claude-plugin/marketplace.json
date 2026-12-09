@@ -1,5 +1,5 @@
 {
-  "name": "claude-skills",
+  "name": "role-skills",
   "owner": {
     "name": "Aman Parmar",
     "url": "https://github.com/qa-aman"
@@ -7,11 +7,11 @@
   "description": "Role-based Claude Code skills for product, engineering, design, data, marketing and operations teams.",
   "plugins": [
     {
-      "name": "claude-skills",
-      "displayName": "Claude Skills",
+      "name": "role-skills",
+      "displayName": "Role Skills",
       "source": "./",
       "description": "166 ready-to-use Claude Code skills organised by job role, so a PM, QA engineer, designer, marketer or analyst can install the workflows for their own job in one command.",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "author": {
         "name": "Aman Parmar",
         "url": "https://github.com/qa-aman"

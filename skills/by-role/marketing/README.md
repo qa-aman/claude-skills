@@ -90,12 +90,12 @@ Every skill saves a dated file under `output/<skill>/`, so work accumulates inst
 
 ```shell
 /plugin marketplace add qa-aman/claude-skills
-/plugin install claude-skills@claude-skills
+/plugin install role-skills@role-skills
 ```
 
 If the summary says `Run /reload-plugins to activate.`, run that. Updates later come from
-`/plugin marketplace update claude-skills`, so there is no re-cloning. Note that plugin skills are
-namespaced, so you invoke them as `/claude-skills:brand-context` rather than `/brand-context`.
+`/plugin marketplace update role-skills`, so there is no re-cloning. Note that plugin skills are
+namespaced, so you invoke them as `/role-skills:brand-context` rather than `/brand-context`.
 
 This installs all 163 skills in the collection, not only marketing. There is currently no way to
 install one role through the plugin system.

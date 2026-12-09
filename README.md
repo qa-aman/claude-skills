@@ -1,4 +1,4 @@
-# Claude Skills
+# Role Skills
 
 > Role-based Claude Code skills for every team. Install what your team needs, skip what they don't.
 
@@ -18,20 +18,32 @@ The whole collection ships as a Claude Code plugin, so you install it once and g
 
 ```shell
 /plugin marketplace add qa-aman/claude-skills
-/plugin install claude-skills@claude-skills
+/plugin install role-skills@role-skills
 ```
 
 The install command opens a details view where you pick the installation scope. If the install
 summary says `Run /reload-plugins to activate.`, run that command.
 
 Plugin skills are namespaced by the plugin name, so a skill is invoked as
-`/claude-skills:<skill-name>`, for example `/claude-skills:write-prd`.
+`/role-skills:<skill-name>`, for example `/role-skills:write-prd`.
+
+**Installed before 09-12-2026?** The plugin was renamed from `claude-skills` to `role-skills`,
+because Claude Code now reserves plugin names that start with `claude-` for Anthropic. Remove the
+old marketplace (this can also uninstall the old plugin) and add the new one:
+
+```shell
+/plugin marketplace remove claude-skills
+/plugin marketplace add qa-aman/claude-skills
+/plugin install role-skills@role-skills
+```
+
+Skills are now invoked as `/role-skills:<skill-name>` instead of `/claude-skills:<skill-name>`.
 
 To refresh the catalog and pull newer skills later:
 
 ```shell
-/plugin marketplace update claude-skills
-/plugin update claude-skills@claude-skills
+/plugin marketplace update role-skills
+/plugin update role-skills@role-skills
 ```
 
 See [VERSIONS.md](VERSIONS.md) for the version and last-updated date of every skill, so you can

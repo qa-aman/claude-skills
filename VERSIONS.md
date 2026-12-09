@@ -102,7 +102,7 @@ separately when the published bundle changes.
 | content-repurposer | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/content-repurposer` |
 | content-writer | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/content-writer` |
 | copy-review | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/copy-review` |
-| customer-persona | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/customer-persona` |
+| customer-persona | marketing | 2.1.0 | 09-12-2026 | `skills/by-role/marketing/customer-persona` |
 | customer-research | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/customer-research` |
 | email-nurture | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/email-nurture` |
 | growth-experiment | marketing | 2.0.0 | 09-08-2026 | `skills/by-role/marketing/growth-experiment` |

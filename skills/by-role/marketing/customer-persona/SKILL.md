@@ -53,6 +53,7 @@ is not a reason to write it more carefully, it is a reason not to write it.
 | Signal | Threshold | If below |
 |---|---|---|
 | Distinct customer conversations, sales calls, or win/loss records behind this persona | 5 minimum to enter the shared file. 10 or more for `confidence: high`, 5 to 9 for `medium` | Below 5, mark `confidence: low` and write to `output/` only, never to the shared knowledge file |
+| Verbatim customer quotes about the problem | 3 | Write the ones you have. `[NEEDS INPUT: customer quote about the problem]` fills the rest. Never write a quote from the desk |
 | Real objections captured in the customer's own words | 3 | Write the ones you have. Never fill the remaining slots from the desk. `[NEEDS INPUT: real objection]` is correct |
 | A named trigger event for this persona | 1 required | Stop. Run `/customer-research` first. A persona with no trigger is a demographic profile with extra formatting |
 | Alternatives this buyer actually evaluated | 2 | Proceed and mark `[ASSUMED]`, but say clearly the switching story is unverified |
@@ -91,6 +92,22 @@ Write it as: "[Customer] is trying to [make progress toward outcome] in the cont
 
 Avoid defining the job as a feature. "They need a dashboard" is not a job. "They need to show their CEO that marketing spend is producing pipeline" is a job.
 
+Under the job, record the problem in the customer's own words. The job statement is your summary. The quotes are the evidence for it, and they are the vocabulary copy should borrow.
+
+```
+In their words:
+- "[verbatim quote about the problem]" - [source: call, ticket, interview, review, survey], [DD-MM-YYYY if known]
+- "[verbatim quote]" - [source]
+- "[verbatim quote]" - [source]
+```
+
+Rules for this block:
+
+- Copy the words exactly, including informal phrasing, swearing and odd grammar. Do not tidy them. A cleaned-up quote is a paraphrase, and a paraphrase is your language, not theirs.
+- Quotes describe the problem or the situation, not your product. "Every Monday I rebuild the same report by hand" belongs here. "Your tool looks great" does not.
+- Aim for 3. If you have fewer, write the ones you have and fill the rest with `[NEEDS INPUT: customer quote about the problem]`. Never write a quote that sounds plausible.
+- If the job statement uses a word no quote supports, check it. The persona should describe the problem the way the customer does.
+
 ### Step 4: Write the capability-to-value map for this persona
 
 Dunford: different customer segments value the same product features differently. Document which capabilities matter most to this persona and why.
@@ -125,6 +142,7 @@ PERSONA: [Label]
 
 Trigger: [1 sentence - what started their search]
 Job to be done: [1 sentence]
+The problem in their words: "[the single most representative verbatim quote]"
 Top 3 valued capabilities: [brief list]
 Primary alternative: [what they would use instead]
 Deal-breaker objection: [the one objection that kills deals if not addressed]
@@ -161,9 +179,10 @@ Every item is checkable against the finished persona document. Where an item say
 - [ ] The trigger names a dated or datable event. If it contains the words "wants", "needs" or "is growing", it is a state and fails
 - [ ] Alternatives section names at least 2 actual products or behaviours. The word "competitors" alone does not count
 - [ ] Job to be done matches the template exactly: trying to, in the context of, the obstacle is
+- [ ] The "In their words" block has 3 entries, each a verbatim quote about the problem (not the product) with a source tag, or `[NEEDS INPUT: customer quote about the problem]`. Count how many are sourced and record the number
 - [ ] Capability-to-value table has 3 or 4 rows, every cell filled, and the rows are in priority order with the top row identified as the lead
 - [ ] All 3 objections are in quotation marks and each carries a source tag naming where it came from (call, ticket, interview, survey), or is written `[NEEDS INPUT: real objection]`. Count how many are sourced and record the number
-- [ ] Summary card has all 7 fields filled and fits on one page
+- [ ] Summary card has all 8 fields filled and fits on one page
 - [ ] Exactly one seniority level and one company stage appear in the persona. Two of either means split it
 - [ ] The `confidence` value in the frontmatter matches the number of distinct data points listed in the evidence section. Compare the two rather than asserting
 

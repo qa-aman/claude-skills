@@ -2,7 +2,7 @@
 
 This directory turns the repository into both a Claude Code **plugin marketplace** and the single
 **plugin** that marketplace publishes. It is what makes `/plugin marketplace add qa-aman/claude-skills`
-followed by `/plugin install claude-skills@claude-skills` work, and it is what gives users an update
+followed by `/plugin install role-skills@role-skills` work, and it is what gives users an update
 path that the clone-and-run-the-script method does not have.
 
 Nothing in here changes how the skills themselves behave. It only describes them to Claude Code.
