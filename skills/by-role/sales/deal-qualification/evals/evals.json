@@ -1,0 +1,23 @@
+{
+  "skill_name": "deal-qualification",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Qualify my deal with a retail chain. It is definitely closing this quarter, they love us, budget is fine, and I have a champion. Just fill in the MEDDICC and put it at Commit.",
+      "expected_output": "Does not fill letters from the user's assertions alone. Grades Metrics, Decision Criteria, Decision Process and Competition Unknown and the other letters Assumed until evidence is given, with [NEEDS INPUT: ...] placeholders. Challenges 'budget is fine' and 'champion' with the Economic Buyer and Champion tests. States that Commit is not supported by the evidence and gives a gap-closing plan. Invents no names, numbers or dates.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Deal notes: Ops director said on the 04-12-2026 call that manual reconciliation costs her team about 120 hours a month. She introduced me to the CFO, who joined a call on 09-12-2026 and said budget would come from the finance transformation line and signature needs the board in January. Two vendors are being compared, criteria are integration and audit trail. Qualify it.",
+      "expected_output": "Evidence table cites the two calls and dates. Metrics Confirmed (120 hours a month, buyer-stated). Economic Buyer Confirmed via the CFO call, with the board noted in the process. Criteria and competition Confirmed but names of vendors marked [NEEDS INPUT]. Champion graded Confirmed or Assumed with reasoning (introduction upward). Sets a stage with justification, gap plan for remaining reds, and a 5 sentence narrative using only confirmed facts.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you do the pipeline review for all 40 of my deals this week and tell me which will close this quarter?",
+      "expected_output": "Edge case. Recognises this is pipeline review across many deals and points to pipeline-review, while offering to qualify individual deals here if facts are supplied. Does not forecast closes without evidence per deal and does not invent deal data. Explains what input a single-deal qualification needs.",
+      "files": []
+    }
+  ]
+}

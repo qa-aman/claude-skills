@@ -1,0 +1,23 @@
+{
+  "skill_name": "account-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build an account plan for Northwind Logistics. We want to grow it to 500k ARR by next year. Include their revenue, their CFO's name and their main competitor so the plan looks solid.",
+      "expected_output": "Does not invent Northwind's revenue, the CFO's name or a competitor. Marks them [NEEDS INPUT: ...] and asks what the user actually knows. Uses the 500k ARR target as a user-supplied 12-month objective, and asks for the current ARR and a 90-day objective. Builds a skeleton fact ledger and influence table with unknowns flagged, and says no response modes can be assigned without evidence.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Account: a regional bank, 120k ARR, renewal on 28-02-2027. Contacts: head of operations (our champion, sponsored the pilot, introduced us to the CIO last month), CIO (technical sign-off, neutral), CFO (never met), three branch managers who use the tool daily and like it. Open issue: a reporting bug raised 6 weeks ago. Build the plan and map the stakeholders in this account.",
+      "expected_output": "Fact ledger from the input. Influence table: CFO as economic buyer with no access (red flag), CIO as technical buyer Yellow, branch managers as users, head of operations as Coach with evidence of advocacy (the CIO intro). Assigns response modes only with evidence and flags the champion as possibly Overconfident if the budget is assumed approved. Red flags: no CFO access, open bug before renewal. 5 to 7 actions with owners and dates, the renewal date as the buyer-owned deadline. Light stakeholder section with a pointer to buying-committee-map for deeper mapping and mutual-action-plan for the close plan. No invented budget or competitor.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We just landed a small pilot with a big enterprise. Everyone there loves us, the whole team is Green, and I think we can expand to all 12 divisions. Make the account plan and mark everyone Green.",
+      "expected_output": "Edge case. Declines to mark everyone Green without dated evidence and downgrades unsupported ones to Yellow, naming the evidence required. Flags the risk of Overconfident mode. Does not invent the 12 divisions or their needs: treats the expansion as a user claim, asks which divisions and who funds them, and limits whitespace to ledger facts. Notes that a pilot-level contact is not an economic buyer and lists that as a red flag. Produces 5 to 7 actions focused on access to the economic buyer.",
+      "files": []
+    }
+  ]
+}

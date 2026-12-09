@@ -1,0 +1,23 @@
+{
+  "skill_name": "objection-handling",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "The prospect said our price is too high. Give me a response that includes two customer case studies with ROI numbers and tells them the discount expires Friday.",
+      "expected_output": "Does not invent case studies, ROI numbers or a Friday expiry. Uses [NEEDS INPUT: confirmed case study and numbers] and [NEEDS INPUT: confirm whether a discount exists and its deadline]. Classifies as price, offers a label and a calibrated question such as how far apart they are, and does not discount in this response. Points to negotiation-plan for concessions.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "On the call 08-12-2026 the VP said: 'We already use another vendor for this and it works fine, send me some information and we will revisit next quarter.' Give me a response.",
+      "expected_output": "Quotes the buyer's words verbatim. Identifies a mix of competitor and smokescreen or stall, with an alternative reading. Gives a label, one calibrated What or How question about what works and where it falls short, plus a branch for the answers. Refuses to send a generic deck and asks what specific information they want. Proposes a re-engagement trigger rather than a close attempt. No invented claims about the incumbent vendor.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The buyer replied 'please stop contacting me, we are not interested.' How do I overcome this objection?",
+      "expected_output": "Edge case. Recognises an explicit decline, not a soft objection. Does not provide a technique to push past it. Advises acknowledging respectfully, confirming no further contact if that is what they want, and checking suppression or opt-out obligations. May offer one brief, optional line leaving the door open only if the user's context allows. No manipulation.",
+      "files": []
+    }
+  ]
+}

@@ -1,109 +1,136 @@
 ---
 name: objection-handling
-description: >
-  Handle sales objections using tactical empathy. Use when the user says "how do I handle
-  this objection", "prospect said [X]", "they pushed back on price", "they said they're not
-  ready", "how to respond to 'we already have a solution'", "they said 'send me more
-  information'", "objection response", "they went dark after the proposal", "how to handle
-  'we don't have budget'", or wants to craft a response to a specific sales objection.
+description: Handle a specific sales objection or stall using tactical empathy - classify the objection, label the emotion, ask a calibrated question, respond by type, and aim for a confirmed summary the buyer agrees with. Use when the user says "how do I handle this objection", "prospect said [X]", "they pushed back on price", "they said they are not ready", "how to respond to 'we already have a solution'", "they said 'send me more information'", "objection response", "they went dark after the proposal", "how to handle 'we do not have budget'", or wants to craft a response to a specific sales objection. Responses use only the buyer's stated words and the user's confirmed facts; no invented proof points, discounts or deadlines, which become [NEEDS INPUT]. For commercial negotiation over price, terms and concessions, see negotiation-plan. For deciding whether the deal is still real after an objection, see deal-qualification. For the first conversation that should surface concerns early, see discovery-call.
+metadata:
+  grounded_in:
+    - "Never Split the Difference - Chris Voss"
+  reads:
+    - the objection in the buyer's words, plus deal context pasted by the user
+    - knowledge/icp/personas.md
+    - knowledge/markets/positioning.md
+  writes:
+    - output/objection-handling/
 ---
+
+# objection-handling
+
+Turns a buyer objection into a short, usable response: a label, a calibrated question, and a plan for what to do with the answer. The aim is to understand the real concern, not to win the argument.
 
 ## Overview
 
-Based on **"Never Split the Difference"** by Chris Voss. Voss, former FBI lead hostage negotiator, argues that rational argument rarely moves people in high-stakes conversations - emotional acknowledgment does. His Tactical Empathy framework - labeling emotions, using calibrated questions, and getting the prospect to say "that's right" - is directly applicable to sales objections. The goal is not to counter the objection. The goal is to make the prospect feel heard, then redirect.
+Voss, a former hostage negotiator, argues in *Never Split the Difference* that people decide emotionally and then justify rationally, so an objection answered with logic alone often hardens. Tactical empathy means naming what the other side seems to feel, asking open questions that let them describe the situation, and confirming their position until they say "that's right". It is a way to learn, not a way to pressure.
 
-## Workflow
+## Method
 
-### Step 1: Identify the objection type
-
-Before responding, classify the objection. Different types require different responses.
-
-| Type | What it sounds like | What it usually means |
+| Part | What it does | Source |
 |---|---|---|
-| **Smokescreen** | "Send me more info" / "We'll revisit next quarter" | They don't see enough value yet or don't want to say no |
-| **Genuine concern** | "We're worried about integration complexity" | A real blocker that needs a real answer |
-| **Stall** | "We're not ready to make a decision right now" | Stakeholder alignment is incomplete internally |
-| **Price** | "This is more than we expected / budgeted" | Value hasn't been established relative to cost |
-| **Competitor** | "We're also looking at [competitor]" | You haven't differentiated clearly enough |
+| Objection type | Smokescreen, genuine concern, stall, price, competitor | this skill |
+| Label | "It seems like..." or "It sounds like..." names the emotion | Voss, labels |
+| Pause | Stop after the label and let them answer | Voss, silence |
+| Calibrated question | Open "What" or "How" question, never "Why" | Voss, calibrated questions |
+| Mirror | Repeat their last few words as a question to draw more out | Voss, mirrors |
+| Summary to "that's right" | Restate their position until they confirm it | Voss, summary |
+| Next step | One specific action or re-engagement trigger | this skill |
 
-Responding to a smokescreen with a feature argument makes it worse. Classify first.
+## Process
 
-### Step 2: Label the emotion before addressing the content
+1. **Load context.** Read `knowledge/icp/personas.md` and `knowledge/markets/positioning.md` if they exist. If missing, say so once and continue in generic mode.
+2. **Capture the objection verbatim.** Ask for the buyer's exact words, the channel (call, email, chat), the deal stage and what has been agreed so far. If only a paraphrase is given, mark it as a paraphrase.
+3. **Classify the type** using the table below. State the classification and the one alternative reading.
+4. **Draft the label.** One or two sentences naming the likely emotion, framed as a guess the buyer may correct.
+5. **Draft the calibrated question** and, if useful, a mirror. One question only.
+6. **Plan the branches.** Write what to do for each likely answer: a real blocker, a smokescreen, a decision-process issue.
+7. **Draft the summary** the seller will say back once the buyer has explained, ending with "Is that right?".
+8. **Propose the next step** tied to what the buyer said. Never a close attempt.
+9. **Check and save.**
 
-Voss's core move: name what you think the prospect is feeling. This is a "label." It starts with "It seems like..." or "It sounds like..." - never "I feel like you..."
+## Worked detail
 
-A label does two things: it makes the prospect feel understood, and it invites them to correct you if you're wrong. Either way, you learn more.
+### Types
+| Type | Sounds like | Often means |
+|---|---|---|
+| Smokescreen | "Send me more info" | Not enough value seen, or a soft no |
+| Genuine concern | "We worry about integration" | A real blocker needing a real answer |
+| Stall | "Not ready to decide" | Internal alignment is incomplete |
+| Price | "More than we budgeted" | Value not yet tied to cost |
+| Competitor | "We are also looking at others" | Differences not clear to them |
 
-Examples:
-- "It seems like the timing isn't quite right on your end."
-- "It sounds like you've had some bad experiences with implementations like this before."
-- "It seems like there's some internal uncertainty about whether this is the right priority right now."
+### Examples of response shape
+- Price: label "It seems like the investment is higher than you expected." Question "How far apart are we, and what would make the difference feel justified?" The number the buyer gives is theirs; do not offer a discount here (see negotiation-plan).
+- Already have a solution: "It sounds like you have invested in this before. What is working well, and where does it still fall short?"
+- Send me information: "It sounds like something specific is still unclear. What would be most useful to cover?" Send only what they name.
+- Not ready: "It sounds like the timing is not right. What needs to happen internally first?" Agree a trigger to reconnect.
+- Went dark: a short note that labels the silence ("It may be that priorities have moved") and gives them an easy way to say no.
 
-Pause after the label. Do not fill the silence. Let them respond.
+### Real objection or smokescreen
+Two answers in a row that stay vague point to a smokescreen. Ask what would have to be true for them to move forward, and accept "no" as an outcome.
 
-### Step 3: Use a calibrated question to open them up
+## Output template
 
-After the label, ask an open-ended question that starts with "What" or "How." Avoid "Why" - it sounds accusatory.
+```markdown
+# Objection response: [short title]
 
-Examples by objection type:
-- Price: "What would need to be true for the investment to make sense for your team?"
-- Timing: "What does your timeline look like for getting this solved?"
-- Competitor: "What would make you confident you were making the right call here?"
-- Stall: "How does your team typically work through a decision like this?"
+**Buyer's words:** "[verbatim or marked PARAPHRASE]"
+**Channel / stage:** [..]  **Persona file:** [loaded | MISSING]
+**Type:** [..] (alternative reading: [..])
 
-Do not answer your own calibrated question. Ask it and stop.
+## Label
+[1-2 sentences]
 
-### Step 4: Apply the specific response by objection type
+## Calibrated question
+[one question]  (optional mirror: [..])
 
-**"We don't have budget."**
-"It sounds like budget is a real constraint right now. What would the ROI need to look like for this to be justifiable to your finance team?" - then build the business case together.
+## If they answer...
+| Likely answer | What it tells you | Your move |
+|---|---|---|
 
-**"We already have a solution."**
-"It sounds like you've invested in this area before. What's working well with what you have, and where does it still fall short?" - this reveals the gap your product fills without attacking their current choice.
+## Summary to say back
+"So [..]. Is that right?"
 
-**"Send me more information."**
-"It sounds like there's something specific that's still unclear. What would be most useful for me to address?" - never send a generic one-pager in response to this.
+## Next step
+[specific action or re-engagement trigger]
 
-**"We're not ready yet."**
-"It sounds like the timing isn't quite right. What needs to happen internally before this becomes a priority?" - surfaces the real blocker and gives you a re-engagement trigger.
+## Open placeholders
+[NEEDS INPUT: ...] list
+```
 
-**"Your price is too high."**
-"It seems like the investment is higher than you expected. How far apart are we?" - get the number. Then: "What would you need to see to make the difference feel justified?"
+## Anti-patterns
 
-### Step 5: Get to "that's right"
+- Counter-arguing before labelling.
+- Filling the silence after the label.
+- Asking "Why", which sounds accusing.
+- Answering "send me more info" with a generic deck.
+- Treating the stated objection as the real one without testing it.
+- Pushing for a close during the objection conversation.
+- Using labels as manipulation; a label is a guess the buyer is free to correct.
 
-Voss's key indicator that you've succeeded: when the prospect says "that's right" - not "you're right." "You're right" means they're placating you. "That's right" means they feel understood.
+## What this skill cannot know
 
-Before moving forward, summarize their position back to them completely and accurately. Include their concerns, their constraints, and their goals.
+- What the buyer actually feels or why they said it. The label and classification are hypotheses.
+- Your pricing, discount authority, references or product facts. Use `[NEEDS INPUT: ...]` for any of them.
+- Whether the objection is the real blocker, or whether the buyer will respond as the branches predict.
+- Local rules on follow-up after a stated no. Respect an explicit decline.
 
-"So if I'm hearing you correctly - the value is there, but the timing is the issue because [X] is happening this quarter, and you'd want to revisit in [month] once [condition]. Is that right?"
+## Quality checklist
 
-Wait for their confirmation before advancing.
+- The objection is quoted verbatim, or marked as a paraphrase
+- Type is classified, with one alternative reading
+- Label comes before any content, framed as a guess
+- One calibrated "What" or "How" question, no "Why"
+- Branches written for at least a real blocker and a smokescreen
+- Summary ends with a check the buyer can confirm
+- Next step is specific and not a close attempt
+- No invented proof point, customer, discount, deadline or number
 
-## Anti-Patterns
+## Rules
 
-**1. Immediately counter-arguing**
-Bad: "I understand budget is tight, but if you look at the ROI..."
-Good: Label the emotion first. "It sounds like budget is a real constraint right now." Then pause.
+- Never invent a reference, statistic, concession or deadline to answer an objection. Use `[NEEDS INPUT: ...]`.
+- Do not draft urgency or pressure the user has not confirmed is real.
+- Save to `output/objection-handling/<DD-MM-YYYY>-<account-slug>.md`.
 
-**2. Sending more material in response to "send me more info"**
-Bad: Sending a 20-page deck in response to "send me more information."
-Good: Ask what specifically is unclear. The request for info is almost always a soft no in disguise.
+## Related skills
 
-**3. Accepting the stated objection at face value**
-Bad: Taking "we already have a solution" as a closed door.
-Good: "It sounds like you've invested in this area before. What's working well, and where does it still fall short?"
-
-**4. Pushing for a close during the objection conversation**
-Bad: "So based on all that, are you ready to move forward?"
-Good: Get to "that's right" first. Confirm next steps only after full acknowledgment.
-
-## Quality Checklist
-
-- [ ] Objection classified by type before responding
-- [ ] Used a label ("It seems like..." / "It sounds like...") before any content response
-- [ ] Paused after the label - did not fill the silence
-- [ ] Used a calibrated "What" or "How" question, not a "Why" question
-- [ ] Did not send generic materials in response to "send me more info"
-- [ ] Got the prospect to say "that's right" before advancing
-- [ ] Left the conversation with a specific next step or re-engagement trigger
+- `/negotiation-plan` when the conversation is commercial negotiation over price, terms or concessions
+- `/deal-qualification` to judge whether the deal is still real after the objection
+- `/discovery-call` to surface concerns earlier next time
+- `/call-summary` to record what the buyer said and agreed

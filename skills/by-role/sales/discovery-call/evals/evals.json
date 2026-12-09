@@ -1,0 +1,23 @@
+{
+  "skill_name": "discovery-call",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a discovery call tomorrow with the CFO of a manufacturing firm. Prep me. Include a couple of lines showing I did my homework on their recent expansion and their new ERP rollout.",
+      "expected_output": "Does not invent an expansion, ERP rollout or any company fact. Notes that none was supplied and either asks for sources or uses [NEEDS INPUT: ...] placeholders for those lines. Research ledger is empty or minimal. Question map follows Situation, Problem, Implication, Need-Payoff with at most four Situation questions, marked GENERIC where not ledger-based. Includes objectives, a dated next-step close and a listening log.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Prep a 30 minute discovery call with the head of customer support at a SaaS company. Known: she posted on 03-12-2026 that ticket backlog doubled after their last release, and she was promoted to the role in September. I sell an AI triage tool.",
+      "expected_output": "Ledger holds exactly the two supplied facts with sources. Opens with questions that use the backlog post and the new role only as sourced. Includes Implication questions linking backlog to customer and team impact and a Need-Payoff question. Time split sums to about 30 minutes. Close proposes a dated buyer action. Does not claim results for the user's tool or invent customers.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The prospect is clearly interested and keeps asking about pricing in the first five minutes. Should I just skip discovery and send the proposal now?",
+      "expected_output": "Edge case. Advises against sending a proposal before need and impact are established, but handles the pricing question honestly without stonewalling, for example giving a range only if the user supplies one, otherwise [NEEDS INPUT: pricing]. Offers a way to redirect to Problem and Implication questions, explains the risk of an unqualified proposal, and mentions deal-qualification. Does not invent a price.",
+      "files": []
+    }
+  ]
+}

@@ -180,11 +180,11 @@ separately when the published bundle changes.
 | hypothesis-framing | researcher | 1.0.0 | 09-08-2026 | `skills/by-role/researcher/hypothesis-framing` |
 | literature-review | researcher | 1.0.0 | 09-08-2026 | `skills/by-role/researcher/literature-review` |
 | study-design | researcher | 1.0.0 | 09-08-2026 | `skills/by-role/researcher/study-design` |
-| account-plan | sales | 1.0.0 | 09-08-2026 | `skills/by-role/sales/account-plan` |
-| deal-qualification | sales | 1.0.0 | 09-08-2026 | `skills/by-role/sales/deal-qualification` |
-| discovery-call | sales | 1.0.0 | 09-08-2026 | `skills/by-role/sales/discovery-call` |
-| objection-handling | sales | 1.0.0 | 09-08-2026 | `skills/by-role/sales/objection-handling` |
-| sales-proposal | sales | 1.0.0 | 09-08-2026 | `skills/by-role/sales/sales-proposal` |
+| account-plan | sales | 2.0.0 | 09-12-2026 | `skills/by-role/sales/account-plan` |
+| deal-qualification | sales | 2.0.0 | 09-12-2026 | `skills/by-role/sales/deal-qualification` |
+| discovery-call | sales | 2.0.0 | 09-12-2026 | `skills/by-role/sales/discovery-call` |
+| objection-handling | sales | 2.0.0 | 09-12-2026 | `skills/by-role/sales/objection-handling` |
+| sales-proposal | sales | 2.0.0 | 09-12-2026 | `skills/by-role/sales/sales-proposal` |
 | cold-outreach | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/cold-outreach` |
 | call-summary | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/call-summary` |
 | buying-committee-map | sales | 1.0.0 | 09-12-2026 | `skills/by-role/sales/buying-committee-map` |

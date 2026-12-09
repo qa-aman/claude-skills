@@ -1,122 +1,139 @@
 ---
 name: account-plan
-description: >
-  Build a strategic account plan for winning, retaining, or expanding a named account.
-  Use when the user says "build an account plan", "strategic account planning", "how do
-  I grow this account", "account expansion strategy", "whitespace analysis", "QBR prep",
-  "key account review", "map the stakeholders in this account", "land and expand plan",
-  "how do I break into [company]", or wants a structured strategy for a specific account.
+description: Build a strategic account plan for winning, retaining or expanding one named account - objective, buying influences, response modes, win-results, red flags and a short dated action plan. Use when the user says "build an account plan", "strategic account planning", "how do I grow this account", "account expansion strategy", "whitespace analysis", "QBR prep", "key account review", "map the stakeholders in this account", "land and expand plan", "how do I break into [company]", or wants a structured strategy for a specific account. Refuses to invent facts about the account or its people; every claim traces to the user's input or becomes a [NEEDS INPUT] placeholder. For deep mapping of a buying committee on one deal, see buying-committee-map. For the shared close plan on a live deal, see mutual-action-plan. For judging whether an opportunity is real, see deal-qualification. For the written offer, see sales-proposal.
+metadata:
+  grounded_in:
+    - "Strategic Selling - Robert Miller and Stephen Heiman"
+  reads:
+    - account facts, contacts, contract history and opportunities pasted by the user
+    - knowledge/icp/personas.md
+    - knowledge/markets/positioning.md
+    - knowledge/content-library/case-studies/
+  writes:
+    - output/account-plan/
 ---
+
+# account-plan
+
+Produces one plan for one account, covering the next 90 days and the next 12 months. It names who influences the decision, where you stand with each, what is wrong, and the few actions that change it.
 
 ## Overview
 
-Based on **"The New Strategic Selling"** by Robert B. Miller and Stephen E. Heiman. Miller and Heiman's framework established that complex B2B sales are never one-to-one - they involve multiple buying influencers, each with different priorities and different definitions of "win." Strategic Selling maps every key player in the account, diagnoses your position with each one, and builds a coordinated plan to move the account forward.
+Miller and Heiman's *Strategic Selling* starts from the fact that large sales are decided by several people, each with a different personal view of what a good outcome is. A plan that tracks one contact is a plan about a friendship. The framework asks four things: who influences the decision, what each wants, how each currently feels about you, and what you will do about the gaps. This skill applies that to a whole account, including renewals and expansion, and keeps the stakeholder work light so deep committee mapping goes to its own skill.
 
-## Workflow
+## Method
 
-### Step 1: Define the account objective and timeline
-
-Write one sentence: what does winning this account mean in the next 90 days, and what does it mean in 12 months?
-
-Format:
-- **90-day objective**: [specific, measurable outcome - e.g., "Close initial $120K deal with [division]"]
-- **12-month objective**: [expansion target - e.g., "Expand to 3 divisions, $400K ARR"]
-- **Strategic importance**: [why this account matters - size, logo value, reference potential, or industry influence]
-
-Without a clear objective, every action in the account plan is activity without direction.
-
-### Step 2: Map all buying influencers
-
-Miller and Heiman identified four roles in every complex sale. Every account has all four - find them.
-
-| Role | Who they are | What they care about |
+| Part | What it does | Source |
 |---|---|---|
-| **Economic Buyer** | Final financial authority. One person, usually senior. | ROI, strategic fit, risk to the organization |
-| **User Buyer** | People who will use your product day-to-day. Often multiple. | Ease of use, workflow impact, job security |
-| **Technical Buyer** | Evaluates fit against technical, legal, or compliance requirements. | Risk elimination, standards, integration |
-| **Coach** | Your internal ally. Wants you to win. Provides intelligence. | Their own credibility and advancement |
+| Single sales objective | One sentence of what you want from the account and by when | Miller and Heiman |
+| Buying influences | Economic, User, Technical and Coach roles | Miller and Heiman |
+| Win-results | What each person gains in business terms (result) and personally (win) | Miller and Heiman |
+| Response modes | Growth, Trouble, Even Keel, Overconfident, per influence | Miller and Heiman |
+| Red flags | Gaps that threaten the objective, each with an action | Miller and Heiman |
+| Current position and action plan | Where you stand, what moves it, who, by when | Miller and Heiman |
+| Whitespace view | Divisions or needs not yet served, from supplied facts only | this skill |
+| Review cadence | When the plan is updated against evidence | this skill |
 
-For each person you've identified, record:
-- Name and title
-- Role type (Economic / User / Technical / Coach)
-- Their primary win (what success looks like for them personally)
-- Your current relationship strength: Red (no contact / hostile), Yellow (neutral / unknown), Green (supportive)
+## Process
 
-### Step 3: Diagnose your position in the account
+1. **Load context.** Read `knowledge/icp/personas.md`, `knowledge/markets/positioning.md` and list `knowledge/content-library/case-studies/`. If missing, say so once and continue in generic mode.
+2. **Collect the account facts.** Account, what you sell or have sold, contract dates, known people and roles, active opportunities, known risks. If the user gives only a company name, stop and ask; do not research or guess the account.
+3. **Fact ledger.** One row per fact about the account, with its source (user said, pasted CRM note, email). Only ledger facts may appear in the plan.
+4. **Set objectives.** A 90-day and a 12-month objective, each measurable. If the user gave none, propose one marked `PROPOSED` and ask. Never invent a target value: `[NEEDS INPUT: target revenue or outcome]`.
+5. **Map buying influences.** For each known person: role type, their result and win (from what the user told you, else `[NEEDS INPUT]`), and relationship (Red, Yellow, Green) with the evidence for the colour. A Green with no recent evidence of advocacy is downgraded to Yellow and flagged.
+6. **Assign response modes.** Growth, Trouble, Even Keel or Overconfident for each influence, with the evidence. Overconfident is the risky one: the person is sure it is going well and may not be watching.
+7. **Find whitespace.** List only the divisions, use cases or needs that the ledger supports. Anything else is a question for the champion.
+8. **List red flags and strengths.** Typical flags: no access to the economic buyer, no Coach, a competitor with a user, a renewal with an open issue. Each flag gets exactly one action.
+9. **Write 5 to 7 actions** with objective, action, owner and date. Dates are the user's or marked `PROPOSED`.
+10. **Set metrics and cadence, then check and save.**
 
-For each key influencer, answer:
-- **Mode**: Are you in "Growth" mode (expanding a relationship), "Trouble" mode (at risk of losing ground), or "Even Keel" mode (stable but no urgency)?
-- **Response mode**: What does this person think of your solution - Overconfident, Panic, Complacent, or Realistic?
+## Worked detail
 
-Overconfidence is the most dangerous. If you rate a relationship Green without evidence of recent advocacy from that person, you're in Overconfident mode.
+### Light stakeholder section
+This skill keeps one table per account, not a full committee analysis. If the deal involves more than about five influencers, or politics between them, hand off to `/buying-committee-map` and import its result.
 
-### Step 4: Identify red flags and strengths
+### Evidence rule for colours
+Green requires an observed act in the last 90 days: an intro to a senior person, a defence of you in a meeting, shared internal information. Warm tone is not evidence. Yellow means unknown or neutral. Red means no contact, or an expressed negative.
 
-**Strengths** (what's working in your favor):
-- e.g., "Strong Champion in [department] who has budget access"
-- e.g., "Existing contract provides stickiness and usage data"
+### Coach versus champion
+A Coach has credibility in the account, wants you to win, and tells you things that help you. A friendly user without internal influence is not a Coach. A Coach reports what they believe, so verify budget and approval with the economic buyer.
 
-**Red flags** (gaps that threaten the account):
-- e.g., "No access to Economic Buyer - all activity through mid-level manager"
-- e.g., "Technical Buyer is evaluating a competitor with stronger [integration]"
-- e.g., "Renewal in 60 days with unresolved support issue outstanding"
+### Win-result
+Result is the business outcome for the person's function. Win is the personal gain, such as status or relief. Record the win only if the user supplied it. Guessing a person's personal motive is invention.
 
-Each red flag requires a specific action in Step 5.
+### Expansion versus retention
+For expansion, the objective is a named next purchase and the path to the person who funds it. For retention, the objective is renewal on stated terms and the removal of open issues. Do not mix them in one objective.
 
-### Step 5: Build the action plan
+## Output template
 
-For every red flag and every key influencer in Yellow or Red status, write one action.
+```markdown
+# Account plan: [account] - [date]
 
-Format per action:
-- **Objective**: what you're trying to change
-- **Action**: specific next step
-- **Owner**: who on your team executes this
-- **By**: specific date
+**Context loaded:** personas [yes/MISSING], positioning [yes/MISSING], case studies [n/NONE]
+**90-day objective:** [..] | **12-month objective:** [..]
+**Why this account matters:** [from input]
 
-Limit to 5-7 actions total. More than that is a list, not a plan.
+## Fact ledger
+| # | Fact | Source |
 
-Example actions:
-- Objective: Gain access to Economic Buyer
-  Action: Ask Coach to arrange 20-min exec briefing with CFO
-  Owner: [AE] / By: [date]
+## Buying influences
+| Person | Role | Result and win | Relationship | Evidence | Response mode |
 
-- Objective: De-risk Technical Buyer concern about integration
-  Action: Schedule technical deep-dive with [your SE] and their IT lead
-  Owner: [SE] / By: [date]
+## Strengths
+## Red flags (each maps to an action)
+## Whitespace (ledger-backed only)
 
-### Step 6: Define success metrics and review cadence
+## Actions
+| # | Objective | Action | Owner | By (buyer date | PROPOSED) |
 
-Set two things:
-1. **Success metrics**: how you'll know the account plan is working (e.g., "Economic Buyer meeting secured", "Expansion SOW signed by Q3", "NPS above 8 at next QBR")
-2. **Review cadence**: when you'll revisit and update the plan (monthly for strategic accounts, quarterly for growth accounts)
+## Metrics and cadence
+Outcome metrics, review dates
 
-An account plan that isn't reviewed is a document, not a plan.
+## Open placeholders
+[NEEDS INPUT: ...] list
+```
 
-## Anti-Patterns
+## Anti-patterns
 
-**1. Building the plan around one contact**
-Bad: An account plan that lists one stakeholder and calls it done.
-Good: Map all four buying influencer types. If you only know one person in the account, that's the first red flag.
+- A plan built around one contact.
+- Counting calls or meetings as progress. Progress is a relationship colour changing on evidence, or a red flag closed.
+- Treating the Coach as the economic buyer.
+- Marking everyone Green because the last meeting was pleasant.
+- More than 7 actions, which is a to-do list.
+- Filling whitespace with guesses about the account's strategy or budget.
+- A plan written once and never reviewed.
 
-**2. Confusing activity with progress**
-Bad: "We had 3 calls this month - account is healthy."
-Good: Progress means a buying influencer moved from Yellow to Green, or a specific red flag was closed.
+## What this skill cannot know
 
-**3. Treating the Coach as the Economic Buyer**
-Bad: "Our Champion told us the budget is approved - we're good."
-Good: Verify with the Economic Buyer directly. Coaches report what they believe, not what's decided.
+- Anything about the account that the user did not supply: strategy, budget, org changes, competitor activity.
+- How the people feel beyond the evidence given.
+- Whether contract and pricing terms allow the expansion you want. Check with your own team.
+- Revenue targets or quotas. Use `[NEEDS INPUT: ...]`.
+- Whether the account has changed since your last information.
 
-**4. Static plans**
-Bad: Building the account plan at the start of the quarter and never updating it.
-Good: Review monthly. Update influencer status and red flags as new information comes in.
+## Quality checklist
 
-## Quality Checklist
+- Both objectives are measurable, with values from the user or marked PROPOSED
+- All four influence roles are addressed, with a gap named where one is unknown
+- Every Green has dated evidence, otherwise it is Yellow
+- Each response mode has evidence
+- Every red flag has one action, and there are 5 to 7 actions in total
+- Every action has an owner and a date, or a PROPOSED marker
+- No invented person, budget, competitor, metric or motive
+- Deep committee mapping is routed out, close planning is routed out
+- Metrics are outcomes, and a review cadence has dates
+- No em dashes
 
-- [ ] 90-day and 12-month account objectives are written and specific
-- [ ] All four buying influencer roles identified (Economic, User, Technical, Coach)
-- [ ] Each named stakeholder has a relationship status (Red / Yellow / Green)
-- [ ] At least one person confirmed as Coach with evidence of active advocacy
-- [ ] Red flags are listed with a specific action assigned per flag
-- [ ] Action plan has 5-7 items max, each with an owner and a date
-- [ ] Success metrics defined - outcome metrics, not activity metrics
-- [ ] Review cadence is set and calendared
+## Rules
+
+- Never invent a fact, person, motive, target or number about the account. Use `[NEEDS INPUT: ...]`.
+- If only a company name is given, ask for facts rather than guessing.
+- Save to `output/account-plan/<DD-MM-YYYY>-<account-slug>.md`.
+
+## Related skills
+
+- `/buying-committee-map` for deep stakeholder mapping on one deal
+- `/mutual-action-plan` for the shared close plan on a live opportunity
+- `/deal-qualification` to test whether an opportunity in the account is real
+- `/sales-proposal` for the written recommendation
+- `/pipeline-review` for how this account sits in the wider pipeline

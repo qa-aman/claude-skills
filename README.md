@@ -226,11 +226,11 @@ bash scripts/install.sh --role pm --project
 ### Sales (`--role sales`)
 | Skill | What it does | Grounded in |
 |-------|-------------|-------------|
-| `discovery-call` | Structure a discovery call with SPIN question sequence | SPIN Selling - Rackham |
-| `deal-qualification` | Qualify a deal using MEDDIC framework | MEDDIC methodology |
-| `objection-handling` | Handle objections using tactical empathy and labeling | Never Split the Difference - Voss |
-| `sales-proposal` | Write a proposal using teach-tailor-take-control structure | The Challenger Sale - Dixon |
-| `account-plan` | Build a strategic account plan with key players and expansion paths | Strategic Selling - Miller Heiman |
+| `discovery-call` | Prepare a SPIN discovery call with sourced research, objectives, a question map and a dated next step | SPIN Selling - Rackham |
+| `deal-qualification` | Qualify one deal with MEDDICC, grading each letter on evidence and listing red zones and gap actions | MEDDICC - Whyte |
+| `objection-handling` | Respond to an objection with a label, a calibrated question, branches by answer and a confirmed next step | Never Split the Difference - Voss |
+| `sales-proposal` | Write a buyer-specific proposal: checkable insight, cost of inaction from their numbers, dated decision ask | The Challenger Sale - Dixon & Adamson |
+| `account-plan` | Plan one account: buying influences with evidence, response modes, red flags and dated actions | Strategic Selling - Miller Heiman |
 | `cold-outreach` | Multi-touch prospecting sequence (email, LinkedIn, call opener) built on a sourced trigger, no invented personalisation | Fanatical Prospecting - Blount + Predictable Revenue - Ross |
 | `call-summary` | Turn call notes or a transcript into a gap-based recap, next steps with owners and a follow-up email | Gap Selling - Keenan |
 | `buying-committee-map` | Map a B2B buying committee: roles, mobilizers and blockers, influence, stance and a plan per person | The Challenger Customer - Adamson et al. + Strategic Selling - Miller Heiman |
