@@ -306,3 +306,4 @@ The write gate, which is not optional:
 - `/customer-research` for when "where we lose" is empty, because losses live in lost-deal interviews, not on competitor websites
 - `/pricing-strategy` when the comparison feeds a packaging or pricing decision
 - `/win-loss-review` (sales) for what buyers actually said about competitors in lost deals
+- `/battlecard` to turn the analysis into a one-page card for sellers

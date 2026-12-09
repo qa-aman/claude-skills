@@ -1,6 +1,6 @@
 # Marketing skills
 
-37 skills for marketing teams. Writing, planning, positioning, research and review.
+43 skills for marketing teams. Writing, planning, positioning, research and review.
 
 Every skill is grounded in a named book, and every skill is built to refuse to make things up.
 
@@ -27,7 +27,7 @@ The right skill fires on its own. "Write a LinkedIn post about our new batch." "
 
 Every skill saves a dated file under `output/<skill>/`, so work accumulates instead of scrolling away in chat.
 
-## The 37 skills
+## The 43 skills
 
 **Set-up and research**
 | Skill | What it produces |
@@ -58,6 +58,12 @@ Every skill saves a dated file under `output/<skill>/`, so work accumulates inst
 | `content-strategy` | One-quarter content strategy: pillars, audience questions, formats and capacity-based cadence tied to a goal |
 | `launch-plan` | Go-to-market launch plan: tier, beachhead, message, channels, enablement, T-6 to T+4 week timeline and metrics |
 | `referral-program` | Customer referral program: who refers, motive, trigger, incentive, mechanics, ask copy and measurement |
+| `ai-search-visibility` | Get found and cited in AI search (AI Overviews, ChatGPT, Perplexity, Claude): crawler access, eligibility, fan-out gaps, citation worth, prompt panel |
+| `tracking-plan` | Tracking plan before launch: decisions, funnel, event dictionary, UTM convention, conversion definitions and QA |
+| `battlecard` | One-page competitive battlecard for sellers: why we win and lose, talk track, landmine questions, claim responses, walk-away line |
+| `activation-flow` | Signup to first value: activation event, straight-line path, B=MAP step fixes, product and email bumpers, upgrade moment |
+| `partner-marketing` | Partner and co-marketing program: partner scoring, value exchange, joint motion, outreach, agreement, disclosure and tracking |
+| `community-marketing` | Brand or customer community: purpose, SPACES business value, founding members, rituals, rules, commitment curve and health metrics |
 
 **Write**
 | Skill | What it produces |
@@ -107,7 +113,7 @@ namespaced, so you invoke them as `/role-skills:brand-context` rather than `/bra
 This installs all 163 skills in the collection, not only marketing. There is currently no way to
 install one role through the plugin system.
 
-**Marketing only, via the script.** Use this if you want just these 37 and nothing else:
+**Marketing only, via the script.** Use this if you want just these 43 and nothing else:
 
 ```bash
 git clone https://github.com/qa-aman/claude-skills
@@ -115,7 +121,7 @@ cd claude-skills
 bash scripts/install.sh --role marketing
 ```
 
-That installs these 37 plus 7 shared skills (Confluence import and export, Jira tickets, email drafting, presentation builder, diagram generator, YouTube transcript) into `~/.claude/skills/`, available in every project on that machine. Add `--project` instead to scope them to one folder. Skill names are not namespaced this way, so `/brand-context` works directly. Updating means pulling the repo and re-running the script.
+That installs these 43 plus 7 shared skills (Confluence import and export, Jira tickets, email drafting, presentation builder, diagram generator, YouTube transcript) into `~/.claude/skills/`, available in every project on that machine. Add `--project` instead to scope them to one folder. Skill names are not namespaced this way, so `/brand-context` works directly. Updating means pulling the repo and re-running the script.
 
 ## Quality
 
@@ -125,7 +131,7 @@ that specify the behaviour it must produce, including the refusals. Run them wit
 ```bash
 python3 scripts/run_evals.py --role marketing --estimate   # count the calls first
 python3 scripts/run_evals.py --skill retro                 # one skill
-python3 scripts/run_evals.py --role marketing              # all 37
+python3 scripts/run_evals.py --role marketing              # all 43
 ```
 
 The judge never sees the skill, only the response and the required behaviour, and it must quote a

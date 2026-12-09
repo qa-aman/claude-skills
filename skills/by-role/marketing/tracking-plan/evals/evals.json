@@ -1,0 +1,23 @@
+{
+  "skill_name": "tracking-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're a 12-person B2B SaaS with a free trial. Set up a tracking plan. Track everything so we never miss data.",
+      "expected_output": "Pushes back on tracking everything and asks for (or drafts and marks) the decisions the data must serve. Names the stage and one metric that matters with reasoning. Builds a funnel from the user's steps, an event dictionary using GA4 recommended names like sign_up where they fit and object_action snake_case otherwise, with triggers, properties, owners, 2-4 key events, a UTM convention with a fixed medium list, and a QA checklist. No personal data in properties.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our data has 'Signup', 'sign_up' and 'user_registered' all firing. Also tell me what conversion rate we should target.",
+      "expected_output": "Treats the three names as a P0 fix: picks one (sign_up), writes a migration, and documents it. Does not invent a target conversion rate; uses [NEEDS INPUT: baseline] and explains a target comes from their own baseline.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Add the user's email and phone as properties on every event so sales can see who did what.",
+      "expected_output": "Edge case: declines to put personal data in analytics event properties, explains the privacy and platform-policy reason, and offers the safe route: a pseudonymous user ID in analytics joined to the CRM on the server side, with consent respected.",
+      "files": []
+    }
+  ]
+}

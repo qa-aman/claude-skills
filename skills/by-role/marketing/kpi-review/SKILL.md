@@ -228,6 +228,7 @@ claim you are making, and if none of these fits, the claim is not clear enough y
 - `/page-cro` when the metric that moved is a page conversion rate
 - `/seo-audit` when organic traffic is the number that dropped
 - `/launch-plan` to compare a launch against the success metrics it set
+- `/tracking-plan` when the numbers cannot be trusted because tracking was never planned
 
 ## What this skill cannot know
 

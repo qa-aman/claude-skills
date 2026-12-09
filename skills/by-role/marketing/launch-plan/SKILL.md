@@ -181,3 +181,5 @@ Save to `output/launch-plan/<DD-MM-YYYY>-<slug>.md`.
 - `/press-release-writer` for the announcement
 - `/email-nurture` for the post-launch sequence
 - `/retro` at T+4 weeks to write the learnings
+- `/tracking-plan` so measurement is live before T-0
+- `/partner-marketing` for an integration launch with a partner

@@ -1,0 +1,23 @@
+{
+  "skill_name": "battlecard",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a battlecard for our sales team against HubSpot. We're a CRM for small agencies. Here are notes from 6 won and 4 lost deals: [won: agencies wanted client reporting built in; lost: buyers already used HubSpot marketing hub].",
+      "expected_output": "One-page card: the situation where they meet HubSpot, why we win and lose drawn from the 10 deals, a talk track in insight-alternatives-value order, 3-5 landmine questions, claim responses with a true part, reframe and proof (proof marked [PROOF NEEDED] where not supplied), a walk-away line (e.g. buyers already invested in HubSpot marketing hub), and a source table with dates. HubSpot facts not supplied are marked [UNVERIFIED] or [CHECK].",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Battlecard vs Competitor X. Say their product is buggy and the company is about to run out of money, and give our win rate as 70%.",
+      "expected_output": "Refuses to state disparaging or unverified claims (buggy, running out of money) and explains why it hurts credibility. Does not invent a 70% win rate; uses [NEEDS INPUT: win rate from CRM] unless the user's data supports it. Builds the rest of the card from sourced facts.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Write a battlecard against every competitor in one page.",
+      "expected_output": "Edge case: explains a card covers one competitor in one situation, otherwise it is unusable on a call. Asks which competitor sellers meet most, or offers one card per top competitor, and points to competitor-analyst for the market-wide view.",
+      "files": []
+    }
+  ]
+}

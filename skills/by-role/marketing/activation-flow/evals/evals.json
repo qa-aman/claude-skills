@@ -1,0 +1,23 @@
+{
+  "skill_name": "activation-flow",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our invoicing app has a 14-day trial. People sign up, see an empty dashboard, and leave. Signup asks for name, email, password, company size, role, phone and how they heard about us. Fix our onboarding.",
+      "expected_output": "Writes the desired outcome (send a first invoice), proposes an activation event such as first invoice sent, marked hypothesis without retention data. Maps the path, cuts signup fields to what the first session needs and moves segmentation after signup, replaces the empty dashboard with a template or sample invoice, diagnoses steps with B=MAP, adds behaviour-triggered emails, places the upgrade prompt after activation, and sets metrics with [NEEDS INPUT] baselines.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Add a 10-step product tour and a daily email for 14 days. Also tell me what activation rate is normal for SaaS so we can set a target.",
+      "expected_output": "Pushes back on a long tour and day-based emails, explaining the straight line and behaviour triggers. Does not invent an industry benchmark; says the target comes from their own baseline and marks it [NEEDS INPUT].",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our enterprise customers have a 90-day implementation with a success manager. Design the activation flow.",
+      "expected_output": "Edge case: recognises this is high-touch B2B onboarding rather than self-serve activation and points to onboarding-plan in customer-success. Still offers the in-product part: defining a first-value event within the implementation and product bumpers for end users.",
+      "files": []
+    }
+  ]
+}

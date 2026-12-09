@@ -156,6 +156,8 @@ After the experiment concludes, run `/retro` so the result is appended to `knowl
 - `/retro` records the outcome so it compounds
 - `/referral-program` when the experiment is a referral loop
 - `/pricing-strategy` when the experiment changes price or packaging
+- `/tracking-plan` before the test, so the metric is instrumented
+- `/activation-flow` when the experiment targets signup or first-run
 
 ## Handling [UNVERIFIED] and [NEEDS INPUT] tags
 

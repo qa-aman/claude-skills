@@ -172,3 +172,4 @@ Save to `output/win-loss-review/<DD-MM-YYYY>-<slug>.md`, for example `output/win
 - `/deal-qualification` when the fix is a qualification change, to apply it to a live deal
 - `/objection-handling` when a finding is a recurring objection that needs a response
 - `/pipeline-review` to apply the findings to the open pipeline
+- `/battlecard` (marketing) to turn competitor patterns into a seller card

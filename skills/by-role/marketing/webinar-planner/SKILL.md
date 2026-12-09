@@ -334,4 +334,5 @@ These are limitations of the skill, not of the event. Anything below that reache
 - `/lead-magnet` to turn the recording into an opt-in asset
 - `/video-script` to script the session's talk track
 - `/launch-plan` when the webinar is a launch moment
+- `/community-marketing` when the webinar should become a recurring community ritual
 

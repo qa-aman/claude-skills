@@ -134,3 +134,4 @@ Two answers in a row that stay vague point to a smokescreen. Ask what would have
 - `/deal-qualification` to judge whether the deal is still real after the objection
 - `/discovery-call` to surface concerns earlier next time
 - `/call-summary` to record what the buyer said and agreed
+- `/battlecard` (marketing) when the objection is a named competitor

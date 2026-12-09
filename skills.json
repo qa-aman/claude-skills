@@ -1704,6 +1704,64 @@
         "transcript",
         "research"
       ]
+    },
+    "marketing/ai-search-visibility": {
+      "role": "marketing",
+      "description": "Get found and cited in AI search (AI Overviews, ChatGPT, Perplexity, Claude): crawler access, eligibility, fan-out gaps, citation worth, prompt panel",
+      "tags": [
+        "marketing",
+        "seo",
+        "ai-search",
+        "geo"
+      ]
+    },
+    "marketing/tracking-plan": {
+      "role": "marketing",
+      "description": "Tracking plan before launch: decisions, funnel, event dictionary, UTM convention, conversion definitions and QA",
+      "tags": [
+        "marketing",
+        "analytics",
+        "tracking",
+        "attribution"
+      ]
+    },
+    "marketing/battlecard": {
+      "role": "marketing",
+      "description": "One-page competitive battlecard for sellers: why we win and lose, talk track, landmine questions, claim responses, walk-away line",
+      "tags": [
+        "marketing",
+        "competitive",
+        "sales-enablement"
+      ]
+    },
+    "marketing/activation-flow": {
+      "role": "marketing",
+      "description": "Signup to first value: activation event, straight-line path, B=MAP step fixes, product and email bumpers, upgrade moment",
+      "tags": [
+        "marketing",
+        "activation",
+        "onboarding",
+        "plg"
+      ]
+    },
+    "marketing/partner-marketing": {
+      "role": "marketing",
+      "description": "Partner and co-marketing program: partner scoring, value exchange, joint motion, outreach, agreement, disclosure and tracking",
+      "tags": [
+        "marketing",
+        "partnerships",
+        "co-marketing",
+        "influencer"
+      ]
+    },
+    "marketing/community-marketing": {
+      "role": "marketing",
+      "description": "Brand or customer community: purpose, SPACES business value, founding members, rituals, rules, commitment curve and health metrics",
+      "tags": [
+        "marketing",
+        "community",
+        "engagement"
+      ]
     }
   }
 }

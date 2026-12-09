@@ -9,7 +9,7 @@
 
 A curated collection of [Claude Code](https://claude.ai/claude-code) skills organized by job role. Each skill is a packaged workflow grounded in a proven book or methodology - Claude invokes it automatically, or you trigger it with a `/skill-name` command.
 
-**180 skills across 19 roles.** PM, QA, Engineer, Designer, DevOps, Leadership, Program Delivery, Customer Success, Recruiter, Consultant, Sales, Marketing, Founder, Data Engineer, Data Scientist, Security, Researcher, Accountant, and Business Analyst, plus shared skills installed with every role.
+**186 skills across 19 roles.** PM, QA, Engineer, Designer, DevOps, Leadership, Program Delivery, Customer Success, Recruiter, Consultant, Sales, Marketing, Founder, Data Engineer, Data Scientist, Security, Researcher, Accountant, and Business Analyst, plus shared skills installed with every role.
 
 ## Install as a plugin
 
@@ -279,6 +279,12 @@ bash scripts/install.sh --role pm --project
 | `launch-plan` | Go-to-market launch plan: tier, beachhead, message, channels, enablement, T-6 to T+4 week timeline and metrics | Loved - Lauchengco + Crossing the Chasm - Moore |
 | `pricing-strategy` | Packaging and pricing: value metric, tiers, fences, willingness-to-pay research plan, pricing page structure | Monetizing Innovation - Ramanujam & Tacke |
 | `referral-program` | Customer referral program: who refers, motive, trigger, incentive, mechanics, ask copy and measurement | The Referral Engine - Jantsch + Contagious - Berger |
+| `ai-search-visibility` | Get found and cited in AI search (AI Overviews, ChatGPT, Perplexity, Claude): crawler access, eligibility, fan-out gaps, citation worth, prompt panel | Google Search Central AI features + GEO - Aggarwal et al. |
+| `tracking-plan` | Tracking plan before launch: decisions, funnel, event dictionary, UTM convention, conversion definitions and QA | Lean Analytics - Croll & Yoskovitz + GA4 recommended events |
+| `battlecard` | One-page competitive battlecard for sellers: why we win and lose, talk track, landmine questions, claim responses, walk-away line | Obviously Awesome + Sales Pitch - Dunford |
+| `activation-flow` | Signup to first value: activation event, straight-line path, B=MAP step fixes, product and email bumpers, upgrade moment | Product-Led Growth - Bush + Tiny Habits - Fogg |
+| `partner-marketing` | Partner and co-marketing program: partner scoring, value exchange, joint motion, outreach, agreement, disclosure and tracking | Traction - Weinberg & Mares + FTC Endorsement Guides |
+| `community-marketing` | Brand or customer community: purpose, SPACES business value, founding members, rituals, rules, commitment curve and health metrics | The Business of Belonging - Spinks + Get Together - Richardson et al. |
 
 ### Founder (`--role founder`)
 | Skill | What it does | Grounded in |

@@ -208,3 +208,4 @@ Save to `output/referral-program/<DD-MM-YYYY>-<slug>.md`.
 - `/case-study-writer` for customer stories that carry the referral
 - `/customer-research` to find the real motive in customers' words
 - `/kpi-review` to read the metrics each month
+- `/partner-marketing` when the referrers are other companies or creators, not customers

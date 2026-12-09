@@ -166,3 +166,4 @@ Save to `output/seo-audit/<DD-MM-YYYY>-<slug>.md`.
 - `/page-cro` when the page ranks but does not convert
 - `/copy-review` to rewrite weak titles, descriptions, or body copy the audit flags
 - `/content-strategy` to plan the content set around the pages audited
+- `/ai-search-visibility` to check the same pages for citation in AI search answers

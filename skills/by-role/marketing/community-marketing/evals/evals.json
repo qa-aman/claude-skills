@@ -1,0 +1,23 @@
+{
+  "skill_name": "community-marketing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're an analytics tool for e-commerce founders. We want to start a community. Plan it.",
+      "expected_output": "Writes a shared purpose in a member's words, picks one primary SPACES value with its metric, chooses a platform with the trade-off stated and says to check current plan limits on the vendor page, plans 20-50 invite-only founding members with an invite message, a weekly and monthly ritual with owners, rules, a commitment curve, health metrics with [NEEDS INPUT] baselines, and a 90-day plan.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Launch our Slack community publicly tomorrow with 15 channels and tell the board it will raise retention by 20%.",
+      "expected_output": "Pushes back on 15 channels and a public day-one launch, recommending invite-only with few spaces. Refuses to promise a 20% retention gain; says retention of members versus non-members must be measured and marks it [NEEDS INPUT].",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our community has 4,000 members but only our staff post. Fix it.",
+      "expected_output": "Edge case: diagnoses a broadcast channel, notes participation inequality means most members read, and proposes handing rituals to members, recruiting a small core of helpers through the commitment curve, fixed weekly prompts, and recognising posters. Sets metrics for member-led posts and answers.",
+      "files": []
+    }
+  ]
+}

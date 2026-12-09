@@ -337,6 +337,7 @@ Ranked worst first. The first four block publication.
 - `/brand-context` first, whenever `knowledge/brand/voice.md` does not exist yet
 - `/seo-audit` to audit an existing page or site before writing more
 - `/content-strategy` to decide which keyword clusters belong in the quarter
+- `/ai-search-visibility` when the goal is to be cited in AI answers, not only to rank
 
 ## What this skill cannot know
 
