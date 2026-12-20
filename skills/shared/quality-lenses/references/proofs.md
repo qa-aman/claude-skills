@@ -11,7 +11,7 @@ A quality without a proof is a claim. Pick the cheapest proof that would actuall
 | All screen states | Force each state: loading, empty, error, success, disabled, offline, permission denied | Screenshot of each, none blank or broken |
 | Empty state | Run with an empty account or database | Screen explains the value and shows one next step |
 | Accessibility | Automated audit (axe or Lighthouse accessibility) plus a keyboard-only run | No critical violations, every action reachable by Tab and Enter |
-| Touch target size | Lighthouse accessibility audit plus a measured check | Tap targets 44 px or more |
+| Touch target size | Lighthouse accessibility audit plus a measured check | Tap targets 24 px or more (WCAG 2.2 AA, 2.5.8), 44 px for primary controls (AAA 2.5.5) |
 | Visual consistency / design tokens | Search the code for raw colour, size and spacing values outside the token file; screenshot screens side by side | Zero raw values, screens match the system |
 | Usability | Fresh agent or person given only the goal, no instructions | Finishes the main task without help |
 | Idempotency | Send the same request twice with the same key | One record, same response both times |

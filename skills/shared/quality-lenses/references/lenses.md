@@ -17,7 +17,7 @@ Ask every question about the build. Each lens names the published standard behin
 | 11 | Change | How easy is this to change in 6 months, or to hand to someone else? | Design docs at Google (https://www.industrialempathy.com/posts/design-docs-at-google/), ISO/IEC 25010 maintainability | separation of concerns, deep modules, loose coupling, bounded context, ports and adapters, strangler fig, feature flag, stateless design, multi-tenancy, dependency inversion, high cohesion, modular monolith, finite state machine, architecture decision record (ADR) |
 | 12 | Visual design | Does it look designed, not default? Is every colour, size and space from one system? | Design systems practice, Gestalt principles | design tokens, 8-point grid, typographic scale, optical alignment, negative space, semantic colors, elevation system, fluid typography |
 | 13 | AI engineering | For any LLM or agent: is the output shape guaranteed, does it get the right context, and how is quality measured? What happens when the model is wrong, slow or expensive? | Anthropic docs (structured outputs, prompt caching), eval practice | structured outputs, context engineering, evaluation harness, guardrail, human in the loop, prompt caching, fallback model |
-| 14 | Testing | Which user journeys must never break? What test catches each named quality? Will an AI change silently break the design? | Testing pyramid, Matt Pocock and Addy Osmani on verification loops | unit test, integration test, end-to-end test, visual regression test, contract test, property-based test, load test, test-driven development |
+| 14 | Testing | Which user journeys must never break? What test catches each named quality? Will an AI change silently break the design? | Testing pyramid, Matt Pocock's "fully verifiable" prompt (https://x.com/mattpocockuk/status/2118313863917564136) | unit test, integration test, end-to-end test, visual regression test, contract test, property-based test, load test, test-driven development |
 | 15 | Delivery and operations | How does a change reach users safely, and how do we roll it back or recover? | Google SRE book, DORA metrics | CI/CD, infrastructure as code, blue-green deployment, canary release, horizontal scaling, health checks, backups and disaster recovery, audit logging |
 
 ## How to use
@@ -27,7 +27,7 @@ Ask every question about the build. Each lens names the published standard behin
 3. For an AI agent or automation, lens 13 is never skipped.
 4. Domains these lenses miss (payments, games, healthcare, hardware): name that domain's own standard (for example PCI DSS for card data) and say it is outside the 15.
 
-## Domain checks (the blind test's misses, 20-12-2026)
+## Domain checks (the blind test's misses)
 
 Run the matching block when the build touches that domain. Each item is a question, apply only what fits.
 
@@ -35,7 +35,7 @@ Run the matching block when the build touches that domain. Each item is a questi
 1. Order creation is idempotent with a server-side key, not just a disabled button.
 2. Pending, failed and late payments each have a state the user can see.
 3. A reconciliation job checks the provider for payments whose webhook never arrived.
-4. Refunds revoke what was delivered (access, links). Tax (GST) on the price is decided.
+4. Refunds revoke what was delivered (access, links). Sales tax or VAT on the price is decided.
 5. What is delivered after payment (link, file, access) comes from the server only, after the verified payment.
 
 **Personal data**

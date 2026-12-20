@@ -5,15 +5,15 @@ description: Load FIRST, before searching code or answering, whenever the user a
 
 # Quality lenses
 
-The user describes what they want in plain words. This skill turns that into the named qualities a top 1% team would build in, gets their yes, and proves each one before handover. They never have to know the words. They learn them by seeing them on their own work.
+The user describes what they want in plain words. This skill turns that into the named qualities an experienced team would build in, gets their yes, and proves each one before handover. They never have to know the words. They learn them by seeing them on their own work.
 
-Built 20-12-2026 from poteto ("you can only ask for what you can imagine", https://x.com/poteto/status/2128224903812006072) plus the verification loop that Addy Osmani, poteto and Matt Pocock all push: name it, then prove it.
+Built from two ideas: poteto's "learn new words. you can only ask for what you can imagine" (https://x.com/poteto/status/2128224903812006072) and Matt Pocock's prompt "How do we make this change fully verifiable?" (https://x.com/mattpocockuk/status/2118313863917564136). Name the quality, then prove it.
 
 ## The 5 steps
 
 ### 1. Read the glossary first
 
-Read `glossary.md` (next to this file). Terms with a filled "Used on" need no explanation. Terms with an empty "Used on" get one plain line the first time. Check every "Watch:" note before naming.
+The user's glossary lives at `~/.claude/quality-lenses/glossary.md`, outside the skill folder, so updating the skill never wipes what it has learned. If that file does not exist yet, copy `glossary.md` (next to this file, the seed) there first. Read it. Terms with a filled "Used on" need no explanation. Terms with an empty "Used on" get one plain line the first time. Check every "Watch:" note before naming.
 
 ### 2. Name: run the 15 lenses
 
@@ -21,7 +21,7 @@ Read `references/lenses.md`. Ask every lens question about this build. Take the 
 
 - Pick terms from ANY field, not only the glossary. The glossary is memory, not a limit.
 - **The failure test (blocks padding):** keep a quality only if you can name the concrete failure it prevents in THIS request ("a double tap charges twice"). No concrete failure, drop it. The lenses are for thinking, not for listing. Observability, accessibility audits, tenant isolation, rate limiting or audit logs on a small feature are padding unless the request creates that risk.
-- Size: 3 to 6 for a feature, 5 to 8 for a small app, up to 12 for a whole product. Merge related ones. A blind test (20-12-2026) graded longer lists as overengineered and less readable.
+- Size: 3 to 6 for a feature, 5 to 8 for a small app, up to 12 for a whole product. Merge related ones. A blind test graded longer lists as overengineered and less readable (`evals/RESULTS.md`).
 - Never apply a pattern because it is listed. Scale, risk and the real requirement decide.
 - Run the domain checks in `references/lenses.md` when the build touches money, personal data, AI agents or real-time collaboration. These are the misses the blind test found.
 - Also name what you deliberately are NOT doing and why ("no optimistic UI on Delete: it is permanent").
@@ -66,7 +66,7 @@ Anything not proven is marked "Not proven" with the reason. Never "should work".
 
 ### 5. Learn: grow the glossary
 
-For each term used that is not in `glossary.md`, add one row in the right category: term, plain meaning, use when, do not use when, used on. For every term applied in this build, add the project and DD-MM-YYYY to its "Used on" cell. If a quality failed its proof, add a "Watch" line under that term so the next build checks it first.
+For each term used that is not in the user's glossary (`~/.claude/quality-lenses/glossary.md`), add one row in the right category: term, plain meaning, use when, do not use when, used on. For every term applied in this build, add the project and the date to its "Used on" cell. If a quality failed its proof, add a "Watch" line under that term so the next build checks it first.
 
 ## When they ask what a word means
 
@@ -87,7 +87,7 @@ Answer in 5 short lines: what problem it solves, what a bad version looks like, 
 2. All 15 lenses asked, only the relevant ones listed.
 3. Every listed quality has a plain reason and a proof.
 4. Proof table in the handover, nothing marked pass without running it.
-5. New terms added to `glossary.md`, dates DD-MM-YYYY, no em dashes.
+5. New terms and "Used on" dates added to `~/.claude/quality-lenses/glossary.md`.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 # Engineering glossary
 
-Grows on every build. Seeded 20-12-2026 from poteto's list, Claude's 50 and Grok's 50, merged without duplicates. Claude adds a row for every new term it uses and fills "Used on" with the project and DD-MM-YYYY. A term with an empty "Used on" gets one plain line of explanation the first time it appears in a plan. A "Watch:" note means a past build failed that proof, so check it first.
+This is the seed. On first use the skill copies it to `~/.claude/quality-lenses/glossary.md`, and that copy grows on every build. Seeded from poteto's word list plus common engineering, UX and product terms. Claude adds a row for every new term it uses and fills "Used on" with the project and date. A term with an empty "Used on" gets one plain line of explanation the first time it appears in a plan. A "Watch:" note means a past build failed that proof, so check it first.
 
 ## Feel
 
@@ -56,7 +56,7 @@ Grows on every build. Seeded 20-12-2026 from poteto's list, Claude's 50 and Grok
 | Contrast ratio | Text vs background difference, WCAG asks 4.5:1 for body text | All text | | |
 | Semantic HTML | Real buttons, headings, lists, so screen readers understand | Every web page | | |
 | Reduced motion | Respect the OS setting to calm animations | Any animation | | |
-| Touch target size | Tap areas at least 44 px so thumbs do not miss | Every mobile control | | |
+| Touch target size | Tap areas at least 24 px (WCAG 2.2 AA), 44 px recommended for thumbs | Every mobile control | | |
 
 ## Product
 
