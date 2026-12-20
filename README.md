@@ -361,7 +361,7 @@ bash scripts/install.sh --role pm --project
 | `diagram-generator` | Generate any Mermaid diagram (flowchart, sequence, state, ER, journey, mindmap, timeline, gantt, sankey, quadrant, class, gitgraph) from a description, ticket, spec, or file, with optional one-file HTML preview |
 | `confluence-to-md` | Pull Confluence pages into clean GitHub-Flavored Markdown with image download, @mention resolution, and 10 storage format edge case handlers |
 | `md-to-confluence` | Push markdown to Confluence with image upload, TOC, wide tables, auto-numbering, date macros, and 9 post-push quality checks |
-| `draft-email` | Draft professional HTML emails (MoM, status, decisions) and save as provider drafts (Zoho reference impl) |
+| `draft-email` | Draft any work email by audience (7) and goal (8) with named frameworks, a mechanical checker and evidence pack, saved as a Gmail draft via Composio (never sends) |
 | `youtube-transcript` | Fetch transcripts and captions from YouTube videos |
 | `better-way` | Challenge a stated approach and propose a clearly better one, with one pick, before building |
 | `quality-lenses` | Turn a plain-words build request into the named qualities a top team would apply, prove each one, and grow a glossary as you go |

@@ -206,7 +206,7 @@ separately when the published bundle changes.
 | teach-me | shared | 1.0.0 | 13-10-2026 | `skills/shared/teach-me` |
 | confluence-to-md | shared | 1.0.1 | 17-10-2026 | `skills/shared/confluence-to-md` |
 | diagram-generator | shared | 1.0.0 | 09-08-2026 | `skills/shared/diagram-generator` |
-| draft-email | shared | 1.0.1 | 17-10-2026 | `skills/shared/draft-email` |
+| draft-email | shared | 2.0.0 | 20-12-2026 | `skills/shared/draft-email` |
 | jira-ticket-creator | shared | 1.0.0 | 09-08-2026 | `skills/shared/jira-ticket-creator` |
 | md-to-confluence | shared | 1.0.1 | 17-10-2026 | `skills/shared/md-to-confluence` |
 | presentation-builder | shared | 1.0.1 | 17-10-2026 | `skills/shared/presentation-builder` |

@@ -1,0 +1,5 @@
+{
+ "gmail_account": "you@example.com",
+ "gmail_connection": "<your composio gmail connection id>",
+ "composio_org": "<optional: your composio org name>"
+}

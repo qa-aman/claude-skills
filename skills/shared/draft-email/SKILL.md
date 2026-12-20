@@ -1,369 +1,91 @@
 ---
 name: draft-email
-description: |
-  Draft professional emails (MoM, status updates, decisions, stakeholder communication) and save as a
-  draft in your email provider. Use this skill after a meeting, decision, spec update, or any event
-  that needs email communication.
-  Trigger phrases: "send MoM email", "draft meeting minutes email", "MoM email for [meeting]",
-  "create MoM draft", "email the meeting notes", "draft MoM", "draft email", "send update email",
-  "draft email for [topic]".
-  Reads context from meetings, specs, tickets, and conversation. Looks up attendee emails from a
-  local team directory, formats as HTML email, and pushes to the email provider as a draft (never sends).
+description: Draft any work email, picking the communication framework by audience and goal, checking it mechanically and saving it as a Gmail draft (never sends). Audiences are leadership, manager, team, colleagues, cross-functional stakeholders, customers and external people. Goals are inform, decide, request, persuade, sell or help a customer, bad news or pushback, feedback or conflict, and negotiate. Use when the user says "/draft-email", "draft an email", "write a mail to", "email my manager", "reply to this customer", "follow up with", "push back on", "send an update to the team", or asks for any email in their name.
+argument-hint: "[who it is for] [what you need from them]"
 ---
 
-# Draft Email
+# Draft email
 
-## Writing Framework
+Every email gets three layers: the base rules, one audience file and one goal file. Run commands from the project root. Each email lives in its own folder, `emails/<DD-MM-YYYY>-<slug>/`.
 
-Based on Smart Brevity (Axios), Minto Pyramid Principle (McKinsey), Writing That Works (Ogilvy), HBR Guide to Better Business Writing (Garner), On Writing Well (Zinsser), and Made to Stick (Heath Brothers).
+## 1. Read what this skill has learned
 
-### Core Principle: Respect the reader's time
+Read `references/learned.md` first. Its rules come from the user's own edits and win over everything below.
 
-The reader is busy. They will scan, not read. Every line must earn its space. If a line doesn't help the reader understand or act, cut it.
+## 2. Get the three inputs
 
-### Email Structure — Adapt by Type
+From `$ARGUMENTS` and the conversation, find:
 
-Headers like "What's new" and "Why it matters" are tools, not mandatory labels. Use them when they help the scanner — drop them when they feel forced. The rule: every email leads with the answer and ends with impact. How you get there depends on the email type.
+1. **Audience**: one of `leadership`, `manager`, `team`, `colleague`, `stakeholder`, `customer`, `external`.
+2. **Goal**: one of `inform`, `decide`, `request`, `persuade`, `sell`, `bad-news`, `feedback`, `negotiate`.
+3. **Source material**: the files, report, thread or facts the email rests on, and the recipient's name if known.
 
-#### Type 1: MoM / Decision Announcement
-Use "What's new" + "Why it matters" headers ONLY when there is a genuine decision or announcement. For MoMs that summarize observations, discussions, or session findings (no single decision to announce), skip these headers and open with a direct context line.
-```
-# When there IS a key decision/announcement:
-1. WHAT'S NEW (1 strong sentence - the key decision or outcome)
-2. WHY IT MATTERS (1 sentence - impact on project/timeline)
-3. GO DEEPER (numbered sections with SCQA for decisions)
-4. WHAT'S NEXT (action items with named owners)
-5. REFERENCE (attendees, links)
+If any of the three is unclear, ask with AskUserQuestion (one call, up to 3 questions). Never guess a name, an address or a fact. If the email answers a Gmail thread, read the thread first (Composio `GMAIL_FETCH_MESSAGE_BY_THREAD_ID` on the account in `config/email.json`).
 
-# When summarizing observations/discussions:
-1. OPENING LINE (direct context: who met, what was discussed, key takeaway)
-2. FINDINGS (numbered sections grouped by theme)
-3. WHAT'S NEXT (action items with named owners)
-4. REFERENCE (attendees, links)
-```
+## 3. Load the frameworks
 
-#### Type 2: Data/Status Snapshot
-NO "What's new" — there is no news, it's a report. The data IS the message.
-```
-1. OPENING LINE (direct: "Here is the team-wise breakdown of X as of DD-MM-YYYY.")
-2. CONTEXT LINE (why the reader should care)
-3. DATA TABLE (the primary content - sortable, with filter links)
-4. KEY OBSERVATIONS (numbered, bold labels - highlight blockers, risks, outliers)
-5. WHAT'S NEXT (action items with named owners)
-6. CLOSING LINE (impact - what this means for the project)
-7. REFERENCE (master filter, label, links)
+Read `references/base.md`, `references/audiences/<audience>.md` and `references/goals/<goal>.md`. Only those three, plus the user's own writing-style skill or rules if they have one.
+
+## 4. Write email.json
+
+Write `emails/<DD-MM-YYYY>-<slug>/email.json`:
+
+```json
+{
+  "audience": "stakeholder",
+  "goal": "request",
+  "frameworks": ["BLUF", "Writing for Busy Readers", "Make responding easy"],
+  "to": [], "cc": [],
+  "subject": "Need your read on version 20.0.5 by 23-12-2026",
+  "ask": "Could your team check what shipped in 20.0.5 and share a view by 23-12-2026?",
+  "body": "Hi Rohan,\n\n...\n\nBest,\n<your name>",
+  "sources": ["data/report/01-12-2026_to_15-12-2026/versions.json"],
+  "numbers_ok": [],
+  "themes": ["app"]
+}
 ```
 
-#### Type 3: Reply in Existing Thread
-NO headers at all — context already exists. Jump straight into the response.
-```
-1. DIRECT RESPONSE (answer the question or share the update)
-2. DETAILS if needed (numbered points)
-3. WHAT'S NEXT if actions are needed
-```
-
-#### Type 4: Update Email (not a reply, not data-driven)
-Use "What's new" only if there is genuinely something new. Otherwise open with a direct line.
-```
-1. WHAT'S NEW or OPENING LINE
-2. WHY IT MATTERS (1 sentence)
-3. DETAILS (numbered sections)
-4. WHAT'S NEXT (action items)
-5. REFERENCE (links)
-```
-
-#### Type 5: Process / Instructions Email
-NO "What's new" — you're telling people what to do, not announcing news.
-```
-1. OPENING LINE (what this email covers + why it matters in 1-2 sentences)
-2. ROLE-BASED SECTIONS (numbered, one per role/team)
-3. SUMMARY (1-line per role as a quick reference)
-```
-
-**When in doubt:** "What's new" is ONLY for emails where there is a single piece of news to announce. For everything else - meeting summaries, observations, data reports, process notes, instructions - skip the header and open with a direct context line.
-
-### Minto Pyramid - Logic Order
-
-1. **Answer first** - don't build up to the conclusion. State it, then support it.
-2. **Group by theme** - not by chronology of the meeting.
-3. **SCQA for decisions** - Situation, Complication, Question (implicit), Answer.
-4. **Mutually exclusive points** - don't repeat the same idea in different words.
-
-### Writing That Works - Tone
-
-1. **Write for the scanner** - bold key terms, short paragraphs, white space
-2. **Active voice** - "We finalized the approach" not "The approach was finalized"
-3. **Specific, not vague** - "56 items" not "several items"
-4. **No filler** - no "I hope this email finds you well", "As discussed"
-5. **End with impact** - what this means for the project
-6. **Future tense for upcoming work** - use "will" not present tense. Stakeholders should never read an email and think a feature is live when it's still in planning.
-
-### HBR Guide - Sentence Craft (Garner)
-
-1. **20 words per sentence average** - if a sentence exceeds 25 words, split it or cut words
-2. **One goal per sentence**
-3. **Contractions for tone** - use "I've", "we'll", "don't"
-4. **Architect, Carpenter, Judge** - plan, draft, edit ruthlessly (cut 20-30%)
-5. **Specifics over generalities** - numbers and names are credible
-
-### On Writing Well - Decluttering (Zinsser)
-
-1. **Strip every sentence**. "In order to" → "to". "At this point in time" → "now".
-2. **Show the result, not the process**
-3. **Kill jargon** - "Leverage" → "use". "Utilize" → "use". "Facilitate" → "help".
-4. **No passive voice in emails**
-5. **Simplicity is confidence**
-
-### Made to Stick - Memorability (Heath Brothers)
-
-1. **SUCCESs framework** - Simple, Unexpected, Concrete, Credible, Emotional, Story
-2. **Lead with the unexpected**
-3. **Concrete over abstract** - specific examples stick
-4. **One core message per email**
-
-## Formatting Rules
-
-1. **Numbered lists ONLY** - NEVER use `<ul>`. Always `<ol>`. People need to say "point 3" in meetings, not count bullets.
-2. **Lettered sub-items** - `a. b. c.` as plain text with `<br/>` for sub-points
-3. **NEVER use em-dash** - always use regular dash (-)
-4. **Bold for labels** - `<b>Section Name</b>` for every section header
-5. **Every ticket hyperlinked** - `<a href="url">[PROJECT-XXXXX]</a>`
-6. **Every wiki/doc page hyperlinked** - `<a href="url">Page Title</a>`
-7. **Plain English for technical terms** - explain in parentheses
-8. **Tables** - `<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; font-size:14px;">`. Use tables when data has 3+ rows and 3+ columns. Header row: `background-color:#f2f2f2`; totals row: bold + same background.
-9. **No markdown in HTML body** - all formatting via HTML tags
-10. **Under 400 words, 20 words/sentence average**
-11. **@mention people in action items** - use the email provider's mention format (e.g., for Zoho: `<a target="_blank" class="ze_mention" href="mailto:email@[your-domain]">Full Name</a>`). Look up email from your team directory.
-12. **NEVER fabricate email addresses or account IDs** - always look up from the team directory. If not found, use plain text and flag to user.
-
-## Email Templates (by Type)
-
-### Template: MoM / Decision Announcement
-
-```html
-<p>Hi all,</p>
-
-<p><b>What's new:</b> [One sentence - the key decision or outcome]</p>
-
-<p><b>Why it matters:</b> [One sentence - impact on project/timeline]</p>
-
-<p><b>1. [Section title]</b></p>
-<p>[1-2 sentences of context using SCQA]</p>
-
-<p><b>2. [Section title]</b></p>
-<p>a. [Point with why]<br/>
-b. [Point with why]</p>
-
-<p><b>3. What's next</b></p>
-<p>a. [Owner @mention] - [specific action]<br/>
-b. [Owner @mention] - [specific action]</p>
-
-<p>[One line positioning - what this means for the project]</p>
-
-<p><b>Reference:</b><br/>
-Meeting ([purpose]): [attendee names]<br/>
-Wiki: <a href="url">Page Title</a><br/>
-Ticket: <a href="url">[PROJECT-XXXXX]</a></p>
-
-<p>Regards,<br/>[your name]</p>
-```
-
-### Template: Data/Status Snapshot
-
-```html
-<p>Hi all,</p>
-
-<p>Here is the [topic] breakdown as of [DD-MM-YYYY].</p>
-
-<p>[One sentence - why the reader should care]</p>
-
-<p><b>1. [Data section title]</b></p>
-<table>
-[Table with data, status columns, filter links, @mention leads]
-[Total row with bold + background]
-</table>
-
-<p>[Callout for items outside filters, if any]</p>
-
-<p><b>2. Key observations</b></p>
-<p>a. [Observation with bold label and specific numbers]<br/>
-b. [Observation]</p>
-
-<p><b>3. What's next</b></p>
-<p>a. [Owner @mention] - [specific action]</p>
-
-<p>[One line - what this means for the project]</p>
-
-<p><b>Reference:</b><br/>
-Master filter: <a href="url">#XXXXX</a></p>
-
-<p>Regards,<br/>[your name]</p>
-```
-
-### Template: Reply in Existing Thread
-
-```html
-<p>[Direct response - answer the question or share the update]</p>
-
-<p>a. [Detail point]<br/>
-b. [Detail point]</p>
-
-<p>[Action items if needed]</p>
-
-<p>Regards,<br/>[your name]</p>
-```
-
-### Template: Update Email
-
-```html
-<p>Hi all,</p>
-
-<p>[Opening line - "What's new:" if genuine news, or direct context line]</p>
-
-<p><b>Why it matters:</b> [One sentence - impact]</p>
-
-<p><b>1. [Section title]</b></p>
-<p>[Details]</p>
-
-<p><b>2. What's next</b></p>
-<p>a. [Owner @mention] - [specific action]</p>
-
-<p>[One line positioning]</p>
-
-<p><b>Reference:</b><br/>
-[Links]</p>
-
-<p>Regards,<br/>[your name]</p>
-```
-
-## Stakeholder Email Etiquette
-
-1. **Don't attribute suggestions back to the person who made them** - just frame the suggestion cleanly. Never write "as you mentioned".
-2. **Don't @mention people in the email body unless the user explicitly asks** - the CC list already provides visibility.
-3. **Don't add editorial commentary on suggestions** - no priority judgments, no feasibility assessments. Frame clearly, let the reader draw conclusions.
-4. **Don't decide who receives kudos or credit** - only include the names the user provides.
-5. **Don't position the sender as directing someone above them in the reporting chain** - frame as organizing/capturing information.
-6. **Don't assume technical details should be added or removed** - follow the user's lead.
-
-## Self-Review Rubric (Run Before Saving Draft)
-
-Score the draft on each point. Fix anything below 8 before saving.
-
-| # | Criteria | Test |
-|---|----------|------|
-| 1 | Can the reader understand the key message in 10 seconds? | Read only the first 3 lines |
-| 2 | Is the answer before the context? (Minto) | First sentence = conclusion |
-| 3 | Does every section earn its space? | Remove it - does the email still work? |
-| 4 | Are all lists numbered (no bullets)? | Grep for `<ul>` - should be zero |
-| 5 | Are all links clickable? | No plain-text URLs or ticket IDs |
-| 6 | Is every action item named with an owner? | No "Engineering - estimation needed" without a person |
-| 7 | Are em-dashes absent? | Grep - should be zero |
-| 8 | Is it under 400 words? | wc -w |
-| 9 | Does it end with impact/positioning? | Last line before sign-off = "so what?" |
-| 10 | Are attendees at the bottom, not the top? | Reference section, not metadata block |
-| 11 | Average sentence length under 20 words? | Count words in 3 longest sentences - none should exceed 30 |
-| 12 | Is there one concrete example or specific number? | At least one "e.g." or specific figure |
-
-## Email Types — Detection and Routing
-
-Determine the email type FIRST, then follow the matching structure and template.
-
-### Type 1: MoM / Decision Announcement
-- **Detect:** Source is a meeting file, user says "MoM", "meeting notes", "send minutes"
-- **Structure:** "What's new" + "Why it matters" only if there is a single key decision to announce
-- **Subject:** `MoM - <Short Title> (<DD Mon>)`
-- **Audience:** meeting attendees + relevant stakeholders
-
-### Type 2: Data/Status Snapshot
-- **Detect:** Source is ticket data, filter results, dashboards. User says "pending issues", "status", "breakdown"
-- **Structure:** Direct opening line (NO "What's new"), data table as primary content
-- **Subject:** `[Project] | <Topic> - <Key Number> (<Summary>)`
-- **Audience:** To = people who need to act. CC = their reporting managers.
-- **Table rules:** Include status columns. Use @mentions for lead names. Include clickable filter links. NEVER link to dashboards - always use filter URLs.
-
-### Type 3: Reply in Existing Thread
-- **Detect:** User says "reply to", "respond to"
-- **Structure:** No headers, direct response
-- **Subject:** `Re: <existing thread>`
-- Must include `inReplyTo` message ID for threading. Preserve To/CC from original thread.
-
-### Type 4: Update Email
-- **Detect:** Not a meeting, not data-driven, not a reply
-- **Structure:** "What's new" only if genuine news; otherwise direct opening line
-- **Subject:** `Re: <existing thread>` or `[Project] | Updates | <topic>`
-- **Audience:** broader stakeholder chain
-
-### Type 5: Process / Instructions Email
-- **Detect:** User wants to communicate a workflow, process, or role assignment
-- **Structure:** NO "What's new". Direct opening line. Role-based numbered sections. Summary at the end.
-- **Subject:** `Process - <Short Title>`
-- **Audience:** everyone who needs to follow the process
-
-## Inputs
-
-- **Source**: processed meeting file, conversation context, or user-provided content
-  - Meeting file: `.local/meetings/processed/<monthname-yyyy>/<date>-<slug>.md`
-  - If not specified, ask the user which meeting/topic to draft for
-- **User directory**: `.local/team/users.md` - canonical name-to-email mapping (set up as a user convention)
-- **Thread context**: if replying, search the email provider for the thread first
-
-## Step 1 - Gather context
-
-For MoM: Read the processed meeting file. Extract title, date, attendees, summary, decisions, action items.
-For Updates: Gather from conversation - what was decided, by whom, with what rationale.
-For Replies: Search the email provider for the thread, get the latest message ID, To/CC addresses.
-For Data-Driven: Fetch live data first (ticket filters, API queries). Gather all numbers before drafting.
-
-## Step 2 - Resolve attendee emails
-
-Look up each attendee name in `.local/team/users.md` (match against Short Name or Full Name column).
-If any name has no match, flag it and ask the user for the correct email before proceeding.
-
-## Step 3 - Build the email
-
-1. Determine email type using the detection rules above
-2. Draft following the matching type-specific template
-3. Run self-review rubric silently - fix any issues below score 8
-4. Build the JSON and push to the email provider immediately
-5. Report rubric scores to user after saving
-
-## Step 4 - Compose email metadata
-
-- **Subject**: context-dependent (MoM, Update, Reply)
-- **To/CC**: from thread or attendee list
-- **From**: `[your-email@your-domain]` (from env var)
-
-## Step 5 - Push to email provider as draft
-
-Pipe the JSON directly to a provider-specific script via stdin — no intermediate files needed:
+1. `ask` is the one thing you want from the reader, copied exactly as it appears in the body. Use `""` only for a pure inform email.
+2. `to` and `cc` hold only addresses the user typed in this conversation. Otherwise leave them empty.
+3. Every link is written as `[words](https://...)` on the words it belongs to ("the [full report](url)", "in Jira: [KAN-5](url)"), never as a bare URL. The checker fails a bare URL, and the draft is saved as HTML so the words show as real hyperlinks.
+4. `sources` lists every file the facts came from. A number that is not in a source (a date the user gave, a count they said) goes in `numbers_ok` with why.
+5. `themes` (optional, for review-report projects): the report themes the email is about (keys from `complaints.json` or `praise.json` in `sources`). When those files are in `sources`, every quote must come from one of these themes.
+6. A deadline is a fixed date (`by 05-01-2027`) or a phrase like "by the end of next week". It must not be past, and must not land in a quiet period in `config/calendar.json` if the project has one.
+
+## 5. Check it
 
 ```bash
-echo '<json_string>' | python3 scripts/save-draft.py -
+.venv/bin/python .claude/skills/draft-email/scripts/check_email.py emails/<folder>/email.json
 ```
 
-Do NOT write to `.local/scratch/` or any local file. The provider's draft is the only copy needed.
-Always saves as draft - never sends.
+It fails on: subject over 70 characters, body over the audience's word limit, the ask not in the first 2 sentences after the greeting, a second question mark that asks something else, contractions, em or en dashes, semicolons, ISO or US dates, a missing sign-off, numbers not found in any source, a quote that is not from one of the declared `themes`, a deadline that is past or in a quiet period, and anything `slop_check.py` flags. It warns when an earlier draft for the same team is still saved. Fix `email.json` and rerun until it passes. It also writes `email.txt`.
 
-The bundled `scripts/save-draft.py` is a Zoho Mail implementation. Adapt it to your provider (Gmail, Outlook, Fastmail, etc.) by replacing the API calls and auth flow. All provider credentials must come from env vars — no hardcoded URLs or account IDs.
+Then build the evidence pack:
 
-## Step 6 - Confirm to user
+```bash
+.venv/bin/python .claude/skills/draft-email/scripts/evidence.py emails/<folder>/email.json
+```
 
-Report: draft saved to [provider], any unresolved emails flagged.
+It reruns the checker, recomputes any report named in `sources` when the project has `scripts/audit_report.py`, traces every number to the file and field it came from, and writes `evidence.md`. `save_draft.py` refuses unless `evidence.md` says PASS for this exact `email.json`, so any edit to the email means running it again. When a `report-auditor` agent is available, hand it the folder path for a read of what scripts cannot judge (claims, quote fit, the ask), and fix what it reports.
 
-## Anti-Patterns
+## 6. Review happens in Gmail, not in chat
 
-1. **Hardcoding sender email or account ID** — always read from env vars.
-2. **Saving to local files instead of provider drafts** — the draft lives in the mail client.
-3. **Using bullet lists (`<ul>`)** — violates the numbered-lists rule.
-4. **Inventing email addresses** when a name isn't in the team directory — flag instead.
-5. **Adding @mentions in the body without user approval** — CC list is visibility; body mentions are the user's call.
+Once the checker passes, go straight to step 7. Do not paste the body into the chat and do not wait for a yes: the user reviews, edits and sends the draft in Gmail. Questions you could not settle (recipient, deadline, the ask) go in the hand-over, not in the email as guesses. For `customer`, `sell` or `external` emails, the hand-over also lists each fact about the recipient with the source line it came from, and says plainly if anything is a guess.
 
-## Quality Checklist
+## 7. Save the Gmail draft
 
-- [ ] All sender and account details come from env vars (no hardcoded emails/IDs)
-- [ ] All list items are `<ol>`, never `<ul>`
-- [ ] No em-dashes anywhere in the body
-- [ ] Every attendee name is resolved via the team directory (or flagged)
-- [ ] Self-review rubric scores all ≥ 8
-- [ ] Saved as draft, never sent
-- [ ] Under 400 words
+```bash
+.venv/bin/python .claude/skills/draft-email/scripts/save_draft.py emails/<folder>/email.json
+```
+
+It checks Composio is on the org in `composio_org` (when set) and that the connection in `config/email.json` really is that mailbox, then creates the draft and writes `gmail_draft.json`. It refuses if a draft already exists for this folder, unless `--update` is passed, which rewrites that same draft (use it when the user asks for a change to a saved draft, and ask first if they may have added recipients in Gmail, since the update resets them to `to` and `cc`). Never call a send tool. The user sends it.
+
+Once a draft is in Gmail, treat it as theirs: `--update` would wipe any edits they made there. Only use it when they ask for that exact draft to be rewritten. For a newer version of an email, save a new draft in a new folder and name the older draft in the hand-over.
+
+Hand over in at most 5 lines: the Gmail draft link, the subject, To and CC (or "To is empty"), the open questions, and an older draft it replaces if any. Never the body.
+
+This skill never sends, even if asked. For a hard block, add a PreToolUse hook and deny rules for send, reply and forward tools in your project settings. If asked to send, say the draft is ready in Gmail and that the user sends it.
+
+## 8. Learn from the user's edits
+
+When the user changes the draft (in chat, or later says what they changed in Gmail), add one line to `references/learned.md` under the audience or goal it applies to: the general rule, not the one-off fix. Append a row to `emails/log.md`: `| <DD-MM-YYYY> | <audience> | <goal> | <subject> | <draft id or "not saved"> | <what they changed> |`.

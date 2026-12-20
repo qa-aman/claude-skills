@@ -1653,7 +1653,7 @@
     },
     "shared/draft-email": {
       "role": "shared",
-      "description": "Draft professional HTML emails (MoM, status, decisions) and save as provider drafts",
+      "description": "Draft any work email by audience (7) and goal (8) with named frameworks, a mechanical checker and evidence pack, saved as a Gmail draft via Composio (never sends)",
       "tags": [
         "communication",
         "email",
