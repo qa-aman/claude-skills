@@ -1762,6 +1762,16 @@
         "community",
         "engagement"
       ]
+    },
+    "shared/quality-lenses": {
+      "role": "shared",
+      "description": "Before any build, name the engineering, UX and product qualities a top team would apply (optimistic UI, idempotency and more), get a yes, prove each with a test, and grow a personal glossary",
+      "tags": [
+        "engineering",
+        "architecture",
+        "ux",
+        "quality"
+      ]
     }
   }
 }

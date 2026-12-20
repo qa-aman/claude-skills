@@ -202,6 +202,7 @@ separately when the published bundle changes.
 | threat-model | security | 1.0.0 | 09-08-2026 | `skills/by-role/security/threat-model` |
 | vuln-report | security | 1.0.0 | 09-08-2026 | `skills/by-role/security/vuln-report` |
 | better-way | shared | 1.0.0 | 17-10-2026 | `skills/shared/better-way` |
+| quality-lenses | shared | 1.0.0 | 20-12-2026 | `skills/shared/quality-lenses` |
 | teach-me | shared | 1.0.0 | 13-10-2026 | `skills/shared/teach-me` |
 | confluence-to-md | shared | 1.0.1 | 17-10-2026 | `skills/shared/confluence-to-md` |
 | diagram-generator | shared | 1.0.0 | 09-08-2026 | `skills/shared/diagram-generator` |
@@ -211,4 +212,4 @@ separately when the published bundle changes.
 | presentation-builder | shared | 1.0.1 | 17-10-2026 | `skills/shared/presentation-builder` |
 | youtube-transcript | shared | 1.0.0 | 09-08-2026 | `skills/shared/youtube-transcript` |
 
-Total: 186 skills. 134 at 1.0.0, 15 at 1.0.1, 1 at 1.1.0, 1 at 1.1.1, 5 at 2.0.0, 19 at 2.0.1, 8 at 2.0.2, 1 at 2.0.3, 1 at 2.1.0, 1 at 2.1.1.
+Total: 187 skills. 135 at 1.0.0, 15 at 1.0.1, 1 at 1.1.0, 1 at 1.1.1, 5 at 2.0.0, 19 at 2.0.1, 8 at 2.0.2, 1 at 2.0.3, 1 at 2.1.0, 1 at 2.1.1.

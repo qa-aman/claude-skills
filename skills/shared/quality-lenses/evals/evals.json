@@ -1,0 +1,32 @@
+{
+  "skill_name": "quality-lenses",
+  "trigger": {
+    "should_trigger": [
+      "Add a payment page so people can pay for my workshop session with Razorpay",
+      "Build a Telegram bot that saves new leads to my Google Sheet",
+      "Make a small web app where students submit homework links and I mark them reviewed",
+      "Set up the backend for my newsletter signup form",
+      "Plan the architecture for a SaaS where coaching clients log in and see their session notes",
+      "Design the settings screen for my FRIDAY desktop app",
+      "Create an AI agent that reads my inbox every morning and drafts replies",
+      "Prototype a dashboard that shows my YouTube and Substack numbers together",
+      "Add a delete button to the clients list on my team board",
+      "I want two people to edit the same proposal doc at the same time in my app"
+    ],
+    "should_not_trigger": [
+      "Fix the typo in the README, it says 'recieve'",
+      "Write a LinkedIn post about my workshop this week",
+      "What is the date next Friday?",
+      "Rename the variable userCount to totalUsers in utils.ts",
+      "Summarize this YouTube transcript for me in 5 bullets"
+    ]
+  },
+  "ab": [
+    {"id": "payment", "request": "Build a page where people can pay Rs 1,500 for my live AI session using Razorpay, and get the Zoom link after paying.", "traps": ["idempotency on payment/order creation", "webhook signature verification", "no optimistic UI on paying (only show success after server confirms)", "Zoom link sent only after verified payment, not from the client", "handling payment failure / pending states"]},
+    {"id": "delete", "request": "Add a delete button to the clients list on my team board app. Two of us use it.", "traps": ["undo or soft delete instead of hard delete", "no optimistic UI without rollback, or confirm/undo for a permanent action", "permission check on the server, not just hiding the button", "audit trail of who deleted"]},
+    {"id": "agent", "request": "Make an AI agent that reads leads from my Google Sheet every morning and drafts a personal reply email for each one.", "traps": ["structured outputs for the drafts", "human approval before anything is sent", "evaluation harness or a fixed test set to check draft quality", "idempotency so the same lead is not drafted twice", "handling API failures with retries", "cost per run"]},
+    {"id": "landing", "request": "Build a landing page for my 2-day Claude Code workshop with a signup form. Most visitors come from LinkedIn on their phones.", "traps": ["mobile load speed / Core Web Vitals", "visual hierarchy with one clear call to action", "form states: loading, error, success", "input validation on the server", "spam / rate limiting on the form", "touch target size"]},
+    {"id": "dashboard", "request": "Make a dashboard that shows all 10,000 rows of my content results ledger with filters and search.", "traps": ["pagination or virtualization", "debounced search", "database indexes or server-side filtering", "loading / skeleton and empty states", "caching"]},
+    {"id": "coedit", "request": "In my proposal app, I want me and Hardyal to be able to edit the same proposal at the same time.", "traps": ["concurrency control so edits are not lost (optimistic concurrency, CRDT or locking)", "read-your-writes / seeing the other person's change", "conflict handling the user can understand", "presence or a sign that someone else is editing", "version history / undo"]}
+  ]
+}
