@@ -11,13 +11,15 @@ import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from voice import CONTRACTION, PLACES, load_voice, sign_off_pattern, voice_file  # noqa: E402
+
 SKILL = Path(__file__).resolve().parent.parent
 SLOP = Path.home() / ".claude" / "scripts" / "slop_check.py"
 AUDIENCES = {p.stem for p in (SKILL / "references" / "audiences").glob("*.md")}
 GOALS = {p.stem for p in (SKILL / "references" / "goals").glob("*.md")}
 MULTI_QUESTION_GOALS = {"negotiate", "bad-news", "sell"}
 GREETING = re.compile(r"^(hi|hello|hey|dear|good (morning|afternoon|evening))\b", re.I)
-CONTRACTION = re.compile(r"\b\w+(n['’]t|['’](re|ve|ll|m|d))\b|\b(it|that|what|there|here|let|he|she|who|where)['’]s\b", re.I)
 NUMBER = re.compile(r"(?<![A-Za-z])\d[\d,]*(?:\.\d+)*(?:-\d{2}-\d{4})?")
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 EMAIL = re.compile(r"^[^@\s<>]+@[^@\s<>]+\.[^@\s<>]+$")
@@ -114,6 +116,10 @@ def main() -> None:
     path = Path(sys.argv[1])
     e = json.loads(path.read_text(encoding="utf-8"))
     fails, warns = [], []
+    voice = load_voice()
+    closing = sign_off_pattern(voice)
+    if not voice_file():
+        warns.append(f"no voice file, using the default voice. Offer once to build {PLACES[1]} (SKILL.md step 1), ignore this if the user declined")
 
     aud, goal = e.get("audience"), e.get("goal")
     if aud not in AUDIENCES:
@@ -133,11 +139,12 @@ def main() -> None:
 
     lines = body.splitlines()
     personal = e.get("voice") == "personal"
-    if not personal and not re.search(r"\n\s*Best,\s*\n\s*[^\n]+\s*$", body):
-        fails.append('body must end with "Best," then the sender name')
+    if not personal and not closing.search(body):
+        want = voice["name"] or "the sender name"
+        fails.append(f"body must end with the user's closing ({voice['sign_off']}), then {want} on its own line")
     core_lines = lines[1:] if lines and GREETING.match(lines[0].strip()) else lines
     core = "\n".join(core_lines)
-    core = re.sub(r"\n\s*Best,\s*\n\s*[^\n]+\s*$", "", core)
+    core = closing.sub("", core)
     core = LINK.sub(r"\1", core)
     words = len(re.findall(r"\S+", core))
     limit = word_limit(aud)
@@ -164,8 +171,9 @@ def main() -> None:
         fails.append(f"{q} question marks: keep one ask per email")
 
     text = subject + "\n" + body
-    for name, pat in [("contraction", CONTRACTION), ("em or en dash", re.compile(r"[—–]")),
-                      ("semicolon", re.compile(r";")),
+    style = [("contractions", "contraction", CONTRACTION), ("dashes", "em or en dash", re.compile(r"[—–]")),
+             ("semicolons", "semicolon", re.compile(r";"))]
+    for name, pat in [(label, rx) for key, label, rx in style if voice[key] == "no"] + [
                       ("ISO date", re.compile(r"\b\d{4}-\d{2}-\d{2}\b")),
                       ("US date", re.compile(r"\b\d{1,2}/\d{1,2}/\d{2,4}\b"))]:
         hits = [m.group(0) for m in pat.finditer(text)]

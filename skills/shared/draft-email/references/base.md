@@ -19,7 +19,7 @@ The subject says the point or the ask, under 70 characters. "Need your yes on X 
 
 ## Voice
 
-No contractions, no em dashes, no semicolons, numbered lists, "we need to" over "you should", helpful never auditing, hedge your own idea, never the problem. Close with "Best," then the sender's name on its own line.
+Follow the user's voice file. Without one, use this default: no contractions, no em dashes, no semicolons, numbered lists, "we need to" over "you should", helpful never auditing, hedge your own idea, never the problem. Close with "Best," then the sender's name on its own line.
 
 ## Facts
 
