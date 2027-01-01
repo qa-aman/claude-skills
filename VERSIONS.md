@@ -206,10 +206,10 @@ separately when the published bundle changes.
 | teach-me | shared | 1.0.0 | 13-10-2026 | `skills/shared/teach-me` |
 | confluence-to-md | shared | 1.0.1 | 17-10-2026 | `skills/shared/confluence-to-md` |
 | diagram-generator | shared | 1.0.0 | 09-08-2026 | `skills/shared/diagram-generator` |
-| draft-email | shared | 2.1.0 | 22-12-2026 | `skills/shared/draft-email` |
+| draft-email | shared | 2.2.0 | 01-01-2027 | `skills/shared/draft-email` |
 | jira-ticket-creator | shared | 1.0.0 | 09-08-2026 | `skills/shared/jira-ticket-creator` |
 | md-to-confluence | shared | 1.0.1 | 17-10-2026 | `skills/shared/md-to-confluence` |
 | presentation-builder | shared | 1.0.1 | 17-10-2026 | `skills/shared/presentation-builder` |
 | youtube-transcript | shared | 1.0.0 | 09-08-2026 | `skills/shared/youtube-transcript` |
 
-Total: 187 skills. 134 at 1.0.0, 15 at 1.0.1, 2 at 1.1.0, 1 at 1.1.1, 5 at 2.0.0, 19 at 2.0.1, 8 at 2.0.2, 1 at 2.0.3, 1 at 2.1.0, 1 at 2.1.1.
+Total: 187 skills. 134 at 1.0.0, 14 at 1.0.1, 2 at 1.1.0, 1 at 1.1.1, 5 at 2.0.0, 19 at 2.0.1, 8 at 2.0.2, 1 at 2.0.3, 1 at 2.1.0, 1 at 2.1.1, 1 at 2.2.0.

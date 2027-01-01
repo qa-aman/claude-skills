@@ -1,5 +1,6 @@
 {
  "gmail_account": "you@example.com",
  "gmail_connection": "<your composio gmail connection id>",
- "composio_org": "<optional: your composio org name>"
+ "composio_org": "<optional: your composio org name>",
+ "never_attach": []
 }

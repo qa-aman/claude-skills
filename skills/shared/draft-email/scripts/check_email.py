@@ -132,6 +132,12 @@ def main() -> None:
         if not EMAIL.match(a):
             fails.append(f"not an email address: {a!r}")
 
+    for a in e.get("attachments", []):
+        if not Path(a).expanduser().is_file():
+            fails.append(f"attachment not found: {a}")
+    if re.search(r"\battach(ed|ing|ment)\b", body, re.I) and not e.get("attachments"):
+        warns.append("the body mentions an attachment, but attachments is empty")
+
     if not subject:
         fails.append("subject is empty")
     elif len(subject) > 70:

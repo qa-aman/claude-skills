@@ -19,12 +19,19 @@ from collections import Counter
 from pathlib import Path
 from statistics import median
 
-PLACES = [Path("config/voice.md"), Path.home() / ".claude" / "draft-email" / "voice.md"]
+HOME_DIR = Path.home() / ".claude" / "draft-email"   # settings and emails for every project
+PLACES = [Path("config/voice.md"), HOME_DIR / "voice.md"]
 DEFAULTS = {"contractions": "no", "dashes": "no", "semicolons": "no", "sign_off": "Best,", "name": ""}
 CONTRACTION = re.compile(r"\b\w+(n['’]t|['’](re|ve|ll|m|d))\b|\b(it|that|what|there|here|let|he|she|who|where)['’]s\b", re.I)
 GREETING = re.compile(r"^(hi|hello|hey|dear|good (morning|afternoon|evening))\b.{0,40}$", re.I)
 CUT = re.compile(r"^\s*(On .{5,200}wrote:|-{2,}\s*(Original|Forwarded) message|_{8,}|From: .+|-- ?$)", re.I)
 AUTO = re.compile(r"^(accepted|declined|tentative|invitation|updated invitation|canceled event|automatic reply|out of office)\b", re.I)
+
+
+def config_file() -> Path:
+    """This project's config, else the one for every project."""
+    here = Path("config/email.json")
+    return here if here.exists() else HOME_DIR / "email.json"
 
 
 def voice_file() -> Path | None:
@@ -83,15 +90,16 @@ def drop_automated(mails: list[str]) -> list[str]:
 def drafted_here() -> set[str]:
     """Subjects this skill drafted. Learning from them would teach the voice its own output."""
     out = set()
-    for p in Path("emails").glob("*/email.json"):
-        out.add(json.loads(p.read_text(encoding="utf-8")).get("subject", "").strip().lower())
+    for root in (Path("emails"), HOME_DIR / "emails"):
+        for p in root.glob("*/email.json"):
+            out.add(json.loads(p.read_text(encoding="utf-8")).get("subject", "").strip().lower())
     return out
 
 
 def fetch_sent(limit: int) -> list[str]:
-    cfg_path = Path("config/email.json")
+    cfg_path = config_file()
     if not cfg_path.exists():
-        sys.exit("No config/email.json. Set it up, or use --from-file with 5 or more pasted emails.")
+        sys.exit(f"No config/email.json here and no {HOME_DIR / 'email.json'}. Set it up, or use --from-file with 5 or more pasted emails.")
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
     args = {"query": "in:sent -in:chats -to:me", "max_results": limit, "verbose": True}
     run = subprocess.run(["composio", "execute", "GMAIL_FETCH_EMAILS", "--account", cfg["gmail_connection"], "-d", json.dumps(args)],
