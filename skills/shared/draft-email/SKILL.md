@@ -6,12 +6,14 @@ argument-hint: "[who it is for] [what you need from them]"
 
 # Draft email
 
-Every email is written in the user's own voice, on three layers: the base rules, one audience file and one goal file. Run commands from the project root. Each email lives in its own folder, `emails/<DD-MM-YYYY>-<slug>/`.
+Every email is written in the user's own voice, on three layers: the base rules, one audience file and one goal file. Run commands from the project root. In them, `$SKILL` is the folder this file is in: write its full path. Use Python 3.10 or newer, the scripts need nothing else.
+
+**Where things live.** A project with its own `config/email.json` keeps its emails in `emails/<DD-MM-YYYY>-<slug>/`. Without one, the settings are in `~/.claude/draft-email/email.json` and each email goes in `~/.claude/draft-email/emails/<DD-MM-YYYY>-<slug>/`, so client emails never land in a project's git. `emails/` below means whichever applies.
 
 ## 1. Read the user's voice and what this skill has learned
 
 ```bash
-.venv/bin/python .claude/skills/draft-email/scripts/voice.py show
+python3 "$SKILL/scripts/voice.py" show
 ```
 
 Read the voice file it names, then `references/learned.md` (rules from the user's own edits, they win over everything below).
@@ -34,7 +36,7 @@ From `$ARGUMENTS` and the conversation, find:
 2. **Goal**: one of `inform`, `decide`, `request`, `persuade`, `sell`, `bad-news`, `feedback`, `negotiate`.
 3. **Source material**: the files, report, thread or facts the email rests on, and the recipient's name if known.
 
-If any of the three is unclear, ask with AskUserQuestion (one call, up to 3 questions). Never guess a name, an address or a fact. If the email answers a Gmail thread, read the thread first (Composio `GMAIL_FETCH_MESSAGE_BY_THREAD_ID` on the account in `config/email.json`).
+If any of the three is unclear, ask with AskUserQuestion (one call, up to 3 questions). Never guess a name, an address or a fact. If the email answers a Gmail thread, read the thread first (Composio `GMAIL_FETCH_MESSAGE_BY_THREAD_ID` on the account in the config).
 
 ## 3. Load the frameworks
 
@@ -50,6 +52,7 @@ Write `emails/<DD-MM-YYYY>-<slug>/email.json`:
   "goal": "request",
   "frameworks": ["BLUF", "Writing for Busy Readers", "Make responding easy"],
   "to": [], "cc": [],
+  "attachments": [],
   "subject": "Need your read on version 20.0.5 by 23-12-2026",
   "ask": "Could your team check what shipped in 20.0.5 and share a view by 23-12-2026?",
   "body": "<their greeting> Rohan,\n\n...\n\n<their sign-off>\n<their name>",
@@ -64,12 +67,13 @@ Write `emails/<DD-MM-YYYY>-<slug>/email.json`:
 3. Every link is written as `[words](https://...)` on the words it belongs to ("the [full report](url)", "in Jira: [KAN-5](url)"), never as a bare URL. The checker fails a bare URL, and the draft is saved as HTML so the words show as real hyperlinks.
 4. `sources` lists every file the facts came from. A number that is not in a source (a date the user gave, a count they said) goes in `numbers_ok` with why.
 5. `themes` (optional, for review-report projects): the report themes the email is about (keys from `complaints.json` or `praise.json` in `sources`). When those files are in `sources`, every quote must come from one of these themes.
-6. A deadline is a fixed date (`by 05-01-2027`) or a phrase like "by the end of next week". It must not be past, and must not land in a quiet period in `config/calendar.json` if the project has one.
+6. `attachments` holds at most one file path. A file that matches `never_attach` in the config is refused, because that kind of file has its own process (an invoice with its own check, for example). Never rename or copy a file to get past it.
+7. A deadline is a fixed date (`by 05-01-2027`) or a phrase like "by the end of next week". It must not be past, and must not land in a quiet period in `config/calendar.json` if the project has one.
 
 ## 5. Check it
 
 ```bash
-.venv/bin/python .claude/skills/draft-email/scripts/check_email.py emails/<folder>/email.json
+python3 "$SKILL/scripts/check_email.py" emails/<folder>/email.json
 ```
 
 It fails on: subject over 70 characters, body over the audience's word limit, the ask not in the first 2 sentences after the greeting, a second question mark that asks something else, contractions, em or en dashes or semicolons unless the voice file allows them, ISO or US dates, a closing that is not the user's own, numbers not found in any source, a quote that is not from one of the declared `themes`, a deadline that is past or in a quiet period, and anything `slop_check.py` flags. It warns when an earlier draft for the same team is still saved. Fix `email.json` and rerun until it passes. It also writes `email.txt`.
@@ -77,7 +81,7 @@ It fails on: subject over 70 characters, body over the audience's word limit, th
 Then build the evidence pack:
 
 ```bash
-.venv/bin/python .claude/skills/draft-email/scripts/evidence.py emails/<folder>/email.json
+python3 "$SKILL/scripts/evidence.py" emails/<folder>/email.json
 ```
 
 It reruns the checker, recomputes any report named in `sources` when the project has `scripts/audit_report.py`, traces every number to the file and field it came from, and writes `evidence.md`. `save_draft.py` refuses unless `evidence.md` says PASS for this exact `email.json`, so any edit to the email means running it again. When a `report-auditor` agent is available, hand it the folder path for a read of what scripts cannot judge (claims, quote fit, the ask), and fix what it reports.
@@ -89,14 +93,14 @@ Once the checker passes, go straight to step 7. Do not paste the body into the c
 ## 7. Save the Gmail draft
 
 ```bash
-.venv/bin/python .claude/skills/draft-email/scripts/save_draft.py emails/<folder>/email.json
+python3 "$SKILL/scripts/save_draft.py" emails/<folder>/email.json
 ```
 
-It checks Composio is on the org in `composio_org` (when set) and that the connection in `config/email.json` really is that mailbox, then creates the draft and writes `gmail_draft.json`. It refuses if a draft already exists for this folder, unless `--update` is passed, which rewrites that same draft (use it when the user asks for a change to a saved draft, and ask first if they may have added recipients in Gmail, since the update resets them to `to` and `cc`). Never call a send tool. The user sends it.
+It checks Composio is on the org in `composio_org` (when set) and that the connection in the config really is that mailbox, then creates the draft and writes `gmail_draft.json`. It refuses if a draft already exists for this folder, unless `--update` is passed, which rewrites that same draft (use it when the user asks for a change to a saved draft, and ask first if they may have added recipients in Gmail, since the update resets them to `to` and `cc`, and the attachment to `attachments`). Never call a send tool. The user sends it.
 
 Once a draft is in Gmail, treat it as theirs: `--update` would wipe any edits they made there. Only use it when they ask for that exact draft to be rewritten. For a newer version of an email, save a new draft in a new folder and name the older draft in the hand-over.
 
-Hand over in at most 5 lines: the Gmail draft link, the subject, To and CC (or "To is empty"), the open questions, and an older draft it replaces if any. Never the body.
+Hand over in at most 5 lines: the Gmail draft link, the subject, To and CC (or "To is empty"), the attachment if any, the frameworks used, the open questions, and an older draft it replaces if any. Never the body.
 
 This skill never sends, even if asked. For a hard block, add a PreToolUse hook and deny rules for send, reply and forward tools in your project settings. If asked to send, say the draft is ready in Gmail and that the user sends it.
 
